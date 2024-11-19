@@ -1,5 +1,3 @@
-# Common Public Licenses
-
 ## Permissive Licenses
 
 **CC0 (Creative Commons CC0)**
