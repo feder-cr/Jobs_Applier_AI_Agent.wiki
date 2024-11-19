@@ -18,6 +18,7 @@ We have not been able to collaborate on a plan yet, so I here it goes!
   * PyPI release management
   * improved error handling
   * CICD improvements, more test coverage
+  * [Best Licensing options](https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/wiki/Common-Public-Licenses)
 
 ## Additional thoughts from conversations:
 * working this into a 3-6 month plan would help us organize our work [@sarob](https://github.com/sarob)
