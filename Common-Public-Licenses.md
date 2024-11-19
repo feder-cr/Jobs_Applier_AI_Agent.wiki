@@ -38,21 +38,20 @@
   - Complex compliance requirements
   - OpenCV, GTK, old Qt
 
-
 **SSPL (Server Side Public License)**
-	•	Extends beyond traditional copyleft requirements
-	•	More restrictive than standard copyleft licenses
-	•	Requires release of all service-related code, including management and infrastructure code
-	•	Not recognized as open source by OSI due to its restrictive nature
-    - Mongo DB, Redis, ElasticSearch
+  - Extends beyond traditional copyleft requirements
+  - More restrictive than standard copyleft licenses
+  - Requires release of all service-related code, including management and infrastructure code
+  - Not recognized as open source by OSI due to its restrictive nature
+  - Mongo DB, Redis, ElasticSearch
 
 **MPL (Mozilla Public License)**
-	•	Files containing MPL code must remain under MPL
-	•	Allows mixing with proprietary code in larger works
-	•	Only requires source code disclosure for modified MPL components
-	•	Can be combined with other licenses in a larger project
-	•	Permits integration into proprietary codebases while keeping MPL components open
-    - Firefox, old Terraform, Thunderbird
+  - Files containing MPL code must remain under MPL
+  - Allows mixing with proprietary code in larger works
+  - Only requires source code disclosure for modified MPL components
+  - Can be combined with other licenses in a larger project
+  - Permits integration into proprietary codebases while keeping MPL components open
+  - Firefox, old Terraform, Thunderbird
 
 **CC BY-NC-ND (Creative Commons Attribution-NonCommercial-NoDerivatives)**
   - Allows sharing and adaptation with attribution
@@ -63,12 +62,12 @@
 ## Not Open Source
 
 **BSL (Business Source License)**
-	•	Not copyleft or permissive license
-	•	Hybrid approach with time-based transitions
-	•	Source code is available but with usage restrictions
-	•	Converts to open source (typically MPL 2.0) after a specified period
-	•	Restricts competitive commercial use while allowing most other uses
-    - new Terraform
+  - Not copyleft or permissive license
+  - Hybrid approach with time-based transitions
+  - Source code is available but with usage restrictions
+  - Converts to open source (typically MPL 2.0) after a specified period
+  - Restricts competitive commercial use while allowing most other uses
+  - new Terraform
 
 ## Sources
 
