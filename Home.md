@@ -10,10 +10,8 @@ we will be using discord planning channel (https://discord.gg/FbgknGFMex) of dis
   * Bot enhancement
     * Data management options beyond JSON
     * UI - local web interface
-    * Browser automation improvements
-    * Agentic style approach to using LLMs
-    * Adding new job portals
-    * Improved error handling
+    * Browser automation improvements - (job portal integration / any web interaction improvement)
+  * AI - Agentic style approach to using LLMs
   * Bug fixes
   * Documentation
     * contributing.md updates (contributing guideline docs)
