@@ -1,30 +1,40 @@
-# First pass at AIHawk Community Planning 
-We have not been able to collaborate on a plan yet, so I here it goes!
+# AIHawk Community Planning 
+
+we will be using discord planning channel (https://discord.gg/FbgknGFMex) of discussions, board will be displayed on GitHub projects - board https://github.com/orgs/AIHawk-FOSS/projects/1/views/6
 
 ## Planning
 * [@surapuramakhil](https://github.com/surapuramakhil)
- has organized all the issues into a [github project](https://github.com/orgs/AIHawk-FOSS/projects/1/views/1)
-* breakdown of groups of work there
-  * bot enhancement
-  * bug fixes
-  * documentation
-  * refactoring
-  * selenium improvements
-  * contributing.md updates
-  * additional job boards
-  * agentic style approach to using LLMs
-  * data management options beyond json
-  * local web interface
-  * PyPI release management
-  * improved error handling
-  * CICD improvements, more test coverage
-  * [Best Licensing options](https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/wiki/Common-Public-Licenses)
+ has organized all the issues into a [GitHub project] (https://github.com/orgs/AIHawk-FOSS/projects/1/views/1)
+
+* Breakdown of groups of work there
+  * Bot enhancement
+    * Data management options beyond JSON
+    * UI - local web interface
+    * Browser automation improvements
+    * Agentic style approach to using LLMs
+    * Adding new job portals
+    * Improved error handling
+  * Bug fixes
+  * Documentation
+    * contributing.md updates (contributing guideline docs)
+    * Project docs 
+  * Refactoring
+  * Deployment i.e. Releases (software artifacts, pipy, dmg, exe, docker compose)
+  * CI/CD improvements, more test coverage, lint tools, code quality / analysis tools etc.
+  * Project management (GitHub actions tasks for project management related activates)
+
+## Proposal Process [@surapuramakhil] (https://github.com/surapuramakhil)
+
+- file a GitHub enhancement request. feature related discussion can be made on GitHub issue, if there is a disagreement / need discussions - use discord, update issue with conclusions.
+- message on discord release planning channel for prosing/including it in plan (i.e. GitHub project board)
 
 ## Additional thoughts from conversations:
-* working this into a 3-6 month plan would help us organize our work [@sarob](https://github.com/sarob)
-* continue shorter cycle sprints ending in a release  [@sarob](https://github.com/sarob)
-* timing of joining a foundation or OSS organization. Most active projects do this to provide stability and resources. Would also give us a place to meet since we are a distributed team.  [@sarob](https://github.com/sarob)
+* Working this into a 3–6 month plan would help us organize our work [@sarob](https://github.com/sarob)
+* Continue shorter cycle sprints ending in a release [@sarob](https://github.com/sarob)
+* Timing of joining a foundation or OSS organization. Most active projects do this to provide stability and resources. would also give us a place to meet since we are a distributed team.  [@sarob] (https://github.com/sarob)
 
-##  [@sarob](https://github.com/sarob) thoughts on collaboration:
+## [@sarob](https://github.com/sarob) thoughts on collaboration (wiki):
 * Please add your thoughts with attribution, so we can all collaborate!
 * Attempt to hold conversations on discord for transparency and to allow for more people to participate.
+
+[Best Licensing options] (https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/wiki/Common-Public-Licenses)
