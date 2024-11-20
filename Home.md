@@ -23,6 +23,8 @@ we will be using discord planning channel (https://discord.gg/FbgknGFMex) of dis
 
 ## Proposal Process [@surapuramakhil] (https://github.com/surapuramakhil)
 
+proposal are the features typically requires significant changes/development (takes 3 weeks to 12 weeks)
+
 - file a GitHub enhancement request. feature related discussion can be made on GitHub issue, if there is a disagreement / need discussions - use discord, update issue with conclusions.
 - message on discord release planning channel for prosing/including it in plan (i.e. GitHub project board)
 
