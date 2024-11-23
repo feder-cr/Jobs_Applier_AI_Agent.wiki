@@ -21,7 +21,7 @@ we will be using discord planning channel (https://discord.gg/FbgknGFMex) of dis
   * CI/CD improvements, more test coverage, lint tools, code quality / analysis tools etc.
   * Project management (GitHub actions tasks for project management related activates)
 
-## Proposal Process [@surapuramakhil] (https://github.com/surapuramakhil)
+## Proposal Process [@surapuramakhil](https://github.com/surapuramakhil)
 
 proposal are the features typically requires significant changes/development (takes 3 weeks to 12 weeks)
 
