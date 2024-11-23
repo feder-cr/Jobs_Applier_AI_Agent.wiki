@@ -1,6 +1,6 @@
 # AIHawk Community Planning 
 
-we will be using discord planning channel (https://discord.gg/FbgknGFMex) of discussions, board will be displayed on GitHub projects - board https://github.com/orgs/AIHawk-FOSS/projects/1/views/6
+we will be using discord planning channel(https://discord.gg/FbgknGFMex) of discussions, board will be displayed on GitHub projects - board https://github.com/orgs/AIHawk-FOSS/projects/1/views/6
 
 ## Planning
 * [@surapuramakhil](https://github.com/surapuramakhil)
