@@ -37,4 +37,4 @@ proposal are the features typically requires significant changes/development (ta
 * Please add your thoughts with attribution, so we can all collaborate!
 * Attempt to hold conversations on discord for transparency and to allow for more people to participate.
 
-[Best Licensing options] (https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/wiki/Common-Public-Licenses)
+[Best Licensing options](https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/wiki/Common-Public-Licenses)
