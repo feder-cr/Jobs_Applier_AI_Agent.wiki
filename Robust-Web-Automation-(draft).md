@@ -6,3 +6,4 @@ towards that step - they started performing class obfuscating class names with s
 https://github.com/AIHawk-FOSS/Auto_Jobs_Applier_AI_Agent/pull/957
 
 
+https://medium.com/geekculture/bypass-scraping-websites-that-has-css-class-names-change-frequently-d4877ecd6d8f shared by feder-cr
