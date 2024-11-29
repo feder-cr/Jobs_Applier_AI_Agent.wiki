@@ -13,7 +13,7 @@ Note: Ask AI - share html element code, ask AI to what rely on for making it rob
 
 List of interactions -> way to take
 
-get_jobs_form_page()-> 1. Find easy apply inside `<ul>`, find all ul, (which is wrapped with scrobale parent), 
+get_jobs_form_page()-> 1. Find easy apply inside `<ul>`, find all ul, (which is wrapped with scrolable parent), 
 What if there are many? -> 
 
 alternate -> position: static, flex, flex direction
