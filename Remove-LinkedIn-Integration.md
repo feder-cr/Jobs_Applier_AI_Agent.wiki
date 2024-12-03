@@ -9,8 +9,10 @@ git checkout -b remove-linkedin
 
 # Remove LinkedIn directory and output files
 
+```sh
 rm -rf src/job_portals/linkedIn
-rm -rf data_folder/output/*
+rm -rf data_folder/output/* #this needs to be done at individual level
+```
 
 # Selective approach, Remove LinkedIn references and git history
 
