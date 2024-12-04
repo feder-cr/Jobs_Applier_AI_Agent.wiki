@@ -42,6 +42,8 @@ git branch -m main
 by [@surapuramakhil](https://github.com/surapuramakhil)
 how about copying all project files leaving src/job_portals/linkedin. and doing git init.
 
+[@surapuramakhil](https://github.com/surapuramakhil) we should also consider **impact's** - I guess we won't be able to reopen any closed PRs - even it is not related to linkedin
+
 # 6. Force push to remote repository
 
 git push -f origin main
