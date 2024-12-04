@@ -2,10 +2,12 @@ Execute these commands to remove LinkedIn integration from the codebase:
 
 # Switch to main branch and create new feature branch
 
+```sh
 cd /Users/seanroberts/repositories/Auto_Jobs_Applier_AIHawk
 git checkout main
 git pull origin main
 git checkout -b remove-linkedin
+```
 
 # Remove LinkedIn directory and output files
 
