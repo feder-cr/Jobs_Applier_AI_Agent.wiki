@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. communication with LinkedIn (concerns need to be addressed, for unblocking our accounts) & promising accounts will be unlocked after this is done.
+1. communication with LinkedIn (concerns need to be addressed, for unblocking our accounts) & promising accounts will be unlocked "All accounts of the users who are related to this project".
 
 
 Execute these commands to remove LinkedIn integration from the codebase:
