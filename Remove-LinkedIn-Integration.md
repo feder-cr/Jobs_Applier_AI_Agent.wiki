@@ -1,3 +1,8 @@
+# Prerequisites
+
+1. communication with LinkedIn (concerns need to be addressed, for unblocking our accounts) & promising accounts will be unlocked after this is done.
+
+
 Execute these commands to remove LinkedIn integration from the codebase:
 
 # Switch to main branch and create new feature branch
