@@ -20,4 +20,9 @@ another tool covers more, the page says so.
 - [Cloud browser infrastructure for AI agents, explained](cloud-browser-infrastructure-for-ai-agents)
 - [Browserbase alternatives](browserbase-alternatives)
 - [Firecrawl vs an AI browser agent](firecrawl-vs-ai-browser-agents)
+- [Project Mariner is gone: what replaced it](project-mariner-is-gone)
+- [Manus alternatives](manus-alternatives)
+- [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
+- [AIHawk, reviewed honestly by its own wiki](aihawk-review)
+- [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
 

@@ -16,6 +16,11 @@
 - [Firecrawl vs an AI browser agent](firecrawl-vs-ai-browser-agents)
 - [Skyvern alternatives](skyvern-alternatives)
 - [Stagehand vs browser-use](stagehand-vs-browser-use)
+- [Project Mariner is gone: what replaced it](project-mariner-is-gone)
+- [Manus alternatives](manus-alternatives)
+- [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
+- [AIHawk, reviewed honestly by its own wiki](aihawk-review)
+- [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
 
 **When the Agent Gets Blocked**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
@@ -35,4 +40,9 @@
 - [Running AIHawk's browser from Claude Desktop](running-aihawk-with-claude-desktop)
 - [Running AIHawk's browser from Cursor](running-aihawk-with-cursor)
 - [Using an AI agent to hunt for apartments](ai-apartment-hunting)
+- [Getting website data into Google Sheets with an AI agent](website-data-to-google-sheets-ai-agent)
+- [Using an AI agent to download invoices from portals](ai-agent-download-invoices)
+- [AI agents for web research](ai-agent-web-research)
+- [Using an AI agent to test your own website](ai-agent-to-test-website)
+- [Running AIHawk's browser from Cline](running-aihawk-with-cline)
 
