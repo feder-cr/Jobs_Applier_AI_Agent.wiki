@@ -1,0 +1,20 @@
+# Alternatives and Comparisons
+
+The AI browser-agent space moves fast and most comparison content in it is
+written by a vendor ranking itself first. These pages try to be the exception,
+with one honest disclosure up front: AIHawk is a project in this space, so read
+every comparison here knowing who wrote it. Where a claim is made about another
+tool, it is checked against that tool's own documentation or source, and where
+another tool covers more, the page says so.
+
+- [OpenAI Operator alternatives](openai-operator-alternatives)
+- [Open-source Operator-style agents](openai-operator-open-source)
+- [Is OpenAI Operator still available?](is-openai-operator-still-available)
+- [OpenAI Operator vs Claude computer use](openai-operator-vs-claude-computer-use)
+- [browser-use alternatives](browser-use-alternatives)
+- [Choosing an AI browser agent](best-ai-browser-agent)
+- [Open-source AI browser agents](ai-browser-agent-open-source)
+- [Open-source computer-use agents](computer-use-agent-open-source)
+- [What is an AI web agent?](ai-web-agent-explained)
+- [AI browser agents vs traditional scraping](ai-browser-agents-vs-traditional-scraping)
+
