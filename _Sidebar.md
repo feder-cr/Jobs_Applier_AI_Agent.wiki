@@ -11,6 +11,11 @@
 - [Open-source computer-use agents](computer-use-agent-open-source)
 - [What is an AI web agent?](ai-web-agent-explained)
 - [AI browser agents vs traditional scraping](ai-browser-agents-vs-traditional-scraping)
+- [Cloud browser infrastructure for AI agents, explained](cloud-browser-infrastructure-for-ai-agents)
+- [Browserbase alternatives](browserbase-alternatives)
+- [Firecrawl vs an AI browser agent](firecrawl-vs-ai-browser-agents)
+- [Skyvern alternatives](skyvern-alternatives)
+- [Stagehand vs browser-use](stagehand-vs-browser-use)
 
 **When the Agent Gets Blocked**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
