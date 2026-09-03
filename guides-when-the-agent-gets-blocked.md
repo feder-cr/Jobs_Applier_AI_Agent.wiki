@@ -17,4 +17,5 @@ check, in what order.
 - [Agent retry loops trip rate limits, not fingerprints](agent-retry-loops-rate-limits)
 - [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
 - [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
+- [How LinkedIn detects bots, at the level you can reason about](linkedin-bot-detection)
 
