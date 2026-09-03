@@ -11,7 +11,6 @@ and what to expect before you spend model tokens finding out.
 - [Which model to use with AIHawk](which-model-to-use-with-aihawk)
 - [Browser problem or model problem?](browser-problem-or-model-problem)
 - [Running AIHawk's browser from Claude Code](running-aihawk-with-claude-code)
-- [Using AIHawk without an API key](using-aihawk-without-an-api-key)
 - [Extracting data to a CSV with an AI agent](how-to-extract-data-to-csv-with-an-ai-agent)
 - [Monitoring a page for changes with an AI agent](how-to-monitor-a-page-with-an-ai-agent)
 - [Running AIHawk's browser from Claude Desktop](running-aihawk-with-claude-desktop)

@@ -4,7 +4,7 @@ AIHawk brings the browser and you bring the model, from
 [OpenRouter](https://openrouter.ai) and nowhere else. If you set nothing, you get
 `z-ai/glm-4.6`: that is the default written into the source, and it sits at the
 cheap-and-capable end of the catalog rather than the flagship end. You override it
-with `--model` on either command, or the `AIHAWK_MODEL` environment variable, and
+with `--model` on `aihawk ui`, or the `AIHAWK_MODEL` environment variable, and
 any model id OpenRouter serves is legal. So the real question is not "which model
 does AIHawk support" - all of them - but which one is worth paying for on this
 kind of work, and that has a less obvious answer than the price sheet suggests.
@@ -122,11 +122,11 @@ criteria above do not.
 **What model does AIHawk use by default?** `z-ai/glm-4.6`, via OpenRouter. Set
 `--model` or `AIHAWK_MODEL` to use anything else OpenRouter serves.
 
-**Do I need an OpenRouter account?** For the real agent, yes - the model comes
-from OpenRouter and nowhere else in the current source. Without a key, `aihawk
-ui` still runs on a
-[literal-command placeholder](using-aihawk-without-an-api-key), which spends
-nothing.
+**Do I need an OpenRouter account?** For AIHawk's own interface, yes - the
+model comes from OpenRouter and nowhere else in the current source, and since
+0.4.0 `aihawk ui` refuses to start without a key. The spend-nothing routes are
+your assistant over MCP (its subscription is the model) and the
+invisible_playwright library (no model at all).
 
 **Is a frontier model worth it for browser automation?** Only when the
 transcript shows model-side failures on a cheaper one. On tasks the default
@@ -163,7 +163,6 @@ All retrieved 2026-09-03.
   `tests/test_key_isolation.py` (the key never reaching the browser process).
 
 **See also:** [browser problem or model problem?](browser-problem-or-model-problem),
-[using AIHawk without an API key](using-aihawk-without-an-api-key),
 [agent retry loops and rate limits](agent-retry-loops-rate-limits), and the
 rest of [Using the Agent](guides-using-the-agent).
 

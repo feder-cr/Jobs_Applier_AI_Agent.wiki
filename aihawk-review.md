@@ -17,8 +17,9 @@ AIHawk is an open-source AI web agent: you describe a task in plain
 language and it drives a real browser until the task is done. The
 repository sits at about 30,300 stars and 4,600 forks, has existed since
 August 2024, and is MIT licensed. The Python package `aihawk` is on PyPI
-at version 0.2.0, published 3 September 2026, requiring Python 3.11 or
-newer.
+at version 0.3.0, published 3 September 2026, requiring Python 3.11 or
+newer; the repository's main branch already carries 0.4.0, and the
+statements below that name a version say which one they describe.
 
 One factual line on where it came from, because the repository description
 still says it: the project was born as an AI web agent that applied to
@@ -90,9 +91,10 @@ it is what the product is.
 - **No macOS.** Windows x86_64 and Linux x86_64/arm64 only; the last
   macOS engine build was `firefox-20`, and support ended. A Mac user
   cannot run the standalone product today.
-- **The keyless mode is a demo, not a product.** `uvx aihawk ui` without
-  a key runs a placeholder that takes literal commands; real work needs
-  an OpenRouter key or an MCP assistant, and tokens cost money.
+- **There is no free mode.** Since 0.4.0 `uvx aihawk ui` refuses to start
+  without an OpenRouter key: an agent is a model with a browser, and tokens
+  cost money. Driving the browser by hand without a model is the
+  invisible_playwright library's job, not this product's.
 - **The browser is a quarter-gigabyte separate download** that arrives on
   first use unless you pre-fetch it (`uvx invisible-playwright fetch`),
   and a slow connection can time out confusingly on the first task.
@@ -192,16 +194,14 @@ who also maintains the patched-Firefox engine and this wiki - which is
 exactly the conflict declared in the first line.
 
 **See also:** [Which model to use with AIHawk](which-model-to-use-with-aihawk)
-for the token-cost side of the decision,
-[Using AIHawk without an API key](using-aihawk-without-an-api-key) for
-what the keyless mode really is, and
+for the token-cost side of the decision, and
 [Running AIHawk with Claude Code](running-aihawk-with-claude-code) for
 the MCP route.
 
 ## Sources
 
 - The [AIHawk repository](https://github.com/feder-cr/AIHawk): README, LICENSE, `pyproject.toml` and `tests/test_key_isolation.py` read in the working tree on 2026-09-03; stars, forks, license and creation date read via the GitHub API the same day.
-- [`aihawk` on PyPI](https://pypi.org/project/aihawk/), version 0.2.0 metadata fetched via the PyPI JSON API 2026-09-03.
+- [`aihawk` on PyPI](https://pypi.org/project/aihawk/), version 0.3.0 metadata checked against the index 2026-09-04.
 - The relicense commit ("Relicense under MIT", dated 2026-09-02) in the repository history, and the README's license section stating the AGPL-3.0 boundary for earlier distributions, both read 2026-09-03.
 - For comparative claims about other tools, the pages linked above carry their own dated sources; none are repeated here.
 
