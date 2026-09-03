@@ -29,6 +29,12 @@
 - [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
 - [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
 
+**Job Application Automation**
+- [Automating job applications with Claude](automate-job-applications-with-claude)
+- [Automating job applications with ChatGPT](automate-job-applications-with-chatgpt)
+- [Automating job applications in Python](automate-job-applications-python)
+- [The open-source job application bot, and what it became](open-source-job-application-bot)
+
 **Using the Agent**
 - [Getting an AI agent to fill out forms](ai-agent-fill-out-forms)
 - [Which model to use with AIHawk](which-model-to-use-with-aihawk)
