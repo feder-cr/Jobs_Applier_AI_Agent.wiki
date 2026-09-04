@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-**Alternatives and Comparisons**
+**[Alternatives and Comparisons](guides-alternatives-and-comparisons)**
 - [OpenAI Operator alternatives](openai-operator-alternatives)
 - [Open-source Operator-style agents](openai-operator-open-source)
 - [Is OpenAI Operator still available?](is-openai-operator-still-available)
@@ -22,14 +22,14 @@
 - [AIHawk, reviewed honestly by its own wiki](aihawk-review)
 - [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
 
-**When the Agent Gets Blocked**
+**[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
 - [The timing signal AI agents give off](ai-agent-timing-signal)
 - [Agent retry loops trip rate limits, not fingerprints](agent-retry-loops-rate-limits)
 - [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
 - [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
 
-**Using the Agent**
+**[Using the Agent](guides-using-the-agent)**
 - [Getting an AI agent to fill out forms](ai-agent-fill-out-forms)
 - [Which model to use with AIHawk](which-model-to-use-with-aihawk)
 - [Browser problem or model problem?](browser-problem-or-model-problem)
