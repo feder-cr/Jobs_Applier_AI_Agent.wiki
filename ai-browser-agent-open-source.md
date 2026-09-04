@@ -193,8 +193,11 @@ repository page on that date.
 
 **See also:** [open-source computer-use agents](computer-use-agent-open-source),
 [what is an AI web agent?](ai-web-agent-explained),
-[choosing an AI browser agent](best-ai-browser-agent), and
-[browser-use alternatives](browser-use-alternatives).
+[choosing an AI browser agent](best-ai-browser-agent),
+[browser-use alternatives](browser-use-alternatives), and - if you landed
+here from Operator's shutdown -
+[open-source Operator-style agents](openai-operator-open-source), which
+frames the overlapping repos by what Operator specifically did.
 
 ---
 
