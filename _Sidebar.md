@@ -21,6 +21,9 @@
 - [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
 - [AIHawk, reviewed honestly by its own wiki](aihawk-review)
 - [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
+- [AI browser agent vs RPA: which one fits the job](ai-browser-agent-vs-rpa)
+- [AI browser agent vs n8n, Zapier and Make](ai-browser-agent-vs-no-code-automation)
+- [Vercel agent-browser alternatives, compared honestly](agent-browser-alternatives)
 
 **[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
@@ -50,4 +53,11 @@
 - [Posting to X with an AI agent](ai-agent-post-to-x)
 - [Automating LinkedIn posts: read this first](automating-linkedin-posts-read-this-first)
 - [Appointment bots: what they are and what an agent can legitimately do](appointment-bots-explained)
+- [Track prices across sites with an AI agent](ai-agent-price-tracking)
+- [Build a lead list with an AI browser agent](ai-agent-lead-list)
+- [Run an AI browser agent on a schedule](run-ai-agent-on-a-schedule)
+- [Run an AI browser agent with a local LLM](ai-browser-agent-local-llm)
+- [Should you log your AI agent into your accounts?](should-you-log-your-ai-agent-into-accounts)
+- [How to write a task an AI browser agent can follow](writing-tasks-for-an-ai-browser-agent)
+- [Move data between two web apps with an AI agent](move-data-between-web-apps-with-an-ai-agent)
 
