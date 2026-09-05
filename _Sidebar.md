@@ -56,7 +56,7 @@
 - [Track prices across sites with an AI agent](ai-agent-price-tracking)
 - [Build a lead list with an AI browser agent](ai-agent-lead-list)
 - [Run an AI browser agent on a schedule](run-ai-agent-on-a-schedule)
-- [Run an AI browser agent with a local LLM](ai-browser-agent-local-llm)
+- [AI browser agent with a local LLM: what changes](ai-browser-agent-local-llm)
 - [Should you log your AI agent into your accounts?](should-you-log-your-ai-agent-into-accounts)
 - [How to write a task an AI browser agent can follow](writing-tasks-for-an-ai-browser-agent)
 - [Move data between two web apps with an AI agent](move-data-between-web-apps-with-an-ai-agent)

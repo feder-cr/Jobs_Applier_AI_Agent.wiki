@@ -1,4 +1,4 @@
-# Run an AI browser agent with a local LLM
+# AI browser agent with a local LLM: what changes
 
 A local model changes exactly one thing about this browser: where the model runs.
 AIHawk's own interface only ever calls OpenRouter, there is no local-model flag. To
@@ -121,7 +121,7 @@ reliably here.
 step with no model against the library: if it reproduces, the browser side is at
 fault regardless of any model; if not, the model was the variable.
 
-**See also:** [Which model to use with AIHawk](which-model-to-use-with-aihawk),
+**See also:** [running an agent unattended on a schedule](run-ai-agent-on-a-schedule) for the other half of the running question, [Which model to use with AIHawk](which-model-to-use-with-aihawk),
 [Browser problem or model problem?](browser-problem-or-model-problem), and
 [Running AIHawk's browser from Claude Code](running-aihawk-with-claude-code).
 

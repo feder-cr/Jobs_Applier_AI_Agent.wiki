@@ -72,7 +72,7 @@ Task-shaped guides for putting an AI agent to work on real websites.
 - [Build a lead list with an AI browser agent](ai-agent-lead-list)
 - [Move data between two web apps with an AI agent](move-data-between-web-apps-with-an-ai-agent)
 - [Run an AI browser agent on a schedule](run-ai-agent-on-a-schedule)
-- [Run an AI browser agent with a local LLM](ai-browser-agent-local-llm)
+- [AI browser agent with a local LLM: what changes](ai-browser-agent-local-llm)
 - [Should you log your AI agent into your accounts?](should-you-log-your-ai-agent-into-accounts)
 - [Which model to use with AIHawk](which-model-to-use-with-aihawk)
 - [Browser problem or model problem?](browser-problem-or-model-problem)
