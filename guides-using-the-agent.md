@@ -27,4 +27,6 @@ and what to expect before you spend model tokens finding out.
 - [Posting to X with an AI agent](ai-agent-post-to-x)
 - [Automating LinkedIn posts: read this first](automating-linkedin-posts-read-this-first)
 - [Appointment bots: what they are and what an agent can legitimately do](appointment-bots-explained)
+- [The MCP server: config blocks, settings, tools](mcp-server)
+- [How the tools are shaped, and why](mcp-tool-design)
 
