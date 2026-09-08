@@ -1,5 +1,7 @@
 # Appointment bots: what they are and what an agent can legitimately do
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/appointment-bots-explained.png" width="1" height="1" alt="">
+
 Searches about appointment bots almost always mean one of two systems:
 embassy and consulate visa-appointment calendars, or DMV-type government
 booking sites, both defined by the same shortage of open slots. Around that

@@ -1,5 +1,7 @@
 # Posting to Facebook with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/post-to-facebook-with-an-ai-agent.png" width="1" height="1" alt="">
+
 Whether an AI agent should post to Facebook for you depends on one question
 with a verifiable answer: are you posting as a Page or as a personal profile?
 The two surfaces have opposite answers, both checked against Meta's own

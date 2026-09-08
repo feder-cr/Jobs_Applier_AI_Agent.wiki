@@ -1,5 +1,7 @@
 # Build a lead list with an AI browser agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-lead-list.png" width="1" height="1" alt="">
+
 A lead list is rows of public information about organizations worth
 contacting: company name, sector, a public contact page, and one fact worth
 citing in an outreach email. A browser agent reads company pages, directories

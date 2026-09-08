@@ -1,5 +1,7 @@
 # Cloud browser infrastructure for AI agents, explained
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/cloud-browser-infrastructure-for-ai-agents.png" width="1" height="1" alt="">
+
 Search for "browser infrastructure for AI agents" and every result is a vendor
 describing itself. That is not a criticism of the vendors; it is just what
 happens in a young category where the only people writing about the layer are

@@ -1,5 +1,7 @@
 # browser-use alternatives
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/browser-use-alternatives.png" width="1" height="1" alt="">
+
 Start with the part a page like this usually buries: browser-use is good. It
 is the most adopted open-source browser agent by a wide margin - roughly 112k
 GitHub stars when read on 2026-09-03, MIT licensed, actively developed, backed

@@ -1,5 +1,7 @@
 # Agent retry loops trip rate limits, not fingerprints
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/agent-retry-loops-rate-limits.png" width="1" height="1" alt="">
+
 An agent whose browser looks like a real person's will still get blocked if it asks
 for the same page thirty times in ten seconds. That block has nothing to do with the
 fingerprint. It is a counter.

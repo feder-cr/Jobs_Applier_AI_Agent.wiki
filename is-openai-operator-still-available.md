@@ -1,5 +1,7 @@
 # Is OpenAI Operator still available?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/is-openai-operator-still-available.png" width="1" height="1" alt="">
+
 No. Operator was shut down on 31 August 2025, about seven months after it
 launched. The capability moved into ChatGPT agent, which was itself removed in
 early August 2026. Atlas, OpenAI's standalone AI browser, shut down on

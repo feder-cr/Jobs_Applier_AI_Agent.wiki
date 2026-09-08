@@ -1,5 +1,7 @@
 # Posting to X with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-post-to-x.png" width="1" height="1" alt="">
+
 X is the platform where the API-versus-agent question is genuinely close,
 so this page does the arithmetic instead of picking a side first. X has a
 real, working write API; it costs money per request; and X publishes a

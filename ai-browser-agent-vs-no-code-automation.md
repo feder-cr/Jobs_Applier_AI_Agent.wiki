@@ -1,5 +1,7 @@
 # AI browser agent vs n8n, Zapier and Make
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agent-vs-no-code-automation.png" width="1" height="1" alt="">
+
 These are not really competitors. They sit at different layers of the same
 stack. n8n, Zapier and Make connect systems that already speak an API and
 fire on an event. A browser agent takes over where no connector exists and

@@ -1,5 +1,7 @@
 # What is an AI web agent?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-web-agent-explained.png" width="1" height="1" alt="">
+
 An AI web agent is a language model in a loop with a browser. You give it a goal in
 plain language. It looks at the current page, decides one action, the browser
 performs that action, and the model looks again. The loop repeats until the goal is

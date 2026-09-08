@@ -1,5 +1,7 @@
 # Using an AI agent to download invoices from portals
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-download-invoices.png" width="1" height="1" alt="">
+
 The chore is easy to describe and miserable to do: some number of supplier
 portals, each with its own login, its own idea of where "Billing" lives, and
 its own way of presenting last month's invoice. Once a month somebody walks

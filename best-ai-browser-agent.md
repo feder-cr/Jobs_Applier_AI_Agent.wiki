@@ -1,5 +1,7 @@
 # Choosing an AI browser agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/best-ai-browser-agent.png" width="1" height="1" alt="">
+
 There is no best AI browser agent, and a page that names one without asking
 about your task is selling something. What exists is a small set of axes on
 which the real tools genuinely differ, and once you place your task on those

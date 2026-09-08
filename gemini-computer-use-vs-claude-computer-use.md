@@ -1,5 +1,7 @@
 # Gemini computer use vs Claude computer use
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/gemini-computer-use-vs-claude-computer-use.png" width="1" height="1" alt="">
+
 This series has compared a dead product to a living tool before. This page
 is the other kind: both sides exist, both are documented, and both were
 verified against the vendors' own pages for this comparison on 2026-09-03.

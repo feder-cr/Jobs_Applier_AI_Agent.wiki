@@ -1,5 +1,7 @@
 # Vercel agent-browser alternatives, compared honestly
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/agent-browser-alternatives.png" width="1" height="1" alt="">
+
 Vercel's agent-browser is a native Rust command-line tool that gives an AI
 agent a browser to drive, published under Apache-2.0. The alternatives doing
 the same job are browser-use, Microsoft's Playwright MCP server, Stagehand

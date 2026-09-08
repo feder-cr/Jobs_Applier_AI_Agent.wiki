@@ -1,5 +1,7 @@
 # Run an AI browser agent on a schedule
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/run-ai-agent-on-a-schedule.png" width="1" height="1" alt="">
+
 AIHawk's own interface has no headless mode: since 0.3.0 it is `uvx aihawk ui`, a chat
 window for a person watching, not a cron target. A scheduled run means one of two
 routes instead: a non-interactive assistant command that still spends tokens, or the

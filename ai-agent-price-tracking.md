@@ -1,5 +1,7 @@
 # Track prices across sites with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-price-tracking.png" width="1" height="1" alt="">
+
 Prices hide behind things a plain HTTP request never renders: a widget that
 swaps in a discount after a script runs, a country redirect that changes the
 currency, a login wall around a member price. A browser agent opens the page

@@ -1,5 +1,7 @@
 # AI agents for web research
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-web-research.png" width="1" height="1" alt="">
+
 "AI agent for web research" names two different machines, and buying the wrong
 one wastes either money or an afternoon. The first is a search-API pipeline:
 it queries search engines, fetches the result pages, and synthesizes a report.

@@ -1,5 +1,7 @@
 # browser-use getting blocked: what you can and cannot change
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/browser-use-getting-blocked.png" width="1" height="1" alt="">
+
 If your browser-use agent works on your laptop and gets challenge pages on a server,
 the problem is usually not the agent and not the prompt. It is the browser it drives
 and the machine that browser runs on - and only some of that is reachable from

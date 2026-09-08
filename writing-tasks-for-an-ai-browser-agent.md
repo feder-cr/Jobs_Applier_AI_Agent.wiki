@@ -1,5 +1,7 @@
 # How to write a task an AI browser agent can follow
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/writing-tasks-for-an-ai-browser-agent.png" width="1" height="1" alt="">
+
 Name the exact starting URL instead of asking it to search, say what "done"
 looks like, and state the output shape you want. Tell it what to do when
 data is missing, describe any interaction the page demands, keep one task to

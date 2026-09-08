@@ -1,5 +1,7 @@
 # Move data between two web apps with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/move-data-between-web-apps-with-an-ai-agent.png" width="1" height="1" alt="">
+
 When neither app has an API, an AI agent can move data between them: read each row on the source, transform it, type it into the target, then read the target back to confirm the write landed. It suits a few hundred rows, not a pipeline; where both sides have an API, the API always wins.
 
 ## When this is actually the right tool

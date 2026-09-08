@@ -1,5 +1,7 @@
 # Manus alternatives
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/manus-alternatives.png" width="1" height="1" alt="">
+
 People search for a Manus alternative for two different reasons, and they
 need different answers. The first group hit a limit in the product: cost,
 task fit, or the ceiling any hosted agent has. The second group watched the

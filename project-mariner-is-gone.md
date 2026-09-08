@@ -1,5 +1,7 @@
 # Project Mariner is gone: what replaced it
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/project-mariner-is-gone.png" width="1" height="1" alt="">
+
 Project Mariner is gone. Google's own landing page for the experiment records
 the service as shut down on 4 May 2026, and the capability did not die with
 it: it was folded into Gemini Agent inside the Gemini app, into Chrome's

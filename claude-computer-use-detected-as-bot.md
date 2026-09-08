@@ -1,5 +1,7 @@
 # Claude computer use detected as a bot
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/claude-computer-use-detected-as-bot.png" width="1" height="1" alt="">
+
 If Claude computer use is getting challenge pages or blocks, the cause is almost
 certainly not the thing most bot-detection advice tells you to check. A
 coordinate-clicking agent never sets off the classic automation flags, because it

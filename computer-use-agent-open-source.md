@@ -1,5 +1,7 @@
 # Open-source computer-use agents
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/computer-use-agent-open-source.png" width="1" height="1" alt="">
+
 A computer-use agent looks at a screenshot and clicks coordinates. That single design
 choice separates it from the browser agents on
 [the sibling page](ai-browser-agent-open-source): a browser agent reads page

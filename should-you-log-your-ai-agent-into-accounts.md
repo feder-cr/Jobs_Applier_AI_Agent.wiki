@@ -1,5 +1,7 @@
 # Should you log your AI agent into your accounts?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/should-you-log-your-ai-agent-into-accounts.png" width="1" height="1" alt="">
+
 Yes, if you treat the login as a capability grant, not a formality: a session
 lets the agent do anything you could do while signed in, including a misread
 page taking an unwanted action. The real risks are narrow and known, and a

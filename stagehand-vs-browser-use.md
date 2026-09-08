@@ -1,5 +1,7 @@
 # Stagehand vs browser-use
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/stagehand-vs-browser-use.png" width="1" height="1" alt="">
+
 This comparison reads like a rivalry and mostly is not one. Both projects
 are MIT licensed, actively maintained, and descended from the same idea of
 putting an LLM in charge of a Playwright-driven Chromium browser. The real

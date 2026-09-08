@@ -1,5 +1,7 @@
 # Open-source Operator-style agents
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/openai-operator-open-source.png" width="1" height="1" alt="">
+
 Operator is gone, but the thing it demonstrated - tell an AI what you want,
 watch it drive a browser until it is done - is now better represented in open
 source than it ever was as a hosted preview. This page goes through the open

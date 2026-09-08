@@ -1,5 +1,7 @@
 # Posting to Instagram with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/post-to-instagram-with-an-ai-agent.png" width="1" height="1" alt="">
+
 Instagram is the platform where this wiki's honesty costs it the most, so
 here is the summary up front. If you have a professional account, an official
 publishing API exists and is the right tool. If you have a personal account,

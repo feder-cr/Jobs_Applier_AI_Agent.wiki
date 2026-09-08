@@ -1,5 +1,7 @@
 # Why does my AI agent get blocked?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/why-does-my-ai-agent-get-blocked.png" width="1" height="1" alt="">
+
 Because of one of four things, and they are genuinely independent: the browser's
 fingerprint, the IP's reputation, the volume of requests, or the rhythm of the
 actions. A site can flag any one of them on its own, fixing one buys you nothing on

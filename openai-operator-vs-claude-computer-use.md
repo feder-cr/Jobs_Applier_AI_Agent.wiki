@@ -1,5 +1,7 @@
 # OpenAI Operator vs Claude computer use
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/openai-operator-vs-claude-computer-use.png" width="1" height="1" alt="">
+
 This comparison is lopsided in a way most pages about it do not admit: one
 side no longer exists. OpenAI Operator shut down on 31 August 2025, and the
 agent mode that absorbed it was removed from ChatGPT in August 2026. Claude

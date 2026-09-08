@@ -1,5 +1,7 @@
 # Monitoring a page for changes with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/how-to-monitor-a-page-with-an-ai-agent.png" width="1" height="1" alt="">
+
 Start with the uncomfortable half: if the question is "tell me when this page
 changes at all," an AI agent is the wrong tool. A diff-based monitor fetches the
 page, compares it to the last fetch, and notifies on difference, at effectively

@@ -1,5 +1,7 @@
 # Running AIHawk's browser from Cline
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/running-aihawk-with-cline.png" width="1" height="1" alt="">
+
 Cline, the open-source coding agent that lives in VS Code, takes its MCP
 servers as JSON entries under an `mcpServers` key, edited from inside the
 extension: the MCP Servers icon in Cline's top toolbar, then the Configure

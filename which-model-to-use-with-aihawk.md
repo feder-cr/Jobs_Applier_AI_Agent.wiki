@@ -1,5 +1,7 @@
 # Which model to use with AIHawk
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/which-model-to-use-with-aihawk.png" width="1" height="1" alt="">
+
 AIHawk brings the browser and you bring the model, from
 [OpenRouter](https://openrouter.ai) and nowhere else. If you set nothing, you get
 `z-ai/glm-5.3-flash`: that is the default written into the source, and it sits at

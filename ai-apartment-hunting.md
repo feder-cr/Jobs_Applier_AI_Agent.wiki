@@ -1,5 +1,7 @@
 # Using an AI agent to hunt for apartments
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-apartment-hunting.png" width="1" height="1" alt="">
+
 Apartment hunting is a reading problem wearing a browsing costume. The work
 is not clicking through listings; it is holding forty of them in your head
 against a dozen criteria - budget, commute, floor, pets, lease length,

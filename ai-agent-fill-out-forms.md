@@ -1,5 +1,7 @@
 # Getting an AI agent to fill out forms
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-fill-out-forms.png" width="1" height="1" alt="">
+
 Filling a form is the task people reach for first with a web agent, and it is both
 easier and harder than it looks: easier because a well-built form is the most
 structured thing on the web, harder because forms are where sites concentrate their

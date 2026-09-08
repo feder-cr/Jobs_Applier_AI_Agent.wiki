@@ -1,5 +1,7 @@
 # Browserbase alternatives
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/browserbase-alternatives.png" width="1" height="1" alt="">
+
 "Browserbase alternatives" is two different searches wearing one query, and
 the honest first step is deciding which one is yours. Either you need what
 Browserbase actually sells - managed browser fleets in the cloud - and want a

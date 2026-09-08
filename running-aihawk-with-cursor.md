@@ -1,5 +1,7 @@
 # Running AIHawk's browser from Cursor
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/running-aihawk-with-cursor.png" width="1" height="1" alt="">
+
 Cursor reads MCP servers from a JSON file, at one of two levels its docs
 define: `.cursor/mcp.json` inside a project, for tools scoped to that project,
 or `~/.cursor/mcp.json` in your home directory, for tools available everywhere.

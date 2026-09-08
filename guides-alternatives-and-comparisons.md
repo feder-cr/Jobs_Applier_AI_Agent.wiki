@@ -1,5 +1,7 @@
 # Alternatives and Comparisons
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/guides-alternatives-and-comparisons.png" width="1" height="1" alt="">
+
 The AI browser-agent space moves fast and most comparison content in it is
 written by a vendor ranking itself first. These pages try to be the exception,
 with one honest disclosure up front: AIHawk is a project in this space, so read

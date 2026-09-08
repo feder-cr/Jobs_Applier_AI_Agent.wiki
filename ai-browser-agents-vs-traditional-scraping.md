@@ -1,5 +1,7 @@
 # AI browser agents vs traditional scraping
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agents-vs-traditional-scraping.png" width="1" height="1" alt="">
+
 A scripted scraper is nearly free per page and expensive per change. An AI browser
 agent is expensive per page and nearly free per change. Almost every practical
 question about choosing between them unwinds from that one asymmetry, so this page

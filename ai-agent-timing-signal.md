@@ -1,5 +1,7 @@
 # The timing signal AI agents give off
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-timing-signal.png" width="1" height="1" alt="">
+
 The browser under your agent can be flawless - a real engine, a real fingerprint, a
 clean driver surface - and the session can still read as automated for a reason that
 has nothing to do with the browser: the rhythm of the loop driving it.

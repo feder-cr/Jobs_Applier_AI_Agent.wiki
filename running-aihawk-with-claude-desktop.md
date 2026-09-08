@@ -1,5 +1,7 @@
 # Running AIHawk's browser from Claude Desktop
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/running-aihawk-with-claude-desktop.png" width="1" height="1" alt="">
+
 Claude Desktop does not take the one-line command that Claude Code does; it
 reads its MCP servers from a JSON settings file. The exact block to paste and
 the file it goes in are documented once, in the

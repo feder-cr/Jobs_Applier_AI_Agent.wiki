@@ -1,5 +1,7 @@
 # Skyvern alternatives
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/skyvern-alternatives.png" width="1" height="1" alt="">
+
 Skyvern keeps one of the most honest sentences in this category near the top
 of its README, and this page is organized around it: "All of the core logic
 powering Skyvern is available in this open source repository licensed under

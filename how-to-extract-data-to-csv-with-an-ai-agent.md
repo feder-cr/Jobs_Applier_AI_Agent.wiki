@@ -1,5 +1,7 @@
 # Extracting data to a CSV with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/how-to-extract-data-to-csv-with-an-ai-agent.png" width="1" height="1" alt="">
+
 The instruction is one sentence: "go to this page, pull every item's name and
 price into a CSV." The agent reads the page's structure, walks the pagination
 if there is any, and hands you the rows. That part genuinely works. The rest of

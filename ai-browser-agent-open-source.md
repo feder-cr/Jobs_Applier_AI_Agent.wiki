@@ -1,5 +1,7 @@
 # Open-source AI browser agents
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agent-open-source.png" width="1" height="1" alt="">
+
 An AI browser agent is a language model wired to a real browser: you state a goal in
 plain language, the model looks at the page, decides an action, the browser performs
 it, and the loop repeats until the goal is done or the model gives up. This page maps

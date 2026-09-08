@@ -1,5 +1,7 @@
 # AIHawk, reviewed honestly by its own wiki
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/aihawk-review.png" width="1" height="1" alt="">
+
 This page is the project reviewing itself: it lives on AIHawk's wiki and is
 written by AIHawk's maintainers, so it is the most conflicted review of
 AIHawk you will find. It exists anyway because most of what ranks for

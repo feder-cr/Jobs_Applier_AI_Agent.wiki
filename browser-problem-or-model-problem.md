@@ -1,5 +1,7 @@
 # Browser problem or model problem?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/browser-problem-or-model-problem.png" width="1" height="1" alt="">
+
 When an agent task fails, one of two very different things broke: the browser
 side (the page never arrived, or arrived hostile) or the model side (the page
 was fine and the model mishandled it). The fixes have nothing in common -

@@ -1,5 +1,7 @@
 # OpenAI Operator alternatives
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/openai-operator-alternatives.png" width="1" height="1" alt="">
+
 If you are looking for an Operator alternative in September 2026, you are really
 looking for the capability Operator demonstrated: you describe a task in plain
 language and an AI drives a real browser until the task is done. Operator itself

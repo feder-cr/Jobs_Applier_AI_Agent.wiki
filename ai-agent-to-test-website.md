@@ -1,5 +1,7 @@
 # Using an AI agent to test your own website
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-to-test-website.png" width="1" height="1" alt="">
+
 "Go to my app, register an account, add an item to the cart, and tell me
 everything that broke or confused you." That sentence is a test plan, and an
 agent with a real browser will execute it against your dev server right now,

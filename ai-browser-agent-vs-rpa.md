@@ -1,5 +1,7 @@
 # AI browser agent vs RPA: which one fits the job
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agent-vs-rpa.png" width="1" height="1" alt="">
+
 RPA records a fixed sequence of clicks on one version of a screen and repeats it exactly, forever, until the screen changes. An AI browser agent reads whatever is on the page and decides what to click, which costs more per run but survives changes that would break a recorded path. Pick by volume and how often the page changes.
 
 This wiki is maintained by the people who build [AIHawk](https://github.com/feder-cr/AIHawk); the goal is a fair split of where each approach wins, not a pitch for one side.

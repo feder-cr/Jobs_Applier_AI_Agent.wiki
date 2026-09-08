@@ -1,5 +1,7 @@
 # Firecrawl vs an AI browser agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/firecrawl-vs-ai-browser-agents.png" width="1" height="1" alt="">
+
 Here is the answer before the article. If your task is "URLs go in,
 LLM-ready content comes out" - feeding a RAG pipeline, summarizing pages,
 building a corpus - Firecrawl or something shaped like it wins over a browser

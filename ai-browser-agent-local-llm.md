@@ -1,5 +1,7 @@
 # AI browser agent with a local LLM: what changes
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agent-local-llm.png" width="1" height="1" alt="">
+
 A local model changes exactly one thing about this browser: where the model runs.
 AIHawk's own interface only ever calls OpenRouter, there is no local-model flag. To
 actually drive this browser with a model on your own machine, you attach it to an

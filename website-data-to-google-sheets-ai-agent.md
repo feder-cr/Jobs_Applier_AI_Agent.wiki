@@ -1,5 +1,7 @@
 # Getting website data into Google Sheets with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/website-data-to-google-sheets-ai-agent.png" width="1" height="1" alt="">
+
 You want numbers that live on a web page to end up in rows of a Google Sheet.
 That is the whole task, and this page is about the paths to it, ordered by
 cost, with the agent route described exactly as it works rather than as a

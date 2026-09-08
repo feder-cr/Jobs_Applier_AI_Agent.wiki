@@ -1,5 +1,7 @@
 # Automating LinkedIn posts: read this first
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/automating-linkedin-posts-read-this-first.png" width="1" height="1" alt="">
+
 "Automate LinkedIn posts" is a search a lot of people make on their way to a
 browser agent, and the honest first page for that search is not a tutorial. You
 will find no walkthrough here, no prompts, no configuration and no steps, and

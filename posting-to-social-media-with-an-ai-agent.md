@@ -1,5 +1,7 @@
 # Posting to social media with an AI agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/posting-to-social-media-with-an-ai-agent.png" width="1" height="1" alt="">
+
 You wrote something and you want it on your own social accounts without opening
 five tabs and pasting five times. Three genuinely different routes exist:
 official platform APIs, scheduler tools, and an AI agent driving a real

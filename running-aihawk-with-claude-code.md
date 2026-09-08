@@ -1,5 +1,7 @@
 # Running AIHawk's browser from Claude Code
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/running-aihawk-with-claude-code.png" width="1" height="1" alt="">
+
 If you already use Claude Code, you do not need AIHawk's interface, its CLI, or
 an OpenRouter key. Claude Code brings the model; you add the browser to it. The
 browser is the same MCP server AIHawk itself talks to -

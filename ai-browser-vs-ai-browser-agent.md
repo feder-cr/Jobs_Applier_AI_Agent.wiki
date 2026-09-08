@@ -1,5 +1,7 @@
 # AI browser vs AI browser agent: which one do you want?
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-vs-ai-browser-agent.png" width="1" height="1" alt="">
+
 The two terms get used interchangeably and they name opposite things. An
 **AI browser** is a browser you use, with an AI built into the window:
 you do the browsing, it summarizes, answers, and increasingly offers to

@@ -1,5 +1,7 @@
 # The MCP server
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/mcp-server.png" width="1" height="1" alt="">
+
 A stealth Firefox as an [MCP](https://modelcontextprotocol.io) server. Add it to
 Claude Code, Claude Desktop, Codex, Cursor or any other MCP client, and your
 assistant gets a real browser: tabs, navigation, reading, clicking, typing,

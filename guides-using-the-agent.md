@@ -1,5 +1,7 @@
 # Using the Agent
 
+<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/guides-using-the-agent.png" width="1" height="1" alt="">
+
 Task-shaped guides: a concrete thing you want done, and how an AI agent with a
 real browser actually does it. Worked examples, with the real transcripts and
 the files they produced, live in the repository's
