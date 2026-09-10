@@ -35,4 +35,5 @@ another tool covers more, the page says so.
 - [What an autonomous browser agent can and cannot do](autonomous-browser-agent)
 - [What is actually free in the agent stack](what-is-free-in-the-agent-stack)
 - [browser-use on GitHub: what the repo actually gives you](browser-use-github)
+- [Playwright MCP vs Chrome DevTools MCP: different jobs](playwright-mcp-vs-chrome-devtools-mcp)
 

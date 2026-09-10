@@ -32,6 +32,7 @@
 - [Autonomous browser agents: the four rungs of autonomy](autonomous-browser-agent)
 - [What is actually free in the AI browser agent stack](what-is-free-in-the-agent-stack)
 - [browser-use on GitHub: what the repo actually gives you](browser-use-github)
+- [Playwright MCP vs Chrome DevTools MCP: different jobs](playwright-mcp-vs-chrome-devtools-mcp)
 
 **[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
