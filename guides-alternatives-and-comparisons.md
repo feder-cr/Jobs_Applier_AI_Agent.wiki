@@ -34,4 +34,5 @@ another tool covers more, the page says so.
 - [Playwright MCP alternatives](playwright-mcp-alternative)
 - [What an autonomous browser agent can and cannot do](autonomous-browser-agent)
 - [What is actually free in the agent stack](what-is-free-in-the-agent-stack)
+- [browser-use on GitHub: what the repo actually gives you](browser-use-github)
 
