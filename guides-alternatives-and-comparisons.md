@@ -27,4 +27,11 @@ another tool covers more, the page says so.
 - [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
 - [AIHawk, reviewed honestly by its own wiki](aihawk-review)
 - [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
+- [What is an agentic browser?](what-is-an-agentic-browser)
+- [Open-source agentic browsers](agentic-browser-open-source)
+- [Choosing an MCP server for browser automation](best-mcp-server-for-browser-automation)
+- [Stealth MCP servers compared](stealth-mcp-servers-compared)
+- [Playwright MCP alternatives](playwright-mcp-alternative)
+- [What an autonomous browser agent can and cannot do](autonomous-browser-agent)
+- [What is actually free in the agent stack](what-is-free-in-the-agent-stack)
 

@@ -24,6 +24,13 @@
 - [AI browser agent vs RPA: which one fits the job](ai-browser-agent-vs-rpa)
 - [AI browser agent vs n8n, Zapier and Make](ai-browser-agent-vs-no-code-automation)
 - [Vercel agent-browser alternatives, compared honestly](agent-browser-alternatives)
+- [What is an agentic browser? Definition and the two kinds](what-is-an-agentic-browser)
+- [Open-source agentic browsers: the three layers, compared](agentic-browser-open-source)
+- [Choosing an MCP server for browser automation: four axes](best-mcp-server-for-browser-automation)
+- [Stealth MCP servers compared: Camoufox, nodriver, Patchright](stealth-mcp-servers-compared)
+- [Playwright MCP alternatives, and the three you don't need](playwright-mcp-alternative)
+- [Autonomous browser agents: the four rungs of autonomy](autonomous-browser-agent)
+- [What is actually free in the AI browser agent stack](what-is-free-in-the-agent-stack)
 
 **[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
@@ -31,6 +38,10 @@
 - [Agent retry loops trip rate limits, not fingerprints](agent-retry-loops-rate-limits)
 - [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
 - [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
+- [Playwright MCP session blocked: four causes, four fixes](playwright-mcp-blocked)
+- [Playwright MCP and captchas: what actually gets you past](playwright-mcp-and-captchas)
+- [Cloudflare and a browser MCP server: what is being read](cloudflare-and-playwright-mcp)
+- [Can an AI agent solve a captcha? The honest answer](can-an-ai-agent-solve-a-captcha)
 
 **[Using the Agent](guides-using-the-agent)**
 - [Getting an AI agent to fill out forms](ai-agent-fill-out-forms)
@@ -62,4 +73,13 @@
 - [Move data between two web apps with an AI agent](move-data-between-web-apps-with-an-ai-agent)
 - [The MCP server](mcp-server)
 - [How the tools are shaped, and why](mcp-tool-design)
+- [Playwright MCP vs the Playwright CLI: which fits when](playwright-mcp-vs-cli)
+- [Playwright MCP: browser is already in use, and the fix](playwright-mcp-browser-already-in-use)
+- [Playwright MCP best practices: four decisions that matter](playwright-mcp-best-practices)
+- [Playwright MCP with a proxy, and the three leaks it leaves](playwright-mcp-with-a-proxy)
+- [A browser MCP server in GitHub Copilot: setup and limits](playwright-mcp-in-github-copilot)
+- [Using a browser MCP server for web scraping: the pattern](mcp-for-web-scraping)
+- [Which LLM for browser automation: the four properties](best-llm-for-browser-automation)
+- [How to build a browser agent, and what to take instead](how-to-build-a-browser-agent)
+- [Getting an AI agent to log into a website: three routes](ai-agent-login-to-a-website)
 

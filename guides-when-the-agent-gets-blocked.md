@@ -19,4 +19,8 @@ check, in what order.
 - [Agent retry loops trip rate limits, not fingerprints](agent-retry-loops-rate-limits)
 - [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
 - [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
+- [Playwright MCP session getting blocked](playwright-mcp-blocked)
+- [Playwright MCP and captchas](playwright-mcp-and-captchas)
+- [Cloudflare and a browser MCP server](cloudflare-and-playwright-mcp)
+- [Can an AI agent solve a captcha?](can-an-ai-agent-solve-a-captcha)
 

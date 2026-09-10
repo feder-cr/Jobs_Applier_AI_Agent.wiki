@@ -31,4 +31,13 @@ and what to expect before you spend model tokens finding out.
 - [Appointment bots: what they are and what an agent can legitimately do](appointment-bots-explained)
 - [The MCP server: config blocks, settings, tools](mcp-server)
 - [How the tools are shaped, and why](mcp-tool-design)
+- [Playwright MCP vs the Playwright CLI](playwright-mcp-vs-cli)
+- [Playwright MCP: browser is already in use](playwright-mcp-browser-already-in-use)
+- [Playwright MCP best practices](playwright-mcp-best-practices)
+- [Playwright MCP with a proxy](playwright-mcp-with-a-proxy)
+- [A browser MCP server in GitHub Copilot](playwright-mcp-in-github-copilot)
+- [Using a browser MCP server for web scraping](mcp-for-web-scraping)
+- [Which LLM for browser automation](best-llm-for-browser-automation)
+- [How to build a browser agent](how-to-build-a-browser-agent)
+- [Getting an AI agent to log into a website](ai-agent-login-to-a-website)
 
