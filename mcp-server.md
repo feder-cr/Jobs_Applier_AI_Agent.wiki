@@ -143,7 +143,7 @@ between what the browser says it is and where it appears to be.
 | `STEALTHFOX_HEADLESS` | `0` to run headed; headless by default. |
 | `STEALTHFOX_MCP_TRANSPORT` | `http` to serve over streamable HTTP instead of stdio. Default is stdio, which is what MCP clients expect. What else changes when you flip it, including the one thing that changes silently: [local or remote](local-vs-remote-mcp-server). |
 | `STEALTHFOX_MCP_HOST` | Bind address for the HTTP transport. Default `127.0.0.1`. |
-| `STEALTHFOX_MCP_PORT` | Port for the HTTP transport. Default `8765`, which is also the AIHawk interface's default: change one of the two if you run both. |
+| `STEALTHFOX_MCP_PORT` | Port for the HTTP transport. Default `8766`. It used to be `8765`, the AIHawk interface's own default, so running both meant a bind error with nothing to explain it. |
 | `AIHAWK_HOME` | Where saved sessions are kept. Defaults to `%APPDATA%/aihawk` on Windows, `~/Library/Application Support/aihawk` on macOS and `$XDG_DATA_HOME/aihawk` on Linux. Set it to put them on another disk. |
 
 Anything a tool call says wins over these. `browser_open` can pick another
@@ -160,6 +160,16 @@ a browser gets when nobody says anything.
 Tool names mirror the Microsoft Playwright MCP, so prompts written for it work
 here too, with one deliberate departure: **there are no tab tools.** Three
 groups: the two browsers, reading the page, and acting on it.
+
+**A look does not open a browser.** From 0.48.0 the reading tools -
+`browser_snapshot`, `browser_read_text`, `browser_read_html`,
+`browser_take_screenshot`, `browser_evaluate`, `browser_watch` and
+`browser_list` - all need one that is already running, and say so plainly if
+none is. Sending a command opens it: `browser_navigate` is enough, and
+`browser_open` is the one to use when you want to choose the identity, the
+exit or the profile. Before 0.48.0 a read started a browser on your behalf,
+which meant a question could launch the engine and reach the network while the
+tool told your client it only read.
 
 If the tools do not appear in your client, the fastest way to tell a broken
 registration from a broken server is to skip the client:
