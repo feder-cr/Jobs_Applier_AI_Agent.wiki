@@ -36,7 +36,7 @@
 - [How to choose among MCP servers: a map by category](best-mcp-servers)
 - [Which MCP servers are worth adding to Claude Code](best-mcp-servers-for-claude-code)
 - [MCP on GitHub: finding servers and judging them fast](mcp-servers-on-github)
-- [MCP vs an API, and MCP vs RAG: three different layers](model-context-protocol-vs-api-vs-rag)
+- [MCP vs an API: the decision, and what the wrapper costs](model-context-protocol-vs-api-vs-rag)
 - [MCP alternatives: when the protocol is the wrong shape](model-context-protocol-alternatives)
 
 **[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
