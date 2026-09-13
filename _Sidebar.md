@@ -33,6 +33,11 @@
 - [What is actually free in the AI browser agent stack](what-is-free-in-the-agent-stack)
 - [browser-use on GitHub: what the repo actually gives you](browser-use-github)
 - [Playwright MCP vs Chrome DevTools MCP: different jobs](playwright-mcp-vs-chrome-devtools-mcp)
+- [How to choose among MCP servers: a map by category](best-mcp-servers)
+- [Which MCP servers are worth adding to Claude Code](best-mcp-servers-for-claude-code)
+- [MCP on GitHub: finding servers and judging them fast](mcp-servers-on-github)
+- [MCP vs an API, and MCP vs RAG: three different layers](model-context-protocol-vs-api-vs-rag)
+- [MCP alternatives: when the protocol is the wrong shape](model-context-protocol-alternatives)
 
 **[When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)**
 - [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
@@ -84,4 +89,9 @@
 - [Which LLM for browser automation: the four properties](best-llm-for-browser-automation)
 - [How to build a browser agent, and what to take instead](how-to-build-a-browser-agent)
 - [Getting an AI agent to log into a website: three routes](ai-agent-login-to-a-website)
+- [MCP tools, resources and prompts: who controls each](mcp-tools-resources-and-prompts)
+- [How many MCP tools is too many? The context arithmetic](how-many-mcp-tools-is-too-many)
+- [How to build an MCP server: the decisions, not the scaffold](how-to-build-an-mcp-server)
+- [Local or remote MCP server: what changes, and what does not](local-vs-remote-mcp-server)
+- [Writing an MCP client in Python: the thirty-line version](writing-an-mcp-client-in-python)
 

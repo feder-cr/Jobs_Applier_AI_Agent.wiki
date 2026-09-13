@@ -4,7 +4,7 @@
 
 A stealth Firefox as an [MCP](https://modelcontextprotocol.io) server. Add it to
 Claude Code, Claude Desktop, Codex, Cursor or any other MCP client, and your
-assistant gets a real browser: tabs, navigation, reading, clicking, typing,
+assistant gets a real browser: navigation, reading, clicking, typing,
 dropdowns, keys, screenshots, a live view of the window, and a JavaScript
 reader, on a Firefox whose fingerprint is set inside the engine rather than
 bolted onto the page.
@@ -136,89 +136,110 @@ between what the browser says it is and where it appears to be.
 | `STEALTHFOX_PROFILE_DIR` | A directory for a persistent profile, so logins survive across runs. |
 | `STEALTHFOX_BINARY` | Path to an engine binary you already have. It must be the build the packaged seal pins, or startup refuses. |
 | `STEALTHFOX_HEADLESS` | `0` to run headed; headless by default. |
-| `STEALTHFOX_MCP_TRANSPORT` | `http` to serve over streamable HTTP instead of stdio. Default is stdio, which is what MCP clients expect. |
+| `STEALTHFOX_MCP_TRANSPORT` | `http` to serve over streamable HTTP instead of stdio. Default is stdio, which is what MCP clients expect. What else changes when you flip it, including the one thing that changes silently: [local or remote](local-vs-remote-mcp-server). |
 | `STEALTHFOX_MCP_HOST` | Bind address for the HTTP transport. Default `127.0.0.1`. |
 | `STEALTHFOX_MCP_PORT` | Port for the HTTP transport. Default `8765`, which is also the AIHawk interface's default: change one of the two if you run both. |
 | `AIHAWK_HOME` | Where saved sessions are kept. Defaults to `%APPDATA%/aihawk` on Windows, `~/Library/Application Support/aihawk` on macOS and `$XDG_DATA_HOME/aihawk` on Linux. Set it to put them on another disk. |
 
-Anything a tool call says wins over these. `session_start` can pick another
-seed, another exit or another profile for one session; the variables are what a
-session gets when nobody says anything.
+Anything a tool call says wins over these. `browser_open` can pick another
+seed, another exit or another profile for one browser; the variables are what
+a browser gets when nobody says anything.
 
 ## Tools
 
-`session_list`, `session_forget`, `session_status`, `session_start`,
-`session_new_page`, `session_list_pages`,
-`session_select_page`, `session_close_page`, `browser_open`, `browser_close`,
-`browser_list`, `browser_focus`, `browser_navigate`,
-`browser_read_text`, `browser_snapshot`, `browser_read_html`,
+`browser_open`, `browser_close`, `browser_list`, `browser_status`,
+`browser_navigate`, `browser_read_text`, `browser_snapshot`, `browser_read_html`,
 `browser_take_screenshot`, `browser_watch`, `browser_click`, `browser_click_at`,
 `browser_type`, `browser_select_option`, `browser_press_key`, `browser_evaluate`.
 
 Tool names mirror the Microsoft Playwright MCP, so prompts written for it work
-here too. Three groups: who is browsing and which tab, reading the page, and
-acting on it.
+here too, with one deliberate departure: **there are no tab tools.** Three
+groups: the two browsers, reading the page, and acting on it.
 
-**Every tool below also takes `session_id` and `browser_id`, both optional, and
-neither appears in the tables because the answer is the same for all of them.**
-Send neither and you get the default browser of the default session, which is
-what a client that never mentions either has always got and always will. Name
-them when a session holds more than one browser and the command has to reach a
-particular one.
+If the tools do not appear in your client, the fastest way to tell a broken
+registration from a broken server is to skip the client:
+[a thirty-line MCP client](writing-an-mcp-client-in-python) lists them with
+no model in the way.
 
-The two are not the same thing. A **session** is the piece of work: it owns a
-conversation and the browsers that belong to it. A **browser** is one running
-engine inside that session, with its own tabs, its own cookies and its own
-identity, and it does not share any of that with its neighbours. Tabs live
-inside a browser, which is why the tab tools take a page id and not a third
-address.
+**Every tool below also takes `browser`, optional, and it never appears in the
+tables because the answer is the same for all of them.** Leave it out and you
+get `main`, which is what a client that never mentions it has always got and
+always will.
 
-### Session and tabs
+⛔ **This server has no idea any other piece of work exists.** It serves
+exactly one - the two browsers below, and nothing else - so there is nothing
+here to list, name, or reach a second one of: no tool takes an id for one, and
+none can ask about one that is not its own. Which piece of work this is comes
+from how the server was STARTED, never from a tool call. `uvx aihawk` and a
+checkout run directly always land on the same one; the AIHawk interface starts
+a separate server **per conversation** and tells each which one it is the
+moment it starts it, so two conversations are two processes with two saved
+files, never one server juggling several behind your back.
+
+A **session is one identity**, `main`: its page, its cookies, its fingerprint,
+its logins. Beside it there may be ONE helper, `support`, for what must not
+touch that identity: a temporary mailbox to receive a verification, a lookup, a
+page you want to read without the site connecting it to the account. The two
+share nothing. `browser` is a closed choice, `main` or `support` - there is no
+name to invent - and the helper is not saved: it lives for the task and dies
+with the process. Open it with `browser_open` when you need it and close it
+with `browser_close` when you are done. By default it goes out through the
+same exit as `main` and carries a fingerprint of its own.
+
+⛔ **A browser drives ONE page, and there is no tool to open, list, choose or
+close another.** `browser_navigate` opens the page and every other tool acts on
+it. When you need a second page, that is what `support` is for - and it is the
+better answer anyway: a second tab inside `main` would carry that identity's
+cookies and fingerprint to the second site, which is the one thing the two
+browsers exist to keep apart. A site can still open a page of its own; the
+tools simply follow whichever page is live.
+
+⛔ Until 0.39.0 a session could hold up to eight browsers under any names, and
+`browser_focus` chose which one unaddressed commands meant. Until 0.41.0 every
+tool also took a `session_id`, and one shared server juggled several sessions
+behind it. All three are gone: a session is `main` plus `support`, and a
+server serves exactly one session for its whole life.
+
+### The two browsers
 
 | Tool | Arguments | What it does |
 |---|---|---|
-| `browser_open` | `browser_id`, `seed`, `proxy`, `profile`, all optional | Opens another browser in this session and makes it the one unaddressed commands go to. Each browser has its own tabs, cookies and identity and shares none of them. Refuses past eight, saying what eight cost when it was measured. |
-| `browser_close` | `browser_id` optional | Closes one browser and frees what it held. Its tabs go with it; the other browsers and the conversation do not. Forgets who it was, so the same name later is a new stranger rather than that person resumed. |
-| `browser_list` | `session_id` optional | Which browsers this session holds, where each one is, and which one commands go to. **Answers JSON** since 0.18.0: `session`, `focus`, `limit`, `note`, and `browsers` with `id`, `running`, `focused` and the `urls` of each one's tabs. A browser that is not running is one this session declared and has not needed yet. Starts nothing, so asking is free. |
-| `browser_focus` | `browser_id` | Chooses which browser the commands that name none land on. Naming a browser still reaches it whatever the focus is. |
-| `session_list` | none | Every saved session and what each one holds. Sessions survive the server, so this is how you find the one you were in. Starts nothing. |
-| `session_forget` | `session_id` | Delete a saved session: its browsers are closed and it stops being listed. Not the same as closing browsers, which frees the engines and keeps the session. |
-| `session_status` | none | Who is browsing right now: the seed, the exit, the profile and the open tabs. Starts nothing; if no browser is up it says so. |
-| `session_start` | `seed`, `proxy`, `profile`, all optional | Close whatever is open and start a browser as a particular person. Returns a sentence describing the session it actually started. |
-| `session_new_page` | none | Open a tab, make it the active one, return its id. |
-| `session_list_pages` | none | Every open tab: id, title, url, and which one is active. |
-| `session_select_page` | `page_id` | Make a tab the active one. Every `browser_*` tool acts on the active tab. |
-| `session_close_page` | `page_id`, optional | Close a tab, or the active one when the id is left out. |
+| `browser_open` | `browser`, `seed`, `proxy`, `profile`, all optional | Opens `main` or `support`, or reopens one that is already up with those settings, which is how you change identity without changing which browser you are talking to. `support` left without a `proxy` goes out through `main`'s exit. |
+| `browser_close` | `browser` optional | Closes `main` or `support` and frees what it held. Its page goes with it; the other browser is not touched. Forgets who it was, so the next one under that role is a new stranger rather than that person resumed. Close `support` when you are done with it. |
+| `browser_status` | `browser` optional | Who is browsing right now: the seed, the exit, the profile and the page it is on. Starts nothing; if that browser is not up it says so. |
+| `browser_list` | none | Which of the two browsers are open, where each one is, and which one commands that name none go to. **Answers JSON**: `focus`, `limit`, `note`, and `browsers` with `id`, `running`, `focused`, the `url` it is on and the `urls` of every page it holds. A browser that is not running has been declared and has not been needed yet. Starts nothing, so asking is free. |
 
-You can ignore `session_start` entirely: the first tool that needs a page starts
-a session on its own, as a different stranger every time, which is the right
-default. A session holds up to eight browsers, so two accounts CAN be live at
-the same time: open a second browser with `browser_open` and address commands to
-whichever one you mean. `session_start` still replaces the browser you are in
-rather than adding one, which is the difference between the two.
+You can ignore `browser_open` entirely: the first tool that needs a page opens
+`main` on its own, as a different stranger every time, which is the right
+default. Open `support` alongside it with `browser_open` and address commands
+to whichever one you mean; `browser_open` called again on a browser that is
+already up replaces it rather than adding a third, which is why there are only
+ever two.
 
-**The interface's session column lists these same sessions.** A conversation
-in `aihawk ui` and a session here are one thing with one id: the chat named
-`lavoro` drives the browsers of session `lavoro` and no others, and deleting it
-there closes them. A client that names no session and a page that names none
-both land on `default`, which is why they share a browser.
+**The interface's conversation column and this server's saved identity are the
+same idea, one layer up.** A conversation in `aihawk ui` spawns its own server
+and tells it, at the moment it starts, which conversation it is - never a tool
+argument, because this server has no way to be asked about a second one. A
+standalone client that names none of that, and a checkout run directly, both
+land on the same place, `default`.
 
-Sessions are written down as soon as one holds a browser, and what is written is
-the DECLARATION - which browsers a session has, who each one is, and where its
-tabs were pointing - not eight running engines. Reopening one gives the
-identities back immediately; each engine starts when a command is aimed at it,
-as the right person, **and reopens the tabs it had** - the urls are saved with
-the identity, and the first command aimed at a declared browser is what pays
-them back. That happens once: after it, the tabs are the browser's own business.
-Cookies and logins come back only where a browser had a `profile`, which is the
-mechanism that already exists for that.
+The identity is written down as soon as `main` holds one, and what is written
+is the DECLARATION - who it is and where its page was pointing - not a running
+engine. Reopening it gives the identity back immediately; the engine starts
+when a command is aimed at it, as the right person, **and reopens the page it
+had** - the url is saved with the identity, and the first command aimed at a
+declared browser is what pays it back. That happens once: after it, where the
+browser goes is its own business. Cookies and logins come back only where a
+browser had a `profile`, which is the mechanism that already exists for that.
+`support` is never written down: a helper that survived a restart would be a
+second identity, which is the thing having only two fixed roles rules out.
 
 - **`seed`** is the identity. Same seed, same fingerprint, every time. Leave it
-  out and one is drawn; the answer says which, so a session worth repeating can
-  be repeated.
-- **`profile`** is a directory that keeps cookies and logins between sessions.
-  **A profile also owns its seed**: the first session on a new one stores the
-  identity inside it and every later session reuses it, so a login never comes
+  out and one is drawn; the answer says which, so an identity worth repeating
+  can be repeated.
+- **`profile`** is a directory that keeps cookies and logins between opens.
+  **A profile also owns its seed**: the first open on a new one stores the
+  identity inside it and every later open reuses it, so a login never comes
   back wearing different hardware. Ask for a seed that contradicts the one a
   profile carries and you get a refusal naming both numbers, never a silent
   choice. A relative path is resolved against the server's own directory, and
@@ -226,8 +247,8 @@ mechanism that already exists for that.
 - **`proxy`** is where the traffic leaves, `http://user:pass@host:port` or
   `socks5://host:port`. Timezone, locale and geography follow it.
 - Pass `""` for `profile` or `proxy` to insist on **none**, even when the
-  environment sets a default. That is how you get sessions a site cannot link
-  to each other.
+  environment sets a default. That is how you get an identity a site cannot
+  link to another one.
 
 **A profile does not own its exit the way it owns its seed.** The same login
 arriving from another country is as visible as one arriving on different
@@ -235,19 +256,20 @@ hardware. You are warned when a profile's exit changes, but only when *you*
 change it: a provider rotating its own addresses behind one host and port is
 indistinguishable from here.
 
-A `session_start` that fails, usually because the proxy is down, leaves nothing
-running, and every later tool repeats the refusal until a `session_start` works.
-It does not quietly start a browser without the exit that was asked for.
+A `browser_open` that fails, usually because the proxy is down, leaves whatever
+was already running untouched, and every later tool repeats the refusal until
+`browser_open` succeeds. It does not quietly start a browser without the exit
+that was asked for.
 
 ### Reading the page
 
 | Tool | Arguments | What it returns |
 |---|---|---|
-| `browser_navigate` | `url`, `wait_until` | Goes to the url in the active tab, opening one if none exists. Answers with the HTTP status and the url it landed on, so a 404 or a redirect to a login wall is visible instead of reading like a normal arrival. `wait_until` is `domcontentloaded` by default, which returns as soon as the markup is parsed; `load` waits for images and stylesheets, `networkidle` for a single-page app that fetches its content after load. |
+| `browser_navigate` | `url`, `wait_until` | Goes to the url in the browser's page, opening one if none exists. Answers with the HTTP status and the url it landed on, so a 404 or a redirect to a login wall is visible instead of reading like a normal arrival. `wait_until` is `domcontentloaded` by default, which returns as soon as the markup is parsed; `load` waits for images and stylesheets, `networkidle` for a single-page app that fetches its content after load. |
 | `browser_read_text` | `selector` (default `body`), `max_chars` (default 6000) | The visible text of an element, markup gone. The cheapest way to read a page. Long text is cut at `max_chars` and the cut is marked, so text without the marker is the whole thing. |
 | `browser_snapshot` | `max_chars` | Title, url, and the interactive elements that are actually visible, each with a `selector` when one can reach it and `at: [x, y]`, its centre in viewport pixels. Not the accessibility tree: a single country `<select>` would contribute about two hundred `<option>` nodes and fill the cap before the form appears. |
 | `browser_read_html` | `mode`: `form` (default), `text`, `full` | The page's HTML reduced to what is worth reading: `form` keeps the interactive surface and the text explaining it, `text` the prose alone, `full` the structure with the noise removed. Not capped, on purpose: cutting markup in the middle leaves tags that mean nothing, so on a large page the answer is long. |
-| `browser_take_screenshot` | none | A screenshot of the active tab, as an image. |
+| `browser_take_screenshot` | none | A screenshot of the page, as an image. |
 | `browser_watch` | none | The whole browser window as a person at the machine sees it: tab strip, address bar, page and the pointer, from a live capture the session keeps running on the active tab. |
 
 The selectors a snapshot hands out are built to match exactly one element, and
@@ -307,7 +329,7 @@ way down it invents one:
 
 Getting to the bottom of the ladder without a way to do the thing is a result
 too: a task reported as impossible is worth more than one completed in a way
-that gets the session blocked.
+that gets you blocked.
 
 **Why each tool returns what it does**, with the measurements behind it:
 [the tool design page](mcp-tool-design).
@@ -333,8 +355,8 @@ shows the live page beside the conversation.
 
 - This is a browser, not a captcha solver. It does not solve or bypass
   challenges for you; it makes an ordinary Firefox session look like a real one.
-- One browser per server process. Tabs are the way to keep several pages open;
-  two identities at once need two servers.
+- Up to two browsers per server process, `main` and `support`, one page each.
+  A third identity needs a second server.
 
 ## License
 
