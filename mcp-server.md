@@ -140,7 +140,7 @@ between what the browser says it is and where it appears to be.
 | `STEALTHFOX_SEED` | Integer seed for a deterministic fingerprint (same seed, same identity). A profile's own seed wins over this one. |
 | `STEALTHFOX_PROFILE_DIR` | A directory for a persistent profile, so logins survive across runs. |
 | `STEALTHFOX_BINARY` | Path to an engine binary you already have. It must be the build the packaged seal pins, or startup refuses. |
-| `STEALTHFOX_HEADLESS` | `0` to run headed; headless by default. |
+| `STEALTHFOX_HEADLESS` | `0` to run headed; headless by default. Decided by each launch: a saved session never records it, so a browser reopened by a headless server stays hidden even if it was last used headed. |
 | `STEALTHFOX_MCP_TRANSPORT` | `http` to serve over streamable HTTP instead of stdio. Default is stdio, which is what MCP clients expect. What else changes when you flip it, including the one thing that changes silently: [local or remote](local-vs-remote-mcp-server). |
 | `STEALTHFOX_MCP_HOST` | Bind address for the HTTP transport. Default `127.0.0.1`. |
 | `STEALTHFOX_MCP_PORT` | Port for the HTTP transport. Default `8766`. It used to be `8765`, the AIHawk interface's own default, so running both meant a bind error with nothing to explain it. |
@@ -161,15 +161,26 @@ Tool names mirror the Microsoft Playwright MCP, so prompts written for it work
 here too, with one deliberate departure: **there are no tab tools.** Three
 groups: the two browsers, reading the page, and acting on it.
 
-**A look does not open a browser.** From 0.48.0 the reading tools -
-`browser_snapshot`, `browser_read_text`, `browser_read_html`,
-`browser_take_screenshot`, `browser_evaluate`, `browser_watch` and
-`browser_list` - all need one that is already running, and say so plainly if
-none is. Sending a command opens it: `browser_navigate` is enough, and
-`browser_open` is the one to use when you want to choose the identity, the
-exit or the profile. Before 0.48.0 a read started a browser on your behalf,
-which meant a question could launch the engine and reach the network while the
-tool told your client it only read.
+**Open first.** From 0.53.0 `browser_open` is the only tool that opens a
+browser, and every other tool needs one that is open: if it is not, the tool
+answers `the main browser is not open. Call browser_open to open it.` and
+does nothing else. With no arguments `browser_open` brings back the person
+this session already was - same seed, same exit, same profile - so a
+conversation reopened tomorrow, or an assistant reconnecting, is the same
+person without having to know the seed; pass a seed, a proxy or a profile
+to be somebody else. Before 0.53.0 a command started a browser on your
+behalf, a read refused, and a browser that had died was rebuilt underneath
+the action and retried: three behaviours where one sentence does.
+
+**A page that refuses does not cost the browser, and a browser that is gone
+is said, not replaced.** A navigation that fails - a domain that does not
+resolve, a page that times out - is reported as it happened, on the browser
+you have, with its cookies and its pages intact. A browser that has actually
+gone - the window closed by hand, the engine crashed - answers `the main
+browser is gone: it closed or crashed. Call browser_open to open it again;
+it comes back as the same person.` and is forgotten, so the next
+`browser_open` starts clean. `browser_close` frees the engine and keeps who
+the browser was, for the same reason.
 
 If the tools do not appear in your client, the fastest way to tell a broken
 registration from a broken server is to skip the client:
@@ -225,16 +236,16 @@ server serves exactly one session for its whole life.
 | Tool | Arguments | What it does |
 |---|---|---|
 | `browser_open` | `browser`, `seed`, `proxy`, `profile`, all optional | Opens `main` or `support`, or reopens one that is already up with those settings, which is how you change identity without changing which browser you are talking to. `support` left without a `proxy` goes out through `main`'s exit. |
-| `browser_close` | `browser` optional | Closes `main` or `support` and frees what it held. Its page goes with it; the other browser is not touched. Forgets who it was, so the next one under that role is a new stranger rather than that person resumed. Close `support` when you are done with it. |
-| `browser_status` | `browser` optional | Who is browsing right now: the seed, the exit, the profile and the page it is on. Starts nothing; if that browser is not up it says so. |
-| `browser_list` | none | Which of the two browsers are open, where each one is, and which one commands that name none go to. **Answers JSON**: `focus`, `limit`, `note`, and `browsers` with `id`, `running`, `focused`, the `url` it is on and the `urls` of every page it holds. A browser that is not running has been declared and has not been needed yet. Starts nothing, so asking is free. |
+| `browser_close` | `browser` optional | Closes `main` or `support` and frees what it held. Its page goes with it; the other browser is not touched. Who it was is kept: `browser_open` with no arguments brings the same person back. Close `support` when you are done with it. |
+| `browser_status` | `browser` optional | Who is browsing right now: the seed, the exit, the profile and the page it is on. Starts nothing; a browser that is not open, or gone, is answered with the sentence that says which. |
+| `browser_list` | none | Which of the two browsers are open, where each one is, and which one you are working in. **Answers JSON**: `focus`, the browser your last command acted in, or "" when none is open; `note`, which says how many are open and that a command naming no browser goes to `main`; and `browsers` with `id`, the `url` it is on and the `urls` of every page it holds. Only open browsers are listed, so every row is one you can act on. Starts nothing, so asking is free. |
 
-You can ignore `browser_open` entirely: the first tool that needs a page opens
-`main` on its own, as a different stranger every time, which is the right
-default. Open `support` alongside it with `browser_open` and address commands
-to whichever one you mean; `browser_open` called again on a browser that is
-already up replaces it rather than adding a third, which is why there are only
-ever two.
+`browser_open` is the first call of every session: nothing else opens a
+browser. With no arguments it is the person this session already was, or a
+fresh one the first time. Open `support` alongside it with `browser_open` and
+address commands to whichever one you mean; `browser_open` called again on a
+browser that is already up replaces it rather than adding a third, which is
+why there are only ever two.
 
 **The interface's conversation column and this server's saved identity are the
 same idea, one layer up.** A conversation in `aihawk ui` spawns its own server
@@ -243,16 +254,15 @@ argument, because this server has no way to be asked about a second one. A
 standalone client that names none of that, and a checkout run directly, both
 land on the same place, `default`.
 
-The identity is written down as soon as `main` holds one, and what is written
-is the DECLARATION - who it is and where its page was pointing - not a running
-engine. Reopening it gives the identity back immediately; the engine starts
-when a command is aimed at it, as the right person, **and reopens the page it
-had** - the url is saved with the identity, and the first command aimed at a
-declared browser is what pays it back. That happens once: after it, where the
-browser goes is its own business. Cookies and logins come back only where a
-browser had a `profile`, which is the mechanism that already exists for that.
-`support` is never written down: a helper that survived a restart would be a
-second identity, which is the thing having only two fixed roles rules out.
+What is written down is who `main` is - seed, exit, profile - and nothing
+else: `browser_open` writes it, `browser_open` with no arguments reads it
+back, and no other tool touches the file. A conversation reopened tomorrow
+is the same person the moment it opens the browser again; where the page
+was is in the conversation, not in the file. Cookies and logins come back
+only where a browser had a `profile`, which is the mechanism that already
+exists for that. `support` is never written down: a helper that survived a
+restart would be a second identity, which is the thing having only two fixed
+roles rules out.
 
 - **`seed`** is the identity. Same seed, same fingerprint, every time. Leave it
   out and one is drawn; the answer says which, so an identity worth repeating
@@ -290,7 +300,7 @@ that was asked for.
 | `browser_snapshot` | `max_chars` | Title, url, and the interactive elements that are actually visible, each with a `selector` when one can reach it and `at: [x, y]`, its centre in viewport pixels. Not the accessibility tree: a single country `<select>` would contribute about two hundred `<option>` nodes and fill the cap before the form appears. |
 | `browser_read_html` | `mode`: `form` (default), `text`, `full` | The page's HTML reduced to what is worth reading: `form` keeps the interactive surface and the text explaining it, `text` the prose alone, `full` the structure with the noise removed. Not capped, on purpose: cutting markup in the middle leaves tags that mean nothing, so on a large page the answer is long. |
 | `browser_take_screenshot` | none | A screenshot of the page, as an image. |
-| `browser_watch` | none | The whole browser window as a person at the machine sees it: tab strip, address bar, page and the pointer, from a live capture the session keeps running on the active tab. |
+| `browser_watch` | none | The whole browser window as a person at the machine sees it: tab strip, address bar, page and the pointer, from a live capture the session keeps running on the active tab. A capture that stops delivering, as it does when a headed window is minimised, is started again on the next look; if the window cannot be captured the tool says so rather than answering an old picture. |
 
 The selectors a snapshot hands out are built to match exactly one element, and
 that is the reason to pass them verbatim rather than writing your own: measured

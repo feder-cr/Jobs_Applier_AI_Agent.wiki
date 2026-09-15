@@ -16,9 +16,9 @@ than a characters-per-token rule of thumb:
 | | |
 |---|---|
 | Tools exposed | **16** |
-| Description characters | 9,145 |
-| Tokens, descriptions alone | 2,123 |
-| Tokens, complete definitions resent every turn | **3,192** |
+| Description characters | 8,040 |
+| Tokens, descriptions alone | 1,848 |
+| Tokens, complete definitions resent every turn | **3,141** |
 | Median tokens per tool | 180 |
 
 A forty-turn browsing session therefore spends on the order of **128,000
@@ -80,7 +80,7 @@ resource or a prompt instead.
 **Is there a hard limit on MCP tools?** Not in the protocol. Clients impose
 their own caps, and the model's ability to choose degrades before any cap.
 
-**How much context do MCP tools use?** Ours: 3,192 tokens on every turn, for 16
+**How much context do MCP tools use?** Ours: 3,141 tokens on every turn, for 16
 tools. Yours scales with description length and argument schemas, not just
 count.
 
@@ -102,7 +102,7 @@ of four decisions is exactly this budget.
 
 ## Sources
 
-- This project's own MCP server, enumerated through its tool registry on 2026-09-13: 16 tools, 9,145 characters of description, 3,192 tokens for the complete definitions, median 180 tokens per tool. Tokens counted with `tiktoken` (`o200k_base`), not estimated from character count.
+- This project's own MCP server, enumerated through its tool registry on 2026-09-15: 16 tools, 8,040 characters of description, 3,141 tokens for the complete definitions, median 178 tokens per tool. Tokens counted with `tiktoken` (`o200k_base`), not estimated from character count.
 - [The Model Context Protocol documentation](https://modelcontextprotocol.io/docs/learn/server-concepts), retrieved 2026-09-11, for `tools/list` and the schema-defined shape of a tool.
 
 ---
