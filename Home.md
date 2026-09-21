@@ -82,6 +82,8 @@ Task-shaped guides for putting an AI agent to work on real websites.
 - [Running AIHawk's browser from Claude Desktop](running-aihawk-with-claude-desktop)
 - [Running AIHawk's browser from Cursor](running-aihawk-with-cursor)
 - [Running AIHawk's browser from Cline](running-aihawk-with-cline)
+- [Running AIHawk's browser from Codex](running-aihawk-with-codex)
+- [Running AIHawk's browser from Gemini CLI](running-aihawk-with-gemini-cli)
 - [The MCP server: config blocks, settings, tools](mcp-server)
 - [How the tools are shaped, and why](mcp-tool-design)
 
