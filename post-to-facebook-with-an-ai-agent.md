@@ -1,6 +1,6 @@
 # Posting to Facebook with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/post-to-facebook-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/post-to-facebook-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Whether an AI agent should post to Facebook for you depends on one question
 with a verifiable answer: are you posting as a Page or as a personal profile?
@@ -92,7 +92,7 @@ with the account's owner, who is the only person entitled to make it.
 
 ## The walkthrough, as it actually goes
 
-What a session looks like with AIHawk, and what to expect from each step:
+What a session looks like with invisible_playwright_mcp, and what to expect from each step:
 
 **Login persists; do it yourself, once.** Start with a profile directory so
 the session survives restarts - the README describes `--profile-dir` as a
@@ -116,13 +116,13 @@ explicit about both the content and the boundary:
 
 The composer is a custom widget of the kind
 [the forms page](ai-agent-fill-out-forms) documents: expect a click to
-open it, a pause, then typing through real key events - AIHawk refuses to
+open it, a pause, then typing through real key events - invisible_playwright_mcp refuses to
 inject text by script, because pages can tell the difference. Then you read
 the draft in the browser and the final click is yours. That division is not
 caution theater; it is the README's own rule for the whole tool: do not
 submit anything a human has not read.
 
-**Know the media boundary.** AIHawk's toolset has no file-upload action, so
+**Know the media boundary.** invisible_playwright_mcp's toolset has no file-upload action, so
 the agent cannot attach a photo: text posts and link posts are within its
 reach, and a photo post needs your hands for the attachment step (run with
 `--headed` and the browser is a normal window you can click in). Link
@@ -176,7 +176,7 @@ All retrieved 2026-09-03.
   for the endpoint, permissions and the scheduling window.
 - [Graph API reference: User/feed](https://developers.facebook.com/docs/graph-api/reference/user/feed/),
   for the create operation being unavailable on the personal-profile edge.
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README and
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README and
   source in this repository, for `--profile-dir`, the real-input-events
   behavior, the absence of a file-upload tool, and the human-review rule.
 
@@ -188,7 +188,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The rule about
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The rule about
 keeping the final click human is not legal decoration; it is how the
 maintainer uses the agent on accounts that matter to him.*
 

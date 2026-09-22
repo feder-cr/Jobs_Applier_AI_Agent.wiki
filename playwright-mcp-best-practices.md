@@ -1,6 +1,6 @@
 # Playwright MCP best practices
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-best-practices.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-best-practices.png" width="1" height="1" alt="">
 
 A browser MCP server is unusual among developer tools in that the same setup can
 be excellent or unusable depending on four decisions, none of which is a code
@@ -99,7 +99,7 @@ more often than a browser question:
 
 ## What this project does differently, and what it costs
 
-[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) makes two of these decisions
+[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) makes two of these decisions
 structural rather than optional. A server is one identity for its whole life, so
 practice 2 has no shared profile to get wrong. Identity is derived from a seed,
 so a session that failed can be replayed as the same browser, which turns "it

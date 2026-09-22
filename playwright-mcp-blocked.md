@@ -1,6 +1,6 @@
 # Playwright MCP session getting blocked
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-blocked.png" width="1" height="1" alt="">
 
 "Blocked" covers four failures that look the same from inside a chat window and
 need completely different responses. Getting the attribution right is most of

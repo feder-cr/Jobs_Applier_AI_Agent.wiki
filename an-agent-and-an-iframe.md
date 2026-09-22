@@ -1,6 +1,6 @@
 # What an AI agent can and cannot do inside an iframe
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/an-agent-and-an-iframe.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/an-agent-and-an-iframe.png" width="1" height="1" alt="">
 
 An iframe is a second document inside the first, and a browser agent driving the
 outer one does not automatically get the inner one. Measured on 2026-09-17

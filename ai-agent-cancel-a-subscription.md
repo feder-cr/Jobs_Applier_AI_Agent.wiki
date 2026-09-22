@@ -1,6 +1,6 @@
 # Cancelling a subscription with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-agent-cancel-a-subscription.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-agent-cancel-a-subscription.png" width="1" height="1" alt="">
 
 This is the task people most want to hand over and the one where handing over the
 final click is the worst idea on this wiki. Worth separating what an agent is

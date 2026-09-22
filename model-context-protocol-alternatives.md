@@ -1,6 +1,6 @@
 # MCP alternatives
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/model-context-protocol-alternatives.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/model-context-protocol-alternatives.png" width="1" height="1" alt="">
 
 MCP solves one problem well: **letting a model find out what it can do, from a
 thing nobody wrote into the model's prompt.** A host registers a server, the

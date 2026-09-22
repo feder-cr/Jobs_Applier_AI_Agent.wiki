@@ -1,6 +1,6 @@
 # Summarising a long page or thread with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/summarise-a-long-page-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/summarise-a-long-page-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Most of the time you do not need a browser for this. Paste the URL, let the
 assistant fetch it, read the summary. That path is faster and cheaper and you

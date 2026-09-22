@@ -1,6 +1,6 @@
 # Reading a PDF that opens inside the browser
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/read-a-pdf-in-the-browser-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/read-a-pdf-in-the-browser-with-an-ai-agent.png" width="1" height="1" alt="">
 
 A link that opens a PDF in the browser instead of downloading it looks like a
 dead end for an agent: there is no file, and the page is a picture of a document.

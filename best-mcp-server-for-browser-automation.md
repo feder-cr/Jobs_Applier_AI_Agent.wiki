@@ -1,6 +1,6 @@
 # Choosing an MCP server for browser automation
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/best-mcp-server-for-browser-automation.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/best-mcp-server-for-browser-automation.png" width="1" height="1" alt="">
 
 **Start with Microsoft's playwright-mcp.** It is the reference implementation,
 Apache-2.0, 36.9k stars when read on 2026-09-13, maintained by the team that
@@ -39,7 +39,7 @@ fighting over one profile, which surfaces as
 
 Servers differ in whether concurrency is a flag or a shape. playwright-mcp makes
 it a flag: `--isolated`, or a distinct `--user-data-dir` per client.
-[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) makes it a shape: one server is one
+[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) makes it a shape: one server is one
 identity for its whole life, with one helper browser beside it that shares
 nothing, so there is no pool for two clients to collide inside. Neither is free.
 A flag is simpler until you need two of something; a fixed shape means a second

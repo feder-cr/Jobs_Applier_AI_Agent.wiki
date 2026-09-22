@@ -1,6 +1,6 @@
 # Browser problem or model problem?
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/browser-problem-or-model-problem.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/browser-problem-or-model-problem.png" width="1" height="1" alt="">
 
 When an agent task fails, one of two very different things broke: the browser
 side (the page never arrived, or arrived hostile) or the model side (the page
@@ -12,7 +12,7 @@ clicks the wrong button, and both spend money to change nothing.
 
 There is an unusually clean way to split the two, and it costs nothing in
 model tokens: replay the failing step on the same engine with no model in the
-loop at all. The stealth Firefox that AIHawk drives is on PyPI as a plain
+loop at all. The stealth Firefox that invisible_playwright_mcp drives is on PyPI as a plain
 Python library (`pip install invisible-playwright`, Playwright's API), so a
 model-free replay is a few lines in a Python shell. Whatever happens in that
 replay happened without a model, so it cannot be a model problem. That is the
@@ -59,7 +59,7 @@ These appear with any model, and with no model:
   acted, no model change can touch it - work through
   [why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked),
   which separates fingerprint, IP reputation, volume and rhythm.
-- **It works by hand in your normal browser, but not through AIHawk, on the
+- **It works by hand in your normal browser, but not through invisible_playwright_mcp, on the
   same network.** That narrows it to the agent's exit or identity rather than
   the site being down. The blocked page's checklist is the map.
 - **The action happened and hit the wrong element.** This is its own family and
@@ -185,7 +185,7 @@ which is a certainty no model-driven run gives you.
 
 All retrieved 2026-09-03, except the loop itself, re-read 2026-09-08.
 
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repository's
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
   source: `src/aihawk/agent.py` (the shared loop, which runs until the model
   stops calling tools and has no turn ceiling, and the invalid-arguments
   retry), `src/aihawk/web.py` (the task handle, the stop button and the cancel
@@ -196,12 +196,12 @@ All retrieved 2026-09-03, except the loop itself, re-read 2026-09-08.
   books.toscrape.com on 2026-09-03 and printed the line quoted.
 
 **See also:** [why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked),
-[which model to use with AIHawk](which-model-to-use-with-aihawk), and
+[which model to use with invisible_playwright_mcp](which-model-to-use-with-aihawk), and
 [agent retry loops and rate limits](agent-retry-loops-rate-limits).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The model-free
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The model-free
 replay is how the maintainer runs this exact split while debugging; the wrong
 first version of the snippet above is left described because that is how it
 went.*

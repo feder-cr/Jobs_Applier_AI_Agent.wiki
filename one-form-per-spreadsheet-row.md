@@ -1,6 +1,6 @@
 # One form submission per spreadsheet row, with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/one-form-per-spreadsheet-row.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/one-form-per-spreadsheet-row.png" width="1" height="1" alt="">
 
 Take a spreadsheet, submit one web form per row. It is the oldest office
 automation task there is, and it is the one where an agent's mistakes are most

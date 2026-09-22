@@ -1,6 +1,6 @@
 # A browser MCP server in GitHub Copilot
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-in-github-copilot.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-in-github-copilot.png" width="1" height="1" alt="">
 
 Copilot's agent mode can call MCP tools, which means it can drive a browser if
 you give it one. The setup is short. What is worth reading is the part after
@@ -116,7 +116,7 @@ in the config file. [The MCP server](mcp-server) lists which key each client
 expects, including the one that is not JSON.
 
 **See also:** [Playwright MCP best practices](playwright-mcp-best-practices),
-[running AIHawk with Claude Code](running-aihawk-with-claude-code), and
+[running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code), and
 [using an agent to test your own site](ai-agent-to-test-website).
 
 ## Sources

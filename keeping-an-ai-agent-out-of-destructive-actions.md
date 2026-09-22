@@ -1,6 +1,6 @@
 # Keeping an AI browser agent out of destructive actions
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/keeping-an-ai-agent-out-of-destructive-actions.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/keeping-an-ai-agent-out-of-destructive-actions.png" width="1" height="1" alt="">
 
 An agent driving a logged-in browser can do anything you can do in that browser,
 including the things with no undo. The instinct is to write "do not delete

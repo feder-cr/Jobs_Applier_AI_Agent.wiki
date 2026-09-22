@@ -1,6 +1,6 @@
 # Playwright MCP vs the Playwright CLI
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-vs-cli.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-vs-cli.png" width="1" height="1" alt="">
 
 Short answer: **the CLI executes a script you already wrote; the MCP server lets
 a model decide the next step while the page is open.** They are different points
@@ -62,7 +62,7 @@ step five. Speed is not why you would pick it.
 
 ## Where this project sits
 
-[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) is the MCP shape, not the CLI shape,
+[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) is the MCP shape, not the CLI shape,
 with one difference from Microsoft's server that matters only in one situation:
 the browser underneath is a Firefox patched at the C++ source rather than a
 stock automation build. That changes what a defended site sees, and nothing

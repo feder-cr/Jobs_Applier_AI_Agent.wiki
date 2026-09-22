@@ -1,6 +1,6 @@
 # Native selects and the ones that only look like selects
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/native-selects-and-fake-ones.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/native-selects-and-fake-ones.png" width="1" height="1" alt="">
 
 Two controls on a page can look identical and be completely different things. A
 real `<select>` is one element the browser draws; a "custom select" is a button

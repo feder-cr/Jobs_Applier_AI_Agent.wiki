@@ -1,6 +1,6 @@
 # The task works headed and fails headless
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/the-task-only-fails-in-headless.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/the-task-only-fails-in-headless.png" width="1" height="1" alt="">
 
 You watch it run, it works. You run it unattended, it fails. The conclusion
 everybody reaches first is that the site can tell it is headless, and that is the

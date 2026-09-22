@@ -1,17 +1,17 @@
-# Which model to use with AIHawk
+# Which model to use with invisible_playwright_mcp
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/which-model-to-use-with-aihawk.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/which-model-to-use-with-aihawk.png" width="1" height="1" alt="">
 
-AIHawk brings the browser and you bring the model, from
+invisible_playwright_mcp brings the browser and you bring the model, from
 [OpenRouter](https://openrouter.ai) and nowhere else. If you set nothing, you get
 `z-ai/glm-5.3-flash`: that is the default written into the source, and it sits at
 the cheap-and-fast end of the catalog rather than the flagship end. You override it
 with `--model` on `aihawk ui`, or the `AIHAWK_MODEL` environment variable, and
 any model id OpenRouter serves is legal. So the real question is not "which model
-does AIHawk support" - all of them - but which one is worth paying for on this
+does invisible_playwright_mcp support" - all of them - but which one is worth paying for on this
 kind of work, and that has a less obvious answer than the price sheet suggests.
 
-## How AIHawk actually spends the model
+## How invisible_playwright_mcp actually spends the model
 
 Worth knowing before choosing, because the loop's shape decides the bill. The
 interface runs one fixed loop: the model receives the task and
@@ -145,10 +145,10 @@ criteria above do not.
 
 ## Short answers to the questions that lead here
 
-**What model does AIHawk use by default?** `z-ai/glm-5.3-flash`, via OpenRouter. Set
+**What model does invisible_playwright_mcp use by default?** `z-ai/glm-5.3-flash`, via OpenRouter. Set
 `--model` or `AIHAWK_MODEL` to use anything else OpenRouter serves.
 
-**Do I need an OpenRouter account?** For AIHawk's own interface, yes - the
+**Do I need an OpenRouter account?** For invisible_playwright_mcp's own interface, yes - the
 model comes from OpenRouter and nowhere else in the current source, and since
 0.4.0 `aihawk ui` refuses to start without a key. The spend-nothing routes are
 your assistant over MCP (its subscription is the model) and the
@@ -164,7 +164,7 @@ the whole transcript, so cost grows with turns times context, not with the
 length of your instruction. One early full-page read is paid again on every
 later turn.
 
-**Does AIHawk send my key anywhere besides OpenRouter?** It is used for the
+**Does invisible_playwright_mcp send my key anywhere besides OpenRouter?** It is used for the
 OpenRouter API and stripped from the environment the browser engine starts
 with, by name and by value; the repository carries a test that fails if that
 stops being true.
@@ -188,7 +188,7 @@ All retrieved 2026-09-08.
   default, for the context-window comparison only.
 - [OpenRouter: Claude Sonnet 4.5](https://openrouter.ai/anthropic/claude-sonnet-4.5),
   for the frontier comparison pricing and the long-context tier.
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repository's
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
   source: `src/aihawk/llm.py` (default model, OpenRouter-only base URL, key and
   model resolution), `src/aihawk/agent.py` (the loop, its lack of a turn cap,
   the per-reply token cap, transcript resending, usage meter),
@@ -202,7 +202,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The mechanics
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The mechanics
 here - the default, the caps, the resent transcript - are read from the source;
 the prices from OpenRouter on the date shown. Both drift, so trust the criteria
 longer than the numbers.*

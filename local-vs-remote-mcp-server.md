@@ -1,6 +1,6 @@
 # Local or remote MCP server
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/local-vs-remote-mcp-server.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/local-vs-remote-mcp-server.png" width="1" height="1" alt="">
 
 The specification is unusually direct about this: protocol semantics are
 identical on every transport. A transport is a **binding** that defines how

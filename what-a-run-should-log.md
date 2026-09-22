@@ -1,6 +1,6 @@
 # What an agent run should log
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/what-a-run-should-log.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/what-a-run-should-log.png" width="1" height="1" alt="">
 
 An agent run produces an answer and a transcript. The transcript is long, hard to
 search, and usually gone by the time somebody asks "where did this number come

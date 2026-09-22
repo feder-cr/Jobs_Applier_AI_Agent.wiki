@@ -1,6 +1,6 @@
 # Clicking by selector or by coordinates
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/clicking-by-selector-or-by-coordinates.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/clicking-by-selector-or-by-coordinates.png" width="1" height="1" alt="">
 
 Two ways to click the same thing. Measured on 2026-09-17 on one button, three
 runs each, on a page served from `127.0.0.1`:

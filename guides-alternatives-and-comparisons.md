@@ -1,10 +1,10 @@
 # Alternatives and Comparisons
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/guides-alternatives-and-comparisons.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/guides-alternatives-and-comparisons.png" width="1" height="1" alt="">
 
 The AI browser-agent space moves fast and most comparison content in it is
 written by a vendor ranking itself first. These pages try to be the exception,
-with one honest disclosure up front: AIHawk is a project in this space, so read
+with one honest disclosure up front: invisible_playwright_mcp is a project in this space, so read
 every comparison here knowing who wrote it. Where a claim is made about another
 tool, it is checked against that tool's own documentation or source, and where
 another tool covers more, the page says so.
@@ -25,7 +25,7 @@ another tool covers more, the page says so.
 - [Project Mariner is gone: what replaced it](project-mariner-is-gone)
 - [Manus alternatives](manus-alternatives)
 - [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
-- [AIHawk, reviewed honestly by its own wiki](aihawk-review)
+- [invisible_playwright_mcp, reviewed honestly by its own wiki](aihawk-review)
 - [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
 - [What is an agentic browser?](what-is-an-agentic-browser)
 - [Open-source agentic browsers](agentic-browser-open-source)

@@ -1,6 +1,6 @@
 # Checking order and delivery status with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/check-an-order-status-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/check-an-order-status-with-an-ai-agent.png" width="1" height="1" alt="">
 
 The problem is not hard, it is scattered. Five orders live in five accounts, each
 hands off to a carrier, each carrier has its own page, and none of them tells you

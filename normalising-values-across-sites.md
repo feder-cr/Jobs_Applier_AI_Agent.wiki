@@ -1,6 +1,6 @@
 # Normalising values across sites
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/normalising-values-across-sites.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/normalising-values-across-sites.png" width="1" height="1" alt="">
 
 A list task returns forty answers and they are not the same kind of answer. One
 price is monthly, one is annual-billed-monthly, one says "from", one is a range,

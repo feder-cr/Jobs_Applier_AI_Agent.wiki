@@ -1,6 +1,6 @@
 # How to choose among MCP servers: a map by category
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/best-mcp-servers.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/best-mcp-servers.png" width="1" height="1" alt="">
 
 "Best MCP server" is the wrong question in the same way "best library" is. MCP
 servers give an assistant a capability it did not have, and the capabilities are

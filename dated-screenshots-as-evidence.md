@@ -1,6 +1,6 @@
 # Dated screenshots of a page as evidence
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/dated-screenshots-as-evidence.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/dated-screenshots-as-evidence.png" width="1" height="1" alt="">
 
 Capturing a page because you may need to show later what it said is a real and
 ordinary job: a price you were quoted, a policy before it changed, a listing that

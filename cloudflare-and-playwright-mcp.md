@@ -1,6 +1,6 @@
 # Cloudflare and a browser MCP server
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/cloudflare-and-playwright-mcp.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/cloudflare-and-playwright-mcp.png" width="1" height="1" alt="">
 
 Your agent opens a page and gets an interstitial instead. The same page in your
 own browser, on the same machine, loads fine. That asymmetry is the whole

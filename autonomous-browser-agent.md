@@ -1,6 +1,6 @@
 # What an autonomous browser agent can and cannot do
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/autonomous-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/autonomous-browser-agent.png" width="1" height="1" alt="">
 
 "Autonomous" is used as a yes-or-no property and it is not one. There are four
 rungs, every product sits on one of them for your specific task, and the gap

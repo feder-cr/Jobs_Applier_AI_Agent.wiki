@@ -1,6 +1,6 @@
 # Writing an MCP client in Python
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/writing-an-mcp-client-in-python.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/writing-an-mcp-client-in-python.png" width="1" height="1" alt="">
 
 Most people meet MCP as a user of a client: Claude Code, an editor, a chat app.
 The word makes the thing sound bigger than it is. **A client is a process that

@@ -1,6 +1,6 @@
 # Getting data out of a dashboard with no export button
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/dashboard-with-no-export-button.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/dashboard-with-no-export-button.png" width="1" height="1" alt="">
 
 Internal tools, admin panels and analytics screens routinely show you a number
 and give you no way to take it away. An agent driving the browser can get it out,

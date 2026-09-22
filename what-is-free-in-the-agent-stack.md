@@ -1,6 +1,6 @@
 # What is actually free in the agent stack
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/what-is-free-in-the-agent-stack.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/what-is-free-in-the-agent-stack.png" width="1" height="1" alt="">
 
 The word does four jobs in this category: open source, free tier, free to start,
 and free because somebody else is paying for the model. They are not the same,
@@ -83,7 +83,7 @@ If you want to try this with no bill at all beyond a model:
   changes, and it is not free of cost either: it is free of bills and expensive
   in hardware and patience.
 
-[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) is MIT and the engine downloads
+[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) is MIT and the engine downloads
 from a public release, so the software side is genuinely nothing. The model is
 yours, through your assistant or through your own key, and we do not resell it.
 

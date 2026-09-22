@@ -1,6 +1,6 @@
 # Text, HTML, snapshot or screenshot: what the agent should read
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/what-should-the-agent-read.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/what-should-the-agent-read.png" width="1" height="1" alt="">
 
 A browser MCP server offers several ways to hand the model a page, and they are
 not interchangeable. Measured on 2026-09-17 through the four tools in turn, on a

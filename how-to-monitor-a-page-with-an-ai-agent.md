@@ -1,6 +1,6 @@
 # Monitoring a page for changes with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/how-to-monitor-a-page-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-monitor-a-page-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Start with the uncomfortable half: if the question is "tell me when this page
 changes at all," an AI agent is the wrong tool. A diff-based monitor fetches the
@@ -63,11 +63,11 @@ next section shows, costs no model at all.
 
 ## Scheduling it: a script, as of aihawk 0.3.0
 
-Since 0.3.0 AIHawk itself is interactive-only (`uvx aihawk ui`): there is no
+Since 0.3.0 invisible_playwright_mcp itself is interactive-only (`uvx aihawk ui`): there is no
 headless subcommand to put in cron anymore. That is less of a loss than it
 sounds, because the scheduled half of monitoring is deliberately mechanical -
 fetch the page, extract one signal, save it - and mechanical work belongs in
-code, not in model turns. The same stealth engine AIHawk drives is on PyPI as
+code, not in model turns. The same stealth engine invisible_playwright_mcp drives is on PyPI as
 a Python library with Playwright's API, so the check is a short script. This
 one runs as shown, against the public scraping sandbox:
 
@@ -182,7 +182,7 @@ yes, by orders of magnitude on cost and latency. It stops being overkill when
 the check requires reading: meaningful-change questions, prose thresholds,
 summarized deltas.
 
-**How do I schedule AIHawk to check a page every day?** Cron (or any
+**How do I schedule invisible_playwright_mcp to check a page every day?** Cron (or any
 scheduler) plus the `check_page.py` script above on the same engine: `seed`
 for a stable identity, `profile_dir` for a persistent profile, and stdout
 redirected somewhere dated. There is no built-in scheduler; a script that
@@ -211,10 +211,10 @@ All retrieved 2026-09-03.
 - [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io),
   the self-hosted diff-based monitor referenced as the plain-tool baseline,
   including its scheduling and notification features.
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README and
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README and
   source in this repository: the interface entrypoint and the
   open-run-close session behavior in
-  [`src/aihawk/runner.py`](https://github.com/feder-cr/aihawk_mcp_server/blob/main/src/aihawk/runner.py).
+  [`src/aihawk/runner.py`](https://github.com/feder-cr/invisible_playwright_mcp/blob/main/src/aihawk/runner.py).
 - [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
   the engine as a Python library, whose Playwright API the scheduled script
   uses; the script above was executed against books.toscrape.com on
@@ -223,12 +223,12 @@ All retrieved 2026-09-03.
 **See also:** [extracting data to a CSV](how-to-extract-data-to-csv-with-an-ai-agent),
 [agent retry loops and rate limits](agent-retry-loops-rate-limits),
 [the timing signal AI agents give off](ai-agent-timing-signal), and
-[which model to use with AIHawk](which-model-to-use-with-aihawk) for keeping
+[which model to use with invisible_playwright_mcp](which-model-to-use-with-aihawk) for keeping
 per-check cost down.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The maintainer runs
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The maintainer runs
 the two-stage version: a free diff watching always, the agent woken only to
 answer "does this matter", which is the only question worth paying it for.*
 

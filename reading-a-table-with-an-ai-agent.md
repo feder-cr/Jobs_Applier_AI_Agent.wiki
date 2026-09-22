@@ -1,6 +1,6 @@
 # Reading a table with an AI agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/reading-a-table-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/reading-a-table-with-an-ai-agent.png" width="1" height="1" alt="">
 
 A table is the one page element where the structure is the meaning. Read it as
 text and you get the numbers in reading order with nothing saying which column

@@ -1,12 +1,12 @@
-# Running AIHawk's browser from Codex
+# Running invisible_playwright_mcp's browser from Codex
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/running-aihawk-with-codex.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-aihawk-with-codex.png" width="1" height="1" alt="">
 
-If you already use Codex, you do not need AIHawk's interface, its CLI, or an
+If you already use Codex, you do not need invisible_playwright_mcp's interface, its CLI, or an
 OpenRouter key. Codex brings the model; you add the browser to it. The browser
-is the same MCP server AIHawk itself talks to -
+is the same MCP server invisible_playwright_mcp itself talks to -
 [the MCP server](mcp-server) -
-so anything AIHawk's own interface can do, your assistant can do too, and that
+so anything invisible_playwright_mcp's own interface can do, your assistant can do too, and that
 is by construction: the interface holds no privileged access, it calls the same
 tools over the same protocol as any other client.
 
@@ -26,11 +26,11 @@ engine build for it was `firefox-20` - and [uv](https://docs.astral.sh/uv/),
 because the plugin runs the server with `uvx`. Then, once:
 
 ```bash
-codex plugin marketplace add feder-cr/aihawk_mcp_server
+codex plugin marketplace add feder-cr/invisible_playwright_mcp
 codex plugin add aihawk@feder-cr
 ```
 
-The first line registers the AIHawk repository as a plugin marketplace, which
+The first line registers the invisible_playwright_mcp repository as a plugin marketplace, which
 it is: the repository carries the marketplace file and is the plugin. The
 second installs `aihawk` from it. The plugin brings two things: the MCP server,
 started as `uvx aihawk`, so there is nothing to clone or pip-install first; and
@@ -39,7 +39,7 @@ you through it if `browser_open` reports that the download failed. Check with
 `codex mcp list`: the server `aihawk` is there, enabled, running `uvx aihawk`.
 Start a fresh Codex session afterwards if one was already open.
 
-Codex's own Plugins Directory does not list AIHawk, and will not: a listing
+Codex's own Plugins Directory does not list invisible_playwright_mcp, and will not: a listing
 there requires an MCP server reachable over HTTPS, and this one runs on your
 machine by design. The marketplace above is the whole install.
 
@@ -60,13 +60,13 @@ uvx invisible-playwright fetch
 ```
 
 It is cached afterwards and shared by every way into the engine, including
-AIHawk's own interface if you later run that too.
+invisible_playwright_mcp's own interface if you later run that too.
 
 ## What Codex actually gains
 
 A set of browser tools under the server's name, `aihawk`. The authoritative
 list is whatever `codex mcp list` and the session show for your installed
-server version; the families, with the names AIHawk's own client code knows
+server version; the families, with the names invisible_playwright_mcp's own client code knows
 them by:
 
 - **Navigation**: `browser_navigate`. A browser drives one page; when you
@@ -130,13 +130,13 @@ results, and short steps keep its context small and its mistakes cheap.
 
 ## Short answers to the questions that lead here
 
-**How do I add AIHawk's browser to Codex?**
-`codex plugin marketplace add feder-cr/aihawk_mcp_server`, then
+**How do I add invisible_playwright_mcp's browser to Codex?**
+`codex plugin marketplace add feder-cr/invisible_playwright_mcp`, then
 `codex plugin add aihawk@feder-cr`, once, with uv installed. New sessions
 then have the browser tools.
 
-**Do I need an OpenRouter key for this?** No. The key is only for AIHawk's own
-interface and CLI, where AIHawk must bring a model. In Codex, Codex is the
+**Do I need an OpenRouter key for this?** No. The key is only for invisible_playwright_mcp's own
+interface and CLI, where invisible_playwright_mcp must bring a model. In Codex, Codex is the
 model.
 
 **Why does the first browsing request say the engine is downloading?** The
@@ -144,7 +144,7 @@ engine, about a quarter of a gigabyte, is downloaded by the server itself when
 it starts, and `browser_open` reports the progress rather than waiting. Run
 `uvx invisible-playwright fetch` once in a terminal to do it up front instead.
 
-**Is this different from what AIHawk's own UI drives?** No - same server, same
+**Is this different from what invisible_playwright_mcp's own UI drives?** No - same server, same
 engine, same tools. The interface is just another MCP client of it, with no
 privileged access.
 
@@ -159,7 +159,7 @@ your machine, where the browser is.
 
 All retrieved 2026-09-22.
 
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repository's
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
   README (the verbatim install commands, the prerequisites and platforms, the
   engine download), its `.codex-plugin/` and `.agents/plugins/` (the plugin
   manifest and the marketplace file the first command registers) and source:
@@ -173,14 +173,14 @@ All retrieved 2026-09-22.
   the server itself: config blocks for other clients, server-side options, and
   the current tool list.
 
-**See also:** [running AIHawk with Claude Code](running-aihawk-with-claude-code),
-[running AIHawk with Gemini CLI](running-aihawk-with-gemini-cli),
+**See also:** [running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code),
+[running invisible_playwright_mcp with Gemini CLI](running-aihawk-with-gemini-cli),
 [how to extract data to CSV with an AI agent](how-to-extract-data-to-csv-with-an-ai-agent),
 and [browser problem or model problem?](browser-problem-or-model-problem).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. Codex takes the
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. Codex takes the
 browser as a plugin, two commands and no config file, and the server says
 "downloading" instead of making you wait, so the first prompt is never a
 mystery.*

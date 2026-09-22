@@ -1,6 +1,6 @@
 # How to build a browser agent
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/how-to-build-a-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-build-a-browser-agent.png" width="1" height="1" alt="">
 
 The loop is genuinely simple, and people who build one are usually surprised
 twice: first that it works in an afternoon, then that the afternoon version is

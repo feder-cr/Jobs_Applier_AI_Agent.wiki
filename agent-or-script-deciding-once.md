@@ -1,6 +1,6 @@
 # Agent or script: deciding once instead of every time
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/agent-or-script-deciding-once.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/agent-or-script-deciding-once.png" width="1" height="1" alt="">
 
 The question comes up per task and gets re-argued every time, usually on taste.
 It has an answer, and it is four questions deep.

@@ -1,6 +1,6 @@
 # How long the agent waits before it gives up
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/how-long-before-the-agent-gives-up.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-long-before-the-agent-gives-up.png" width="1" height="1" alt="">
 
 Every tool call has a ceiling. Knowing the numbers turns a confusing pause into a
 diagnosis, because **how long a call took tells you what went wrong** almost as

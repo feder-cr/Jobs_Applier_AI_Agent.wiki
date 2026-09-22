@@ -1,6 +1,6 @@
 # Can an AI agent solve a captcha?
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/can-an-ai-agent-solve-a-captcha.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/can-an-ai-agent-solve-a-captcha.png" width="1" height="1" alt="">
 
 **Usually no, and the reason is not that the model is not smart enough.** A
 modern challenge is not a puzzle waiting to be answered. It is a score computed
@@ -68,7 +68,7 @@ servers are for, and it is the pattern most working setups actually use.
 
 ## What this project does, and does not
 
-[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) drives a Firefox patched at the C++
+[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) drives a Firefox patched at the C++
 source. That changes what a page can observe about the browser, which is one of
 four inputs above, and the third by weight. **It does not solve captchas, and we
 do not claim non-detection.**

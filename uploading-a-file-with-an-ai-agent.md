@@ -1,6 +1,6 @@
 # Uploading a file with an AI agent, and why this one cannot
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/uploading-a-file-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/uploading-a-file-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Short answer first, because it saves an afternoon: **this browser cannot upload a
 file.** There is no tool for it, and the tools that look like they might are

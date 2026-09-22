@@ -1,6 +1,6 @@
 # Deduplicating what an AI agent collects
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/deduplicating-what-an-agent-collects.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/deduplicating-what-an-agent-collects.png" width="1" height="1" alt="">
 
 Any collection run longer than one page produces duplicates. They come from four
 different places, they need four different fixes, and the instinct that handles

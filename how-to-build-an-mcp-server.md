@@ -1,6 +1,6 @@
 # How to build an MCP server
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/how-to-build-an-mcp-server.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-build-an-mcp-server.png" width="1" height="1" alt="">
 
 The scaffold is not the hard part. The official quickstart will have a server
 answering `tools/list` inside ten minutes, and there is no point repeating it

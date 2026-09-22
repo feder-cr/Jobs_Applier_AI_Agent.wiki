@@ -1,9 +1,9 @@
 # AI browser agent with a local LLM: what changes
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-browser-agent-local-llm.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-browser-agent-local-llm.png" width="1" height="1" alt="">
 
 A local model changes exactly one thing about this browser: where the model runs.
-AIHawk's own interface only ever calls OpenRouter, there is no local-model flag. To
+invisible_playwright_mcp's own interface only ever calls OpenRouter, there is no local-model flag. To
 actually drive this browser with a model on your own machine, you attach it to an
 assistant or client that already runs one, over the same MCP connection Claude Code
 uses.
@@ -17,7 +17,7 @@ you came here hoping for `--ollama`, it does not exist in the current source.
 
 The library underneath has the opposite property: `invisible_playwright`, the plain
 Python package this interface talks to over MCP, carries no model at all. Local, in
-the sense that the weights never leave your machine, is not a setting on AIHawk's own
+the sense that the weights never leave your machine, is not a setting on invisible_playwright_mcp's own
 interface. It is a different door: an assistant or client that already runs a model
 locally, most commonly through something like Ollama's own API, attaching this same
 browser to it exactly the way any other MCP client would. Ollama has served tool
@@ -35,7 +35,7 @@ The attachment mechanics do not change based on where the model lives. The
 shape, even though Claude Code's own model is hosted rather than local:
 
 ```bash
-claude plugin marketplace add feder-cr/aihawk_mcp_server
+claude plugin marketplace add feder-cr/invisible_playwright_mcp
 claude plugin install aihawk@feder-cr
 ```
 
@@ -49,7 +49,7 @@ only ever sees tool calls.
 
 ## What browser driving specifically demands from a model
 
-[Which model to use with AIHawk](which-model-to-use-with-aihawk) lays out what
+[Which model to use with invisible_playwright_mcp](which-model-to-use-with-aihawk) lays out what
 this task actually exercises: well-formed tool calls on every turn, instructions
 followed closely enough to know when a task is actually done, and long, messy context
 made mostly of extracted page text. Every word of that applies to a local model, and
@@ -108,7 +108,7 @@ the whole local approach is the wrong fit.
 
 ## Short answers to the questions that lead here
 
-**Can I use a local model with AIHawk's own interface?** No. `uvx aihawk ui` only
+**Can I use a local model with invisible_playwright_mcp's own interface?** No. `uvx aihawk ui` only
 ever calls OpenRouter, hardcoded in the source. A local model means attaching this
 browser to a different client over MCP instead.
 
@@ -130,15 +130,15 @@ reliably here.
 step with no model against the library: if it reproduces, the browser side is at
 fault regardless of any model; if not, the model was the variable.
 
-**See also:** [running an agent unattended on a schedule](run-ai-agent-on-a-schedule) for the other half of the running question, [Which model to use with AIHawk](which-model-to-use-with-aihawk),
+**See also:** [running an agent unattended on a schedule](run-ai-agent-on-a-schedule) for the other half of the running question, [Which model to use with invisible_playwright_mcp](which-model-to-use-with-aihawk),
 [Browser problem or model problem?](browser-problem-or-model-problem), and
-[Running AIHawk's browser from Claude Code](running-aihawk-with-claude-code).
+[Running invisible_playwright_mcp's browser from Claude Code](running-aihawk-with-claude-code).
 
 ## Sources
 
 Retrieved 2026-09-05.
 
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repository's README,
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's README,
   `src/aihawk/llm.py` (the hardcoded OpenRouter base URL and default model) and
   `src/aihawk/cli.py` (the `ui` command's key requirement and its own note that
   driving the browser without a model at all is the `invisible_playwright` library's
@@ -146,7 +146,7 @@ Retrieved 2026-09-05.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. This interface has
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. This interface has
 never had a local-model flag to remove; the local route has always run through a
 different client entirely, and that is worth saying plainly before anyone goes
 looking for a setting that isn't there.*

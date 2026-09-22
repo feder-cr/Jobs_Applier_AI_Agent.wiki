@@ -1,6 +1,6 @@
 # Running one AI agent task across a list of sites
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/run-one-task-across-a-list-of-sites.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/run-one-task-across-a-list-of-sites.png" width="1" height="1" alt="">
 
 "Check the pricing page of these forty companies" is the most requested shape of
 browser-agent work and the one that most often produces nothing usable. The task

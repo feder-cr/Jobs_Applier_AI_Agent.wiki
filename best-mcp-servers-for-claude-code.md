@@ -1,6 +1,6 @@
 # Which MCP servers are worth adding to Claude Code
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/best-mcp-servers-for-claude-code.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/best-mcp-servers-for-claude-code.png" width="1" height="1" alt="">
 
 The starter lists for this question have a problem: **most of what they
 recommend, Claude Code already does.** It reads and writes files, runs shell
@@ -83,7 +83,7 @@ your servers expose together.
 
 **See also:** [how to choose among MCP servers](best-mcp-servers),
 [MCP on GitHub](mcp-servers-on-github) for judging one before installing it,
-and [running AIHawk's browser from Claude Code](running-aihawk-with-claude-code).
+and [running invisible_playwright_mcp's browser from Claude Code](running-aihawk-with-claude-code).
 
 ## Sources
 

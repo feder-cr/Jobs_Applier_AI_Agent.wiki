@@ -1,6 +1,6 @@
 # Secrets in an agent task: where they end up
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/secrets-in-an-agent-task.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/secrets-in-an-agent-task.png" width="1" height="1" alt="">
 
 If you write a password into a task, you have not handed it to a browser. You
 have handed it to a conversation, and a conversation has more addresses than

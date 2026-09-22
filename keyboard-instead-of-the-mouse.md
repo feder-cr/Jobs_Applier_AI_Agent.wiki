@@ -1,6 +1,6 @@
 # Using the keyboard instead of the mouse
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/keyboard-instead-of-the-mouse.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/keyboard-instead-of-the-mouse.png" width="1" height="1" alt="">
 
 Agents reach for clicks. A lot of what a click is used for is done better from
 the keyboard, and one measured number makes the case on its own: `browser_press_key`

@@ -1,6 +1,6 @@
 # Giving an AI browser agent a stopping condition
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/giving-an-ai-agent-a-stopping-condition.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/giving-an-ai-agent-a-stopping-condition.png" width="1" height="1" alt="">
 
 Most tasks people write for a browser agent say what to do and never say when to
 stop. The agent then stops for one of the wrong reasons: it runs out of context,

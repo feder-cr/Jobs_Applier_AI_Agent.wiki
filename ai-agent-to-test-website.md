@@ -1,6 +1,6 @@
 # Using an AI agent to test your own website
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-agent-to-test-website.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-agent-to-test-website.png" width="1" height="1" alt="">
 
 "Go to my app, register an account, add an item to the cart, and tell me
 everything that broke or confused you." That sentence is a test plan, and an
@@ -86,7 +86,7 @@ model bill; your suite is hundreds of assertions before the coffee cools.
 
 The two are not rivals; they are a feeder pattern. The agent explores and
 finds; what it finds worth protecting, you pin down as a scripted test. For
-that half, AIHawk's own engine is a library with Playwright's API -
+that half, invisible_playwright_mcp's own engine is a library with Playwright's API -
 [invisible_playwright](https://github.com/feder-cr/invisible_playwright) -
 and its [wiki](https://github.com/feder-cr/invisible_playwright/wiki) covers
 scripted browser automation in a depth this page does not attempt. Realistic
@@ -159,19 +159,19 @@ All retrieved 2026-09-03.
   and its [wiki](https://github.com/feder-cr/invisible_playwright/wiki), the
   Playwright-API engine and its scripted-automation reference, linked for the
   regression-suite half of the pattern.
-- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README and
+- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README and
   source in this repository, for the real-input-events behavior, `--headed`,
   `--seed`, `--profile-dir`, and the agent loop the flakiness section
   describes.
 
-**See also:** [running AIHawk's browser from Cursor](running-aihawk-with-cursor),
-[running AIHawk's browser from Cline](running-aihawk-with-cline),
+**See also:** [running invisible_playwright_mcp's browser from Cursor](running-aihawk-with-cursor),
+[running invisible_playwright_mcp's browser from Cline](running-aihawk-with-cline),
 [getting an AI agent to fill out forms](ai-agent-fill-out-forms), and
 [browser problem or model problem?](browser-problem-or-model-problem).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The most useful
+*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The most useful
 bug report the maintainer ever got from the agent was three words about a
 form nobody had touched in months: "Continue does nothing."*
 

@@ -1,6 +1,6 @@
 # Playwright MCP vs Chrome DevTools MCP: different jobs
 
-<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-vs-chrome-devtools-mcp.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-vs-chrome-devtools-mcp.png" width="1" height="1" alt="">
 
 Short answer: **Chrome DevTools MCP is for finding out why a page behaves the
 way it does; Playwright MCP is for making a page do something.** They overlap
