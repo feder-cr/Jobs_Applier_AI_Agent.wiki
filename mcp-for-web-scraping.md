@@ -1,6 +1,6 @@
 # Using a browser MCP server for web scraping
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/mcp-for-web-scraping.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/mcp-for-web-scraping.png" width="1" height="1" alt="">
 
 The honest version, first: **a browser MCP server is excellent at finding out
 how to scrape a site and bad at doing the scraping.** Every step is a round trip

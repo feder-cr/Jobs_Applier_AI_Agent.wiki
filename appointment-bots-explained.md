@@ -1,6 +1,6 @@
 # Appointment bots: what they are and what an agent can legitimately do
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/appointment-bots-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/appointment-bots-explained.png" width="1" height="1" alt="">
 
 Searches about appointment bots almost always mean one of two systems:
 embassy and consulate visa-appointment calendars, or DMV-type government
@@ -175,7 +175,7 @@ the rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The agent is good
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The agent is good
 at watching pages patiently; the maintainer's position is that booking stays a
 human act, in your own name, at the queue's own pace.*
 

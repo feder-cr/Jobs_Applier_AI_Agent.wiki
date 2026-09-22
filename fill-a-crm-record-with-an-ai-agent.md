@@ -1,6 +1,6 @@
 # Filling a CRM record from a company's website
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/fill-a-crm-record-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/fill-a-crm-record-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Enrichment vendors sell this as a lookup. Doing it with an agent reading the
 actual site is slower per record and better in one specific way: you get the

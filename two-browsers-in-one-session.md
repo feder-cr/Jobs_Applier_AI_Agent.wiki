@@ -1,6 +1,6 @@
 # Two browsers in one session: main and support
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/two-browsers-in-one-session.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/two-browsers-in-one-session.png" width="1" height="1" alt="">
 
 A session here is not one browser. It is two, named `main` and `support`, and
 every tool takes a `browser` argument to say which one it means. Most tasks never

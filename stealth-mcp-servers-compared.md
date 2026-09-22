@@ -1,6 +1,6 @@
 # Stealth MCP servers compared
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/stealth-mcp-servers-compared.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/stealth-mcp-servers-compared.png" width="1" height="1" alt="">
 
 Most browser MCP servers drive a stock automation build. A small, young cluster
 does not: wrappers around Camoufox, nodriver and Patchright, plus this project.

@@ -1,6 +1,6 @@
 # AI browser vs AI browser agent: which one do you want?
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-vs-ai-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-browser-vs-ai-browser-agent.png" width="1" height="1" alt="">
 
 The two terms get used interchangeably and they name opposite things. An
 **AI browser** is a browser you use, with an AI built into the window:
@@ -14,7 +14,7 @@ actually exists on each side as of September 2026, and gives you the
 test.
 
 Disclosure, as on every comparison here: this wiki belongs to
-[AIHawk](https://github.com/feder-cr/AIHawk), an open-source project on
+[AIHawk](https://github.com/feder-cr/aihawk_mcp_server), an open-source project on
 the agent side of the line. Product statuses below were verified against
 vendors' pages and coverage on 2026-09-03.
 
@@ -179,7 +179,7 @@ agents that sit above both categories.
 
 ---
 
-*From the maintainers of [AIHawk](https://github.com/feder-cr/AIHawk), an
+*From the maintainers of [AIHawk](https://github.com/feder-cr/aihawk_mcp_server), an
 open-source AI browser agent - the side of this page's line we live on,
 which is why the browser side above is described entirely in its vendors'
 own verified terms.*

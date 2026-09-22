@@ -1,6 +1,6 @@
 # When not to use an AI browser agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/when-not-to-use-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/when-not-to-use-an-ai-agent.png" width="1" height="1" alt="">
 
 Conflict of interest, declared at the top: this is the wiki of a browser
 automation tool. That is exactly why the list is worth writing down rather than

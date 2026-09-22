@@ -1,6 +1,6 @@
 # Playwright MCP: browser is already in use
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/playwright-mcp-browser-already-in-use.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-browser-already-in-use.png" width="1" height="1" alt="">
 
 The message reads roughly:
 
@@ -68,7 +68,7 @@ fixes. Deleting a lock that a running browser holds corrupts the profile.
 
 ## Why this does not happen the same way here
 
-[AIHawk](https://github.com/feder-cr/AIHawk)'s server went the other way
+[AIHawk](https://github.com/feder-cr/aihawk_mcp_server)'s server went the other way
 entirely, and the history is worth the paragraph because it is the same trade
 seen from both ends. Until 0.39.0 a session could hold up to eight browsers
 under names you invented; until 0.41.0 every tool also carried a session

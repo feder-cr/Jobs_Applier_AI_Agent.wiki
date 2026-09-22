@@ -1,6 +1,6 @@
 # MCP vs an API
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/model-context-protocol-vs-api-vs-rag.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/model-context-protocol-vs-api-vs-rag.png" width="1" height="1" alt="">
 
 **MCP is not an alternative to an API. It is usually a thin layer on top of the
 API you already have, aimed at a model instead of at a developer.** So the real

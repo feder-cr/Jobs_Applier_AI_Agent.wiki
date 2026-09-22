@@ -1,6 +1,6 @@
 # Move data between two web apps with an AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/move-data-between-web-apps-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/move-data-between-web-apps-with-an-ai-agent.png" width="1" height="1" alt="">
 
 When neither app has an API, an AI agent can move data between them: read each row on the source, transform it, type it into the target, then read the target back to confirm the write landed. It suits a few hundred rows, not a pipeline; where both sides have an API, the API always wins.
 
@@ -54,9 +54,9 @@ A plain text or CSV log next to the moved data turns "trust the agent ran" into 
 
 ## Sources
 
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its source in this repository (`src/aihawk/agent.py`), retrieved 2026-09-05 and the loop re-read 2026-09-08, for what the batching section above rests on: a loop with no turn ceiling, and the whole transcript resent on every turn.
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its source in this repository (`src/aihawk/agent.py`), retrieved 2026-09-05 and the loop re-read 2026-09-08, for what the batching section above rests on: a loop with no turn ceiling, and the whole transcript resent on every turn.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. A success message and a correctly saved row are two different facts, and the read-back-to-confirm step exists because only one of them is worth trusting.*
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. A success message and a correctly saved row are two different facts, and the read-back-to-confirm step exists because only one of them is worth trusting.*
 

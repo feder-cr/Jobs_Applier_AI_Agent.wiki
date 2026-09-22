@@ -1,12 +1,12 @@
 # AIHawk Wiki
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/Home.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/Home.png" width="1" height="1" alt="">
 
 AIHawk is an open-source AI browser agent: a web browsing agent with a real browser. You say what you want in plain language, and it browses, clicks, types and reads the actual web to get it done. This wiki is the reading room
 around it - what an AI web agent is, how the tools in this space compare,
 what to do when an agent gets blocked, and how to put an agent to work.
 
-The [README](https://github.com/feder-cr/AIHawk#readme) is the fastest way to
+The [README](https://github.com/feder-cr/aihawk_mcp_server#readme) is the fastest way to
 run AIHawk. The pages here are for the questions that come before and after:
 which tool fits, why something failed, and what is actually happening
 underneath. Every page on this wiki is one link away from this one.

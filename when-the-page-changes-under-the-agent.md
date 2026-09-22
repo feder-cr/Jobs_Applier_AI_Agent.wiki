@@ -1,6 +1,6 @@
 # When the page changes under the AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/when-the-page-changes-under-the-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/when-the-page-changes-under-the-agent.png" width="1" height="1" alt="">
 
 Every browser agent runs the same loop: look, decide, act. The decide step is the
 slow one, because a model is thinking, and a web page does not wait. Everything

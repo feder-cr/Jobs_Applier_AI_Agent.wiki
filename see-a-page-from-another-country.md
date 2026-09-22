@@ -1,6 +1,6 @@
 # Seeing a page as it appears in another country
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/see-a-page-from-another-country.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/see-a-page-from-another-country.png" width="1" height="1" alt="">
 
 Plenty of pages are not one page. Prices, availability, delivery options, tax
 display, the legal text and sometimes the whole layout depend on where the

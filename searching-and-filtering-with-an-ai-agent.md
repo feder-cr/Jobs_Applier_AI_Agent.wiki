@@ -1,6 +1,6 @@
 # Driving a site's own search and filters
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/searching-and-filtering-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/searching-and-filtering-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Every listing has a search box and a set of filters, and using them is almost
 always better than walking the whole thing. Four hundred pages filtered down to

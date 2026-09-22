@@ -1,6 +1,6 @@
 # Watching the agent work, and when it is worth it
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/watching-the-agent-work.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/watching-the-agent-work.png" width="1" height="1" alt="">
 
 There is a tool whose output is not for the model. `browser_watch` returns the
 browser window the way somebody sitting at the machine would see it: the tab

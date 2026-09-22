@@ -1,6 +1,6 @@
 # Getting website data into Google Sheets with an AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/website-data-to-google-sheets-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/website-data-to-google-sheets-ai-agent.png" width="1" height="1" alt="">
 
 You want numbers that live on a web page to end up in rows of a Google Sheet.
 That is the whole task, and this page is about the paths to it, ordered by
@@ -189,7 +189,7 @@ All retrieved 2026-09-03.
   for the other meaning of these search words.
 - [n8n workflow gallery: recursive multi-page scraping into Google Sheets](https://n8n.io/workflows/10173-scrape-multi-page-websites-recursively-with-google-sheets-storage/),
   the template class recommended for recurring mechanical work.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its README and
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README and
   source in this repository, for the no-file-tool, answer-on-stdout
   architecture of the agent loop.
 
@@ -200,7 +200,7 @@ and the rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The maintainer's
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The maintainer's
 own sheets update through the boring path - a scheduled extraction, a served
 CSV, one IMPORTDATA cell - because the boring path is the one still working
 next month.*

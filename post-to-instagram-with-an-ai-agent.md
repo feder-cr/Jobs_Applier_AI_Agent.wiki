@@ -1,6 +1,6 @@
 # Posting to Instagram with an AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/post-to-instagram-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/post-to-instagram-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Instagram is the platform where this wiki's honesty costs it the most, so
 here is the summary up front. If you have a professional account, an official
@@ -153,7 +153,7 @@ All retrieved 2026-09-03.
   3.2, quoted verbatim above.
 - [Instagram Terms of Use](https://help.instagram.com/581066165581870),
   cited by reference; not readable by plain fetch this session, as noted.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its source and
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its source and
   the tool server's source in this repository's family, for the exact tool
   vocabulary and the absence of a file-upload action.
 
@@ -165,7 +165,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The paragraph
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The paragraph
 admitting the agent cannot finish this task is the most useful one on the
 page, which is exactly why it is here.*
 

@@ -1,6 +1,6 @@
 # MCP tools, resources and prompts: who controls each
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/mcp-tools-resources-and-prompts.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/mcp-tools-resources-and-prompts.png" width="1" height="1" alt="">
 
 An MCP server can expose three kinds of thing, and the difference between them
 is not what they contain. It is **who decides when they are used**.

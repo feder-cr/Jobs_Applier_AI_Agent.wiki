@@ -1,6 +1,6 @@
 # Validating an AI agent's output
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/validating-an-agents-output.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/validating-an-agents-output.png" width="1" height="1" alt="">
 
 An agent reading pages is a stochastic instrument pointed at a deterministic job.
 It is very good and it is not exact, so the output needs a check, and the check

@@ -1,6 +1,6 @@
 # A browser MCP server in GitHub Copilot
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/playwright-mcp-in-github-copilot.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-in-github-copilot.png" width="1" height="1" alt="">
 
 Copilot's agent mode can call MCP tools, which means it can drive a browser if
 you give it one. The setup is short. What is worth reading is the part after

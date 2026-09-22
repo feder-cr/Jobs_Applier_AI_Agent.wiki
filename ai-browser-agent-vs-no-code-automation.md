@@ -1,6 +1,6 @@
 # AI browser agent vs n8n, Zapier and Make
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-browser-agent-vs-no-code-automation.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-browser-agent-vs-no-code-automation.png" width="1" height="1" alt="">
 
 These are not really competitors. They sit at different layers of the same
 stack. n8n, Zapier and Make connect systems that already speak an API and
@@ -91,7 +91,7 @@ they ship. That is the node the agent hangs off.
 
 ## One sentence on where we stand
 
-This wiki maintains [AIHawk](https://github.com/feder-cr/AIHawk), a
+This wiki maintains [AIHawk](https://github.com/feder-cr/aihawk_mcp_server), a
 browser agent, so take the case for the no-connector path above with that
 in mind.
 
@@ -141,7 +141,7 @@ faster than a wiki page does.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. AIHawk is a
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. AIHawk is a
 browser agent, and this page's first real section tells you to use a
 no-code platform instead when a connector exists.*
 

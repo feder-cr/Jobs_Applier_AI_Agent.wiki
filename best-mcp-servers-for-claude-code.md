@@ -1,6 +1,6 @@
 # Which MCP servers are worth adding to Claude Code
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/best-mcp-servers-for-claude-code.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/best-mcp-servers-for-claude-code.png" width="1" height="1" alt="">
 
 The starter lists for this question have a problem: **most of what they
 recommend, Claude Code already does.** It reads and writes files, runs shell

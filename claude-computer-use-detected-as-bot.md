@@ -1,6 +1,6 @@
 # Claude computer use detected as a bot
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/claude-computer-use-detected-as-bot.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/claude-computer-use-detected-as-bot.png" width="1" height="1" alt="">
 
 If Claude computer use is getting challenge pages or blocks, the cause is almost
 certainly not the thing most bot-detection advice tells you to check. A
@@ -172,7 +172,7 @@ full sort.
 
 ---
 
-*Written while maintaining [AIHawk](https://github.com/feder-cr/AIHawk), an AI agent
+*Written while maintaining [AIHawk](https://github.com/feder-cr/aihawk_mcp_server), an AI agent
 on a Firefox patched at the C++ level. The pattern in this page - clean automation
 layer, guilty machine - is the single most common thing behind "my agent got
 detected", whoever's agent it is.*

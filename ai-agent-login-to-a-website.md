@@ -1,6 +1,6 @@
 # Getting an AI agent to log into a website
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-login-to-a-website.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-agent-login-to-a-website.png" width="1" height="1" alt="">
 
 There are three ways an agent ends up logged in, and the one people try first is
 the worst of them. This page is the mechanics. Whether you should do it at all

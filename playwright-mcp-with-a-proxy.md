@@ -1,6 +1,6 @@
 # Playwright MCP with a proxy
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/playwright-mcp-with-a-proxy.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-with-a-proxy.png" width="1" height="1" alt="">
 
 Microsoft's server takes `--proxy-server`, the same shape Chromium has always
 used, plus `--proxy-bypass` for hosts that should go direct. That is the
@@ -66,7 +66,7 @@ sessions, not inside one.
 
 ## In this project
 
-[AIHawk](https://github.com/feder-cr/AIHawk)'s server takes the proxy in two
+[AIHawk](https://github.com/feder-cr/aihawk_mcp_server)'s server takes the proxy in two
 places rather than one. `STEALTHFOX_PROXY` in the config block that registers
 the server is the default exit for everything it opens. `browser_open` also
 takes a `proxy` argument, so the exit is changeable mid-conversation without

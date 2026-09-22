@@ -1,6 +1,6 @@
 # Agent retry loops trip rate limits, not fingerprints
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/agent-retry-loops-rate-limits.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/agent-retry-loops-rate-limits.png" width="1" height="1" alt="">
 
 An agent whose browser looks like a real person's will still get blocked if it asks
 for the same page thirty times in ten seconds. That block has nothing to do with the
@@ -206,7 +206,7 @@ another agent framework.
 
 ---
 
-*Written while maintaining [AIHawk](https://github.com/feder-cr/AIHawk), an AI agent
+*Written while maintaining [AIHawk](https://github.com/feder-cr/aihawk_mcp_server), an AI agent
 on a Firefox patched at the C++ level. The first velocity flag I ever chased was
 raised by our own test harness hammering one endpoint from one address - the browser
 was innocent, the loop was not.*

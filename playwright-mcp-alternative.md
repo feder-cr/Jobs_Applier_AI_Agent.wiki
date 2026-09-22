@@ -1,6 +1,6 @@
 # Playwright MCP alternatives
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/playwright-mcp-alternative.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-alternative.png" width="1" height="1" alt="">
 
 Microsoft's [playwright-mcp](https://github.com/microsoft/playwright-mcp) is
 Apache-2.0, 36.9k stars when read on 2026-09-13, and maintained by the Playwright
@@ -26,7 +26,7 @@ a distinct `--user-data-dir` per client. Both are documented options.
 **When a switch is warranted:** if your client only lets you register a bare
 command with no arguments, you may not be able to pass either flag, and a server
 that has no shared profile to fight over saves you the fight.
-[AIHawk](https://github.com/feder-cr/AIHawk) is one: a server is one identity
+[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) is one: a server is one identity
 for its whole life, so two registered servers are two browsers by construction
 rather than two clients racing for one directory.
 

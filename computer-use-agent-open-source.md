@@ -1,6 +1,6 @@
 # Open-source computer-use agents
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/computer-use-agent-open-source.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/computer-use-agent-open-source.png" width="1" height="1" alt="">
 
 A computer-use agent looks at a screenshot and clicks coordinates. That single design
 choice separates it from the browser agents on
@@ -174,7 +174,7 @@ All retrieved 2026-09-03, from each project's own repository.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. AIHawk sits in the
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. AIHawk sits in the
 other category, the browser agents, which is exactly why this page spends its words
 on when pixels beat structure and not the reverse.*
 

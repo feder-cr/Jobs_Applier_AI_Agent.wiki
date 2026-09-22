@@ -1,6 +1,6 @@
 # Posting to social media with an AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/posting-to-social-media-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/posting-to-social-media-with-an-ai-agent.png" width="1" height="1" alt="">
 
 You wrote something and you want it on your own social accounts without opening
 five tabs and pasting five times. Three genuinely different routes exist:
@@ -186,7 +186,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The maintainer
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The maintainer
 posts release announcements through the platforms' own tools and reads
 everything before it ships; the agent earns its keep on the surfaces that
 never got an API.*

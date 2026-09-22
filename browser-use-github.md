@@ -1,6 +1,6 @@
 # browser-use on GitHub: what the repo actually gives you
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/browser-use-github.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/browser-use-github.png" width="1" height="1" alt="">
 
 If you came here looking for the repository, it is
 **[github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)** -
@@ -120,7 +120,7 @@ tempo.
 
 ---
 
-*Written while maintaining [AIHawk](https://github.com/feder-cr/AIHawk), which
+*Written while maintaining [AIHawk](https://github.com/feder-cr/aihawk_mcp_server), which
 competes with the project this page is about. That is why the repository's own
 link is the first thing on the page and why the section on what its
 configuration cannot reach ends by saying the same limit applies to every

@@ -1,6 +1,6 @@
 # Self-hosted AI agent: what one actually costs to run
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/self-hosted-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/self-hosted-ai-agent.png" width="1" height="1" alt="">
 
 A self-hosted AI agent is an agent whose moving parts run on hardware you
 control rather than a vendor's: the thing that acts, and optionally the model

@@ -1,6 +1,6 @@
 # Using an AI agent to download invoices from portals
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/ai-agent-download-invoices.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/ai-agent-download-invoices.png" width="1" height="1" alt="">
 
 The chore is easy to describe and miserable to do: some number of supplier
 portals, each with its own login, its own idea of where "Billing" lives, and
@@ -175,7 +175,7 @@ All retrieved 2026-09-03.
   authentication flows, quoted attributively.
 - [The MCP server page](mcp-server), for the complete tool list this page's "no download
   tool" statement is checked against.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its README and
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README and
   source in this repository, for `--profile-dir`, `--seed`, `--headed` and
   the key-in-environment guidance.
 
@@ -186,7 +186,7 @@ and [getting an AI agent to fill out forms](ai-agent-fill-out-forms).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The "no download
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The "no download
 tool" paragraph is the page: everything else here works because that limit is
 stated instead of papered over.*
 

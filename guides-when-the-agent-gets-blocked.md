@@ -1,6 +1,6 @@
 # When the Agent Gets Blocked
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/guides-when-the-agent-gets-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/guides-when-the-agent-gets-blocked.png" width="1" height="1" alt="">
 
 An AI agent that browses the web inherits every way a browser can be detected,
 plus a few tells of its own: the rhythm of a think-act loop, the volume of a

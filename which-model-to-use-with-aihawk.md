@@ -1,6 +1,6 @@
 # Which model to use with AIHawk
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/which-model-to-use-with-aihawk.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/which-model-to-use-with-aihawk.png" width="1" height="1" alt="">
 
 AIHawk brings the browser and you bring the model, from
 [OpenRouter](https://openrouter.ai) and nowhere else. If you set nothing, you get
@@ -188,7 +188,7 @@ All retrieved 2026-09-08.
   default, for the context-window comparison only.
 - [OpenRouter: Claude Sonnet 4.5](https://openrouter.ai/anthropic/claude-sonnet-4.5),
   for the frontier comparison pricing and the long-context tier.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), this repository's
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repository's
   source: `src/aihawk/llm.py` (default model, OpenRouter-only base URL, key and
   model resolution), `src/aihawk/agent.py` (the loop, its lack of a turn cap,
   the per-reply token cap, transcript resending, usage meter),
@@ -202,7 +202,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. The mechanics
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. The mechanics
 here - the default, the caps, the resent transcript - are read from the source;
 the prices from OpenRouter on the date shown. Both drift, so trust the criteria
 longer than the numbers.*

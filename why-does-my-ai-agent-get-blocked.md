@@ -1,6 +1,6 @@
 # Why does my AI agent get blocked?
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/why-does-my-ai-agent-get-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/why-does-my-ai-agent-get-blocked.png" width="1" height="1" alt="">
 
 Because of one of four things, and they are genuinely independent: the browser's
 fingerprint, the IP's reputation, the volume of requests, or the rhythm of the
@@ -184,7 +184,7 @@ All retrieved 2026-09-03.
   for the network side of layer 1.
 - [ASN and IP reputation in bot detection](https://github.com/feder-cr/invisible_playwright/wiki/asn-and-ip-reputation-in-bot-detection),
   for layer 2.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its README in this
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README in this
   repository, for the engine, proxy and input-event claims about AIHawk.
 
 **See also:** [the timing signal AI agents give off](ai-agent-timing-signal),
@@ -194,7 +194,7 @@ All retrieved 2026-09-03.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. AIHawk's engine exists
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. AIHawk's engine exists
 for layer 1, which is why this page could afford to be blunt about the other three:
 they are yours, whatever agent you run.*
 

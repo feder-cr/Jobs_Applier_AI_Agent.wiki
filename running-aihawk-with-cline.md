@@ -1,6 +1,6 @@
 # Running AIHawk's browser from Cline
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/running-aihawk-with-cline.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/running-aihawk-with-cline.png" width="1" height="1" alt="">
 
 Cline, the open-source coding agent that lives in VS Code, takes its MCP
 servers as JSON entries under an `mcpServers` key, edited from inside the
@@ -169,7 +169,7 @@ All retrieved 2026-09-03.
   transport picture.
 - [The MCP server page](mcp-server), for the config block, the tool list, the environment
   variables and the engine-download behavior.
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), plus its README in
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), plus its README in
   this repository, for the platform boundary and the shared engine cache.
 
 **See also:** [running AIHawk with Claude Code](running-aihawk-with-claude-code),
@@ -179,7 +179,7 @@ All retrieved 2026-09-03.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. Fourth client,
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. Fourth client,
 same block, same README: the config canon lives in one place on purpose, and
 this page is the tour around it, not a copy of it.*
 

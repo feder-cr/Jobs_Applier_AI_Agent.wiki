@@ -1,6 +1,6 @@
 # What a second browser costs
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/what-a-second-browser-costs.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/what-a-second-browser-costs.png" width="1" height="1" alt="">
 
 The session can hold two browsers, `main` and `support`, and the reason to know
 what the second one costs is that the answer is not "a bit more". Measured on

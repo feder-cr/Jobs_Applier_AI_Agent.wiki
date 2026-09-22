@@ -1,6 +1,6 @@
 # Finding the dead links on a site with an AI agent
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/find-dead-links-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/find-dead-links-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Start with the answer that saves you an afternoon: **for a public site made of
 ordinary links, do not use an agent.** A link checker fetches thousands of URLs

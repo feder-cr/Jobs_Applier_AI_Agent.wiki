@@ -1,6 +1,6 @@
 # Shadow DOM and an AI agent: you can click it, you cannot read it
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/shadow-dom-and-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/shadow-dom-and-an-ai-agent.png" width="1" height="1" alt="">
 
 Web components hide their internals in a shadow root. An open one is reachable
 from script through `shadowRoot`; a closed one is, by specification, not

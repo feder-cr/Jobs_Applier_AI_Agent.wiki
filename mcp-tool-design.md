@@ -1,6 +1,6 @@
 # How the tools are shaped, and why
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/mcp-tool-design.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/mcp-tool-design.png" width="1" height="1" alt="">
 
 Reference for anyone building on this server rather than just using it.
 [The MCP server page](mcp-server) says what the tools are; this says why

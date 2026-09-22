@@ -1,6 +1,6 @@
 # Playwright MCP and captchas
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/playwright-mcp-and-captchas.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/playwright-mcp-and-captchas.png" width="1" height="1" alt="">
 
 An agent driving a browser meets a challenge and stops. The obvious next thought
 is that a vision model could just read it. That thought is wrong for reasons

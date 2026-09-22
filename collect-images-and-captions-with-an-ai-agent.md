@@ -1,6 +1,6 @@
 # Collecting every image on a page with its caption
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/collect-images-and-captions-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/collect-images-and-captions-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Pulling the pictures off a page is easy. Pulling them with the words that belong
 to each one is the actual job, and it is harder than it looks because there is no

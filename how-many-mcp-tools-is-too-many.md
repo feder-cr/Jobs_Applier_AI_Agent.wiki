@@ -1,6 +1,6 @@
 # How many MCP tools is too many? The context arithmetic
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/how-many-mcp-tools-is-too-many.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/how-many-mcp-tools-is-too-many.png" width="1" height="1" alt="">
 
 There is no protocol limit, so the honest answer is a calculation rather than a
 number. **Every tool a server exposes puts its name, description and input

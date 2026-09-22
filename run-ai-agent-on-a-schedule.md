@@ -1,6 +1,6 @@
 # Run an AI browser agent on a schedule
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/run-ai-agent-on-a-schedule.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/run-ai-agent-on-a-schedule.png" width="1" height="1" alt="">
 
 AIHawk's own interface has no headless mode: since 0.3.0 it is `uvx aihawk ui`, a chat
 window for a person watching, not a cron target. A scheduled run means one of two
@@ -140,14 +140,14 @@ invented just for this.
 
 Retrieved 2026-09-05.
 
-- [feder-cr/AIHawk](https://github.com/feder-cr/AIHawk), this repo's README and
+- [feder-cr/aihawk_mcp_server](https://github.com/feder-cr/aihawk_mcp_server), this repo's README and
   `src/aihawk/cli.py`: the `ui` subcommand, its OpenRouter-key requirement, its
   run-until-interrupted server loop, and the `uvx invisible-playwright fetch`
   prefetch command.
 
 ---
 
-*From the [AIHawk](https://github.com/feder-cr/AIHawk) wiki. Built for a person
+*From the [AIHawk](https://github.com/feder-cr/aihawk_mcp_server) wiki. Built for a person
 watching a live pane, this interface is the opposite of a cron job; the two routes
 here fill that gap.*
 

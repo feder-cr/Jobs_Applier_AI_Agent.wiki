@@ -1,6 +1,6 @@
 # Which LLM for browser automation
 
-<img src="https://github.com/feder-cr/AIHawk/releases/download/article-views/best-llm-for-browser-automation.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/aihawk_mcp_server/releases/download/article-views/best-llm-for-browser-automation.png" width="1" height="1" alt="">
 
 Driving a browser is an unusual workload for a model and the general
 leaderboards do not predict it well. A session is dozens of short turns, each
@@ -75,7 +75,7 @@ so hold it constant when you compare them.
 
 ## In this project
 
-[AIHawk](https://github.com/feder-cr/AIHawk) is model-agnostic by design. Used
+[AIHawk](https://github.com/feder-cr/aihawk_mcp_server) is model-agnostic by design. Used
 as an MCP server, the model is whatever your assistant runs, and the choice is
 not ours to make. Used through its own interface, it reaches models through
 OpenRouter with your key, so you can change the model without changing anything
