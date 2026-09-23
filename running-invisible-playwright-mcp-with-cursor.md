@@ -1,6 +1,6 @@
 # Running invisible_playwright_mcp's browser from Cursor
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-aihawk-with-cursor.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-invisible-playwright-mcp-with-cursor.png" width="1" height="1" alt="">
 
 Cursor reads MCP servers from a JSON file, at one of two levels its docs
 define: `.cursor/mcp.json` inside a project, for tools scoped to that project,
@@ -180,8 +180,8 @@ All retrieved 2026-09-03.
   this repository, for platform support, the real-input-events behavior and
   the shared engine cache.
 
-**See also:** [running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code),
-[running invisible_playwright_mcp's browser from Claude Desktop](running-aihawk-with-claude-desktop),
+**See also:** [running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code),
+[running invisible_playwright_mcp's browser from Claude Desktop](running-invisible-playwright-mcp-with-claude-desktop),
 [getting an AI agent to fill out forms](ai-agent-fill-out-forms), and
 [extracting data to a CSV](how-to-extract-data-to-csv-with-an-ai-agent).
 

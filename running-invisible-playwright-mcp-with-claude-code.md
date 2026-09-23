@@ -1,6 +1,6 @@
 # Running invisible_playwright_mcp's browser from Claude Code
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-aihawk-with-claude-code.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-invisible-playwright-mcp-with-claude-code.png" width="1" height="1" alt="">
 
 If you already use Claude Code, you do not need invisible_playwright_mcp's interface, its CLI, or
 an OpenRouter key. Claude Code brings the model; you add the browser to it. The
@@ -12,8 +12,8 @@ tools over the same protocol as any other client.
 
 This page is Claude Code specifically. Claude Desktop and Cursor take a config
 file instead of a command, and have their own pages:
-[Claude Desktop](running-aihawk-with-claude-desktop) and
-[Cursor](running-aihawk-with-cursor). The config blocks themselves live in
+[Claude Desktop](running-invisible-playwright-mcp-with-claude-desktop) and
+[Cursor](running-invisible-playwright-mcp-with-cursor). The config blocks themselves live in
 the [MCP server page](mcp-server),
 which is the one place they are kept current.
 
@@ -183,8 +183,8 @@ All retrieved 2026-09-03.
   the server itself: config blocks for other clients, server-side options, and
   the current tool list.
 
-**See also:** [running invisible_playwright_mcp with Claude Desktop](running-aihawk-with-claude-desktop),
-[running invisible_playwright_mcp with Cursor](running-aihawk-with-cursor),
+**See also:** [running invisible_playwright_mcp with Claude Desktop](running-invisible-playwright-mcp-with-claude-desktop),
+[running invisible_playwright_mcp with Cursor](running-invisible-playwright-mcp-with-cursor),
 [how to extract data to CSV with an AI agent](how-to-extract-data-to-csv-with-an-ai-agent),
 and [browser problem or model problem?](browser-problem-or-model-problem).
 

@@ -1,6 +1,6 @@
 # Running invisible_playwright_mcp's browser from Claude Desktop
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-aihawk-with-claude-desktop.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-invisible-playwright-mcp-with-claude-desktop.png" width="1" height="1" alt="">
 
 Claude Desktop does not take the one-line command that Claude Code does; it
 reads its MCP servers from a JSON settings file. The exact block to paste and
@@ -177,8 +177,8 @@ All retrieved 2026-09-03.
   this repository, for the platform support boundary and the shared engine
   cache.
 
-**See also:** [running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code),
-[running invisible_playwright_mcp's browser from Cursor](running-aihawk-with-cursor),
+**See also:** [running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code),
+[running invisible_playwright_mcp's browser from Cursor](running-invisible-playwright-mcp-with-cursor),
 [browser problem or model problem?](browser-problem-or-model-problem), and
 the rest of [Using the Agent](guides-using-the-agent).
 

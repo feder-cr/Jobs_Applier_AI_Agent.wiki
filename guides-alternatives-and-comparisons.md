@@ -25,7 +25,7 @@ another tool covers more, the page says so.
 - [Project Mariner is gone: what replaced it](project-mariner-is-gone)
 - [Manus alternatives](manus-alternatives)
 - [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
-- [invisible_playwright_mcp, reviewed honestly by its own wiki](aihawk-review)
+- [invisible_playwright_mcp, reviewed honestly by its own wiki](invisible-playwright-mcp-review)
 - [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
 - [What is an agentic browser?](what-is-an-agentic-browser)
 - [Open-source agentic browsers](agentic-browser-open-source)

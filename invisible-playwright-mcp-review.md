@@ -1,6 +1,6 @@
 # invisible_playwright_mcp, reviewed honestly by its own wiki
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/aihawk-review.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/invisible-playwright-mcp-review.png" width="1" height="1" alt="">
 
 This page is the project reviewing itself: it lives on invisible_playwright_mcp's wiki and is
 written by invisible_playwright_mcp's maintainers, so it is the most conflicted review of
@@ -200,9 +200,9 @@ challenge stops the run or goes to a human.
 who also maintains the patched-Firefox engine and this wiki - which is
 exactly the conflict declared in the first line.
 
-**See also:** [Which model to use with invisible_playwright_mcp](which-model-to-use-with-aihawk)
+**See also:** [Which model to use with invisible_playwright_mcp](which-model-to-use-with-invisible-playwright-mcp)
 for the token-cost side of the decision, and
-[Running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code) for
+[Running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code) for
 the MCP route.
 
 ## Sources

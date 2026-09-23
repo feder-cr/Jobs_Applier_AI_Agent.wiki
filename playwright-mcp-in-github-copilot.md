@@ -116,7 +116,7 @@ in the config file. [The MCP server](mcp-server) lists which key each client
 expects, including the one that is not JSON.
 
 **See also:** [Playwright MCP best practices](playwright-mcp-best-practices),
-[running invisible_playwright_mcp with Claude Code](running-aihawk-with-claude-code), and
+[running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code), and
 [using an agent to test your own site](ai-agent-to-test-website).
 
 ## Sources
