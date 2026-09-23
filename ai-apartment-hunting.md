@@ -104,12 +104,12 @@ interactive sessions - "open the third FIT and tell me what
 the photos show about the kitchen" - `uvx invisible-playwright-mcp ui` gives you the same
 agent beside a live browser view, and if you already use Claude Code or
 Claude Desktop, the same browser attaches to your assistant instead
-([the setup page](running-invisible-playwright-mcp-with-claude-code) has the one-liner).
+([the setup page](how-to-use-a-playwright-mcp-server-with-claude-code) has the one-liner).
 
 Two practical notes from the field. First, listing portals are heavy,
 banner-laden pages; a stronger model earns its cost here more than on
 simple pages, and
-[which model to use with invisible_playwright_mcp](which-model-to-use-with-invisible-playwright-mcp) covers
+[which model to use with invisible_playwright_mcp](best-model-for-an-mcp-browser-agent) covers
 that trade. Second, keep the geography honest: if you run through a proxy
 for other work, a search "from" the wrong country gets you the wrong
 inventory and prices - plain home connection is the right default for a
@@ -181,7 +181,7 @@ agent](how-to-monitor-a-page-with-an-ai-agent) for the recurring-check
 mechanics this page leans on, [extracting data to a CSV with an AI
 agent](how-to-extract-data-to-csv-with-an-ai-agent) for turning
 sessions into a tracked spreadsheet, [which model to use with
-invisible_playwright_mcp](which-model-to-use-with-invisible-playwright-mcp) for the model trade-off on
+invisible_playwright_mcp](best-model-for-an-mcp-browser-agent) for the model trade-off on
 heavy pages, and [why does my AI agent get
 blocked?](why-does-my-ai-agent-get-blocked) for when a portal pushes
 back.

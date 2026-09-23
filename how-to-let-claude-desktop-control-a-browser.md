@@ -1,6 +1,6 @@
-# Running invisible_playwright_mcp's browser from Claude Desktop
+# How to let Claude Desktop control a browser
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-invisible-playwright-mcp-with-claude-desktop.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-let-claude-desktop-control-a-browser.png" width="1" height="1" alt="">
 
 Claude Desktop does not take the one-line command that Claude Code does; it
 reads its MCP servers from a JSON settings file. The exact block to paste and
@@ -177,8 +177,8 @@ All retrieved 2026-09-03.
   this repository, for the platform support boundary and the shared engine
   cache.
 
-**See also:** [running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code),
-[running invisible_playwright_mcp's browser from Cursor](running-invisible-playwright-mcp-with-cursor),
+**See also:** [running invisible_playwright_mcp with Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code),
+[running invisible_playwright_mcp's browser from Cursor](how-to-add-a-browser-to-cursor-as-an-mcp-server),
 [browser problem or model problem?](browser-problem-or-model-problem), and
 the rest of [Using the Agent](guides-using-the-agent).
 

@@ -1,6 +1,6 @@
-# Running invisible_playwright_mcp's browser from Codex
+# How to add a browser to Codex as an MCP server
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/running-invisible-playwright-mcp-with-codex.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-add-a-browser-to-codex-as-an-mcp-server.png" width="1" height="1" alt="">
 
 If you already use Codex, you do not need invisible_playwright_mcp's interface, its CLI, or an
 OpenRouter key. Codex brings the model; you add the browser to it. The browser
@@ -10,11 +10,11 @@ so anything invisible_playwright_mcp's own interface can do, your assistant can 
 is by construction: the interface holds no privileged access, it calls the same
 tools over the same protocol as any other client.
 
-This page is Codex specifically. [Claude Code](running-invisible-playwright-mcp-with-claude-code)
-and [Gemini CLI](running-invisible-playwright-mcp-with-gemini-cli) have their own pages, and the
+This page is Codex specifically. [Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code)
+and [Gemini CLI](how-to-let-gemini-cli-use-a-browser) have their own pages, and the
 clients that take a config file instead of a command have theirs:
-[Claude Desktop](running-invisible-playwright-mcp-with-claude-desktop),
-[Cursor](running-invisible-playwright-mcp-with-cursor), [Cline](running-invisible-playwright-mcp-with-cline).
+[Claude Desktop](how-to-let-claude-desktop-control-a-browser),
+[Cursor](how-to-add-a-browser-to-cursor-as-an-mcp-server), [Cline](how-to-add-a-browser-to-cline-as-an-mcp-server).
 The config blocks themselves live in the [MCP server page](mcp-server), which
 is the one place they are kept current.
 
@@ -173,8 +173,8 @@ All retrieved 2026-09-22.
   the server itself: config blocks for other clients, server-side options, and
   the current tool list.
 
-**See also:** [running invisible_playwright_mcp with Claude Code](running-invisible-playwright-mcp-with-claude-code),
-[running invisible_playwright_mcp with Gemini CLI](running-invisible-playwright-mcp-with-gemini-cli),
+**See also:** [running invisible_playwright_mcp with Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code),
+[running invisible_playwright_mcp with Gemini CLI](how-to-let-gemini-cli-use-a-browser),
 [how to extract data to CSV with an AI agent](how-to-extract-data-to-csv-with-an-ai-agent),
 and [browser problem or model problem?](browser-problem-or-model-problem).
 

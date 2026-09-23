@@ -83,7 +83,7 @@ your servers expose together.
 
 **See also:** [how to choose among MCP servers](best-mcp-servers),
 [MCP on GitHub](mcp-servers-on-github) for judging one before installing it,
-and [running invisible_playwright_mcp's browser from Claude Code](running-invisible-playwright-mcp-with-claude-code).
+and [running invisible_playwright_mcp's browser from Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code).
 
 ## Sources
 

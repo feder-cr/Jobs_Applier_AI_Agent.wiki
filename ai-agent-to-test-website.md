@@ -25,8 +25,8 @@ The working pattern is one instruction, one flow, one report:
 > place the order. At each step, tell me what you saw, anything that looked
 > broken, and any error or validation message that appeared.
 
-Run it through an editor client - [Cursor](running-invisible-playwright-mcp-with-cursor) or
-[Cline](running-invisible-playwright-mcp-with-cline), where the same assistant also has your
+Run it through an editor client - [Cursor](how-to-add-a-browser-to-cursor-as-an-mcp-server) or
+[Cline](how-to-add-a-browser-to-cline-as-an-mcp-server), where the same assistant also has your
 code open - or from the terminal:
 
 > Open http://localhost:3000 and try to register a new user
@@ -164,8 +164,8 @@ All retrieved 2026-09-03.
   `--seed`, `--profile-dir`, and the agent loop the flakiness section
   describes.
 
-**See also:** [running invisible_playwright_mcp's browser from Cursor](running-invisible-playwright-mcp-with-cursor),
-[running invisible_playwright_mcp's browser from Cline](running-invisible-playwright-mcp-with-cline),
+**See also:** [running invisible_playwright_mcp's browser from Cursor](how-to-add-a-browser-to-cursor-as-an-mcp-server),
+[running invisible_playwright_mcp's browser from Cline](how-to-add-a-browser-to-cline-as-an-mcp-server),
 [getting an AI agent to fill out forms](ai-agent-fill-out-forms), and
 [browser problem or model problem?](browser-problem-or-model-problem).
 

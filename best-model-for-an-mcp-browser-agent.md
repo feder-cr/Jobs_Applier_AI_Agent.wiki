@@ -1,6 +1,6 @@
-# Which model to use with invisible_playwright_mcp
+# The best model for an MCP browser agent, and what it really costs
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/which-model-to-use-with-invisible-playwright-mcp.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/best-model-for-an-mcp-browser-agent.png" width="1" height="1" alt="">
 
 invisible_playwright_mcp brings the browser and you bring the model, from
 [OpenRouter](https://openrouter.ai) and nowhere else. If you set nothing, you get
