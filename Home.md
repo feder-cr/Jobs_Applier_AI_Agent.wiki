@@ -84,6 +84,7 @@ Task-shaped guides for putting an AI agent to work on real websites.
 - [How to add a browser to Cline as an MCP server](how-to-add-a-browser-to-cline-as-an-mcp-server)
 - [How to add a browser to Codex as an MCP server](how-to-add-a-browser-to-codex-as-an-mcp-server)
 - [How to let Gemini CLI use a browser](how-to-let-gemini-cli-use-a-browser)
+- [How to let the AdaL CLI use a browser](how-to-let-adal-cli-use-a-browser)
 - [The MCP server: config blocks, settings, tools](mcp-server)
 - [How the tools are shaped, and why](mcp-tool-design)
 

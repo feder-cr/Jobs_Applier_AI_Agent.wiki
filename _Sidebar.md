@@ -137,4 +137,5 @@
 - [Reading a table with an AI agent](reading-a-table-with-an-ai-agent)
 - [Driving a site's own search and filters](searching-and-filtering-with-an-ai-agent)
 - [The task works headed and fails headless](the-task-only-fails-in-headless)
+- [How to let the AdaL CLI use a browser](how-to-let-adal-cli-use-a-browser)
 
