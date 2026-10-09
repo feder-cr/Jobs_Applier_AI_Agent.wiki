@@ -1,100 +1,31 @@
-# invisible_playwright_mcp Wiki
+# invisible_dots Wiki
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/Home.png" width="1" height="1" alt="">
+<img src="https://github.com/feder-cr/invisible_dots/releases/download/article-views/Home.png" width="1" height="1" alt="">
 
-invisible_playwright_mcp is an open-source AI browser agent: a web browsing agent with a real browser. You say what you want in plain language, and it browses, clicks, types and reads the actual web to get it done. This wiki is the reading room
-around it - what an AI web agent is, how the tools in this space compare,
-what to do when an agent gets blocked, and how to put an agent to work.
+invisible_dots runs Dots: autonomous AI agents, each with its own Linux
+computer, that work for a person through chat and tasks. This wiki is where
+the work behind them is written up: what was measured, how, what came out,
+and what was chosen because of it. Every study has its numbers and its
+method, so a reader can check them or run them again.
 
-The [README](https://github.com/feder-cr/invisible_playwright_mcp#readme) is the fastest way to
-run invisible_playwright_mcp. The pages here are for the questions that come before and after:
-which tool fits, why something failed, and what is actually happening
-underneath. Every page on this wiki is one link away from this one.
+The [README](https://github.com/feder-cr/invisible_dots#readme) is how to run
+invisible_dots; [the architecture](https://github.com/feder-cr/invisible_dots/blob/main/docs/architecture.md)
+is how it is built.
 
-## [Alternatives and Comparisons](guides-alternatives-and-comparisons)
+## [Studies](studies)
 
-The AI browser-agent landscape: OpenAI Operator and what replaced it,
-browser-use, computer-use agents, and how the open-source options differ.
-
-- [What is an AI web agent?](ai-web-agent-explained)
-- [Choosing an AI browser agent](best-ai-browser-agent)
-- [Open-source AI browser agents](ai-browser-agent-open-source)
-- [Open-source computer-use agents](computer-use-agent-open-source)
-- [AI browser vs AI browser agent: which one do you want?](ai-browser-vs-ai-browser-agent)
-- [AI browser agents vs traditional scraping](ai-browser-agents-vs-traditional-scraping)
-- [Is OpenAI Operator still available?](is-openai-operator-still-available)
-- [OpenAI Operator alternatives](openai-operator-alternatives)
-- [Open-source Operator-style agents](openai-operator-open-source)
-- [OpenAI Operator vs Claude computer use](openai-operator-vs-claude-computer-use)
-- [Gemini computer use vs Claude computer use](gemini-computer-use-vs-claude-computer-use)
-- [Project Mariner is gone: what replaced it](project-mariner-is-gone)
-- [browser-use alternatives](browser-use-alternatives)
-- [Stagehand vs browser-use](stagehand-vs-browser-use)
-- [Skyvern alternatives](skyvern-alternatives)
-- [Manus alternatives](manus-alternatives)
-- [Firecrawl vs an AI browser agent](firecrawl-vs-ai-browser-agents)
-- [Browserbase alternatives](browserbase-alternatives)
-- [Cloud browser infrastructure for AI agents, explained](cloud-browser-infrastructure-for-ai-agents)
-- [AI browser agent vs RPA: which one fits the job](ai-browser-agent-vs-rpa)
-- [AI browser agent vs n8n, Zapier and Make](ai-browser-agent-vs-no-code-automation)
-- [Vercel agent-browser alternatives, compared honestly](agent-browser-alternatives)
-- [A stealth browser MCP, reviewed honestly by its own wiki](stealth-browser-mcp-review)
-
-## [When the Agent Gets Blocked](guides-when-the-agent-gets-blocked)
-
-Challenge pages, rate limits, timing tells, and which of those the browser
-can fix versus which are yours.
-
-- [Why does my AI agent get blocked?](why-does-my-ai-agent-get-blocked)
-- [The timing signal AI agents give off](ai-agent-timing-signal)
-- [Agent retry loops trip rate limits, not fingerprints](agent-retry-loops-rate-limits)
-- [Claude computer use detected as a bot](claude-computer-use-detected-as-bot)
-- [browser-use getting blocked: what you can and cannot change](browser-use-getting-blocked)
-
-## [Using the Agent](guides-using-the-agent)
-
-Task-shaped guides for putting an AI agent to work on real websites.
-
-- [Getting an AI agent to fill out forms](ai-agent-fill-out-forms)
-- [Extracting data to a CSV with an AI agent](how-to-extract-data-to-csv-with-an-ai-agent)
-- [Getting website data into Google Sheets with an AI agent](website-data-to-google-sheets-ai-agent)
-- [Monitoring a page for changes with an AI agent](how-to-monitor-a-page-with-an-ai-agent)
-- [AI agents for web research](ai-agent-web-research)
-- [Using an AI agent to download invoices from portals](ai-agent-download-invoices)
-- [Using an AI agent to hunt for apartments](ai-apartment-hunting)
-- [Using an AI agent to test your own website](ai-agent-to-test-website)
-- [Posting to social media with an AI agent](posting-to-social-media-with-an-ai-agent)
-- [Posting to X with an AI agent](ai-agent-post-to-x)
-- [Posting to Facebook with an AI agent](post-to-facebook-with-an-ai-agent)
-- [Posting to Instagram with an AI agent](post-to-instagram-with-an-ai-agent)
-- [Automating LinkedIn posts: read this first](automating-linkedin-posts-read-this-first)
-- [Appointment bots: what they are and what an agent can legitimately do](appointment-bots-explained)
-- [How to write a task an AI browser agent can follow](writing-tasks-for-an-ai-browser-agent)
-- [Track prices across sites with an AI agent](ai-agent-price-tracking)
-- [Build a lead list with an AI browser agent](ai-agent-lead-list)
-- [Move data between two web apps with an AI agent](move-data-between-web-apps-with-an-ai-agent)
-- [Run an AI browser agent on a schedule](run-ai-agent-on-a-schedule)
-- [AI browser agent with a local LLM: what changes](ai-browser-agent-local-llm)
-- [Should you log your AI agent into your accounts?](should-you-log-your-ai-agent-into-accounts)
-- [The best model for an MCP browser agent, and what it really costs](best-model-for-an-mcp-browser-agent)
-- [Browser problem or model problem?](browser-problem-or-model-problem)
-- [How to use a Playwright MCP server with Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code)
-- [How to let Claude Desktop control a browser](how-to-let-claude-desktop-control-a-browser)
-- [How to add a browser to Cursor as an MCP server](how-to-add-a-browser-to-cursor-as-an-mcp-server)
-- [How to add a browser to Cline as an MCP server](how-to-add-a-browser-to-cline-as-an-mcp-server)
-- [How to add a browser to Codex as an MCP server](how-to-add-a-browser-to-codex-as-an-mcp-server)
-- [How to let Gemini CLI use a browser](how-to-let-gemini-cli-use-a-browser)
-- [How to let the AdaL CLI use a browser](how-to-let-adal-cli-use-a-browser)
-- [The MCP server: config blocks, settings, tools](mcp-server)
-- [How the tools are shaped, and why](mcp-tool-design)
-
-## The layer underneath
-
-invisible_playwright_mcp drives a Firefox patched at the C++ level so the browser itself looks
-and behaves like a normal desktop browser. That engine has its own
-documentation, maintained with the same care as this wiki: the
-[invisible_playwright wiki](https://github.com/feder-cr/invisible_playwright/wiki)
-covers browser fingerprinting, bot-detection vendors, network and proxy
-mechanics, and the automation layer in depth. Pages here link into it wherever
-the mechanism matters.
+- [How a Dot remembers](how-a-dot-remembers): past conversations as files,
+  a profile in every prompt, and the pass that keeps it current. 7.8% to 90.4%
+  on LongMemEval.
+- [Agent memory systems, measured on the same questions](agent-memory-systems-compared):
+  Mastra, LangMem, Hindsight, an agentic "dream" pass and a single request,
+  with their cost per pass.
+- [Token counts are not portable between models](token-counts-across-models):
+  tiktoken against five models' own counts, and why a fixed safety margin got
+  a request refused.
+- [Compacting a thread at the model's own window](compacting-at-the-models-window):
+  no token cap of our own, old tool results cleared before anything is
+  summarized.
+- [Benchmarking an agent on real VMs](benchmarking-agents-on-real-vms):
+  Harbor tasks, two-to-three-hour builds, and eight Dots on one host.
 
