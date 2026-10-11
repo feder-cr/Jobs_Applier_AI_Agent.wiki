@@ -31,4 +31,7 @@ is how it is built.
 - [Browser calls that lead nowhere](browser-calls-that-lead-nowhere):
   45 tasks call by call: addresses from memory, timeouts, and three tools that
   never worked.
+- [The browser server's own tools and words](the-browser-servers-own-words):
+  the page tools and instructions of invisible-playwright-mcp, offered as an MCP
+  host offers them.
 
