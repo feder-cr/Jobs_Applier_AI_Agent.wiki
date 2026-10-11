@@ -14,4 +14,5 @@ produced the numbers are in the repository, under `tests/bench/` and
 - [Benchmarking an agent on real VMs](benchmarking-agents-on-real-vms)
 - [Browser calls that lead nowhere](browser-calls-that-lead-nowhere)
 - [The browser server's own tools and words](the-browser-servers-own-words)
+- [MCP servers a person declares](mcp-servers-a-person-declares)
 
