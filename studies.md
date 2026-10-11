@@ -12,4 +12,5 @@ produced the numbers are in the repository, under `tests/bench/` and
 - [Token counts are not portable between models](token-counts-across-models)
 - [Compacting a thread at the model's own window](compacting-at-the-models-window)
 - [Benchmarking an agent on real VMs](benchmarking-agents-on-real-vms)
+- [Browser calls that lead nowhere](browser-calls-that-lead-nowhere)
 
