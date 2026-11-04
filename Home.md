@@ -1,37 +1,16 @@
-# invisible_dots Wiki
+# AIHawk
 
-<img src="https://github.com/feder-cr/invisible_dots/releases/download/article-views/Home.png" width="1" height="1" alt="">
+AIHawk finds the jobs that fit your CV and fills in the application forms of the ones you pick. You give it a resume; it lists the postings that fit best in your terminal. You select the ones you want, and it fills each form in a visible browser window. It asks before anything is sent. Needs Python 3.11 or newer.
 
-invisible_dots runs Dots: autonomous AI agents, each with its own Linux
-computer, that work for a person through chat and tasks. This wiki is where
-the work behind them is written up: what was measured, how, what came out,
-and what was chosen because of it. Every study has its numbers and its
-method, so a reader can check them or run them again.
+```sh
+pip install git+https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk
+aihawk resume.pdf
+```
 
-The [README](https://github.com/feder-cr/invisible_dots#readme) is how to run
-invisible_dots; [the architecture](https://github.com/feder-cr/invisible_dots/blob/main/docs/architecture.md)
-is how it is built.
+The [README](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk#readme) covers the keys and the models. These pages go a little further:
 
-## [Studies](studies)
+- [How matching works](How-matching-works): how a posting is found and ranked, and how to edit the search plan.
+- [Sites and plugins](Sites-and-plugins): which application forms AIHawk can fill, and how a site is added.
+- [Limits](Limits): what is not verified, and where a person has to step in.
 
-- [How a Dot remembers](how-a-dot-remembers): past conversations as files,
-  a profile in every prompt, and the pass that keeps it current. 7.8% to 90.4%
-  on LongMemEval.
-- [Agent memory systems, measured on the same questions](agent-memory-systems-compared):
-  Mastra, LangMem, Hindsight, an agentic "dream" pass and a single request,
-  with their cost per pass.
-- [Token counts are not portable between models](token-counts-across-models):
-  tiktoken against five models' own counts, and why a fixed safety margin got
-  a request refused.
-- [Compacting a thread at the model's own window](compacting-at-the-models-window):
-  no token cap of our own, old tool results cleared before anything is
-  summarized.
-- [Benchmarking an agent on real VMs](benchmarking-agents-on-real-vms):
-  Harbor tasks, two-to-three-hour builds, and eight Dots on one host.
-- [Browser calls that lead nowhere](browser-calls-that-lead-nowhere):
-  45 tasks call by call: addresses from memory, timeouts, and three tools that
-  never worked.
-- [The browser server's own tools and words](the-browser-servers-own-words):
-  the page tools and instructions of invisible-playwright-mcp, offered as an MCP
-  host offers them.
-
+The earlier pages of this wiki, about Dots, moved to [feder-cr/invisible_dots](https://github.com/feder-cr/invisible_dots).
