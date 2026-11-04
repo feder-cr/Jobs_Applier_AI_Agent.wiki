@@ -30,8 +30,8 @@ The bundled plugins are in `src/aihawk/plugins/` in the repository. A file in `p
 
 ## Mail
 
-Two plugins, for Gmail and Outlook, apply to every form rather than to one site. They tell the model to use the mailbox only when a form, or the site it belongs to, asks for a code or a confirmation link that was sent by email, and to take that code or link only from a message sent by the site it is applying to and received in the last few minutes. It may not send, delete, archive, move or reply to anything else. A mailbox that shows a sign-in page stops the form, and you press `l` to sign in.
+Two plugins, for Gmail and Outlook, apply to every form rather than to one site. They tell the model to use the mailbox only when a form, or the site it belongs to, asks for a code or a confirmation link that was sent by email, and to take that code or link only from a message sent by the site it is applying to and received in the last few minutes. It may not send, delete, archive, move or reply to anything else. A mailbox that shows a sign-in page stops the form; press `l`, sign in, and then press Enter in the terminal when done. The Gmail and Outlook plugins have not been tried on a real mailbox.
 
 ## Writing a plugin
 
-The guide is [docs/plugins.md](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk/blob/main/docs/plugins.md) in the repository, which is being written.
+The guide is [docs/plugins.md](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk/blob/main/docs/plugins.md) in the repository. It is complete; it reaches main with the next merge.

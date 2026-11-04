@@ -42,7 +42,7 @@ Each new posting is given a title score. The next 100 by that score, the best ti
 
 ## Jev on the best 100
 
-The decision model (`decision_model`, `typesafe/jev-1.14` by default, through OrcaRouter) reads the batch. For each posting it answers six closed questions about the CV and the posting: the role fits the goals, every requirement the posting states is in the CV, the posting asks for something the CV does not show, the seniority matches, the job is near your places, and the job is far from them. A "yes" or "no" adds or subtracts evidence according to the question; an answer close to even counts for nothing.
+The decision model (`decision_model`, `typesafe/jev-1.14` by default, through OrcaRouter) reads the batch. For each posting it answers six closed questions about the CV and the posting: the role fits the goals, every requirement the posting states is in the CV, the posting asks for something the CV does not show, the seniority matches, the job is near your places, and the job is far from them. Each answer is a probability that Jev gives for that question. Only answers far enough from even count; the others count for nothing. The counted answers are then signed by their question, and summed.
 
 The final order of the batch is each title's score, standardised across the batch, plus that evidence. The best 25 are shortlisted. The rest are passed over: they stay in the store and are listed below the judged ones. If the decision model cannot read a posting, that posting is ranked by its title alone, and the log says so.
 

@@ -14,7 +14,7 @@ What AIHawk does not do, what nobody has checked, and where you have to step in.
 
 - **A form can be sent.** The model is told not to send, and a click on a control that would send is refused. The model may also run a script in the page as a last resort, and that refusal does not check a script. A script could send a form without your yes. Only the selection and the Enter key are the yes.
 - **Captchas.** A captcha ends the form as blocked. AIHawk does not get around it, so that form is left for you.
-- **Accounts.** A login wall on a site where you have not signed in is blocked. Press `l`, sign in in the browser that opens, and press Enter there; the browser profile is kept in your AIHawk folder. A site that needs an account you do not have cannot be applied to.
+- **Accounts.** A login wall on a site where you have not signed in is blocked. Press `l`, sign in in the browser that opens, and then press Enter in the terminal when done; the browser profile is kept in your AIHawk folder. A site that needs an account you do not have cannot be applied to.
 - **Questions only you can answer.** What the CV and your answers do not say comes back as a question. AIHawk puts it to you and remembers your answer.
 - **Sites with no plugin.** AIHawk lists them with their link. Apply to those by hand.
 
@@ -22,4 +22,4 @@ What AIHawk does not do, what nobody has checked, and where you have to step in.
 
 - **No description.** Some sources publish none. Such a posting is judged on its title and location alone, and the judge is told its requirements and seniority are "unclear". Its score says less than a score from a full posting.
 - **The decision model fails.** A posting it cannot read is ranked by its title alone, and the log says so.
-- **Titles that score low.** Only the best 100 by title are read, so a posting whose title matches your plan poorly, though its text fits you, is never read.
+- **Titles that score low.** Each `m` reads the next 100 postings by title, so a posting whose title matches your plan poorly is read only after the better-titled ones.
