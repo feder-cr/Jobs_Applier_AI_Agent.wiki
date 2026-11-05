@@ -4,7 +4,7 @@ Matching happens in four steps: a title search over the job database, a first re
 
 ## The search plan
 
-When you give AIHawk a resume, it reads the CV and writes a search plan into `~/.aihawk/aihawk.yaml` (the folder can be changed with `AIHAWK_HOME`). The plan is under `filters.plan`, and it is a graph:
+When you give AIHawk a resume, it reads the CV and writes a search plan into `~/.aihawk/aihawk.yaml`. The plan is under `filters.plan`, and it is a graph:
 
 - A **node** is one facet of the job you want, such as the role or a main skill. It has an `id`, a `weight` (how telling it is), and `forms`.
 - A **form** is a wording a job title can hold, such as `Python Developer`, with its own `weight` for how surely that wording means this job.
