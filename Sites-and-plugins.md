@@ -24,7 +24,7 @@ A plugin is a Markdown file. Its front matter, between two `---` lines, says whi
 - `hosts`: the sites the plugin applies to, such as `greenhouse.io`.
 - `apply_path`: a path added to the posting's link to reach its form, when the form is not on the posting's own page.
 
-The body is a prompt. It is added to the instructions of the model that fills the form on that site, and it explains that site's form. A plugin explains; it does not decide what is sent. The rules that protect you stay in the code: the model is told not to send the form, clicks on what would send it are refused (a script the model may run as a last resort is not checked this way, see [Limits](Limits)), it writes only what your CV and answers say, and it does not get around a captcha or a login.
+The body is a prompt. It is added to the instructions of the model that fills the form on that site, and it explains that site's form. A plugin explains the site to the model.
 
 The bundled plugins are in `src/aihawk/plugins/` in the repository. A file in `plugins/` next to your `aihawk.yaml` (in `~/.aihawk/` by default) wins over a bundled one with the same name, and a new file there adds a site with no code.
 
@@ -34,4 +34,4 @@ Two plugins, for Gmail and Outlook, apply to every form rather than to one site.
 
 ## Writing a plugin
 
-The guide is [docs/plugins.md](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk/blob/main/docs/plugins.md) in the repository. It is complete; it reaches main with the next merge.
+The guide is [docs/plugins.md](https://github.com/feder-cr/Jobs_Applier_AI_Agent/blob/main/docs/plugins.md) in the repository. It is complete; it reaches main with the next merge.

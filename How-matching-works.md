@@ -12,7 +12,7 @@ When you give AIHawk a resume, it reads the CV and writes a search plan into `~/
 
 The resume step asks for two to five nodes, four to fifteen forms each, and at most three arcs. An arc is there to guard against a neighbouring trade that shares words with yours. For a chef, for example, an arc can demote a DevOps posting that names "Chef", the configuration tool.
 
-To edit the plan, change the values in `filters.plan` and restart `aihawk`. A form is matched as a whole word, without regard to case, in the title only. Node ids are also listed in `filters.include`, as the resume step writes them. If the plan has no nodes, each word of `filters.include` becomes a node of weight 1. Words in `filters.exclude` drop every title that holds them.
+To change what it looks for, where, and what to leave out, press `e`. For the weights and arcs, change the values in `filters.plan` and restart `aihawk`. A form is matched as a whole word, without regard to case, in the title only. Node ids are also listed in `filters.include`, as the resume step writes them. If the plan has no nodes, each word of `filters.include` becomes a node of weight 1. Words in `filters.exclude` drop every title that holds them.
 
 ```yaml
 filters:

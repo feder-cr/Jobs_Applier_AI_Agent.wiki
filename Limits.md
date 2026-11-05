@@ -12,10 +12,10 @@ What AIHawk does not do, what nobody has checked, and where you have to step in.
 
 ## What the script cannot stop
 
-- **A form can be sent.** The model is told not to send, and a click on a control that would send is refused. The model may also run a script in the page as a last resort, and that refusal does not check a script. A script could send a form without your yes. Only the selection and the Enter key are the yes.
-- **Captchas.** A captcha ends the form as blocked. AIHawk does not get around it, so that form is left for you.
-- **Accounts.** A login wall on a site where you have not signed in is blocked. Press `l`, sign in in the browser that opens, and then press Enter in the terminal when done; the browser profile is kept in your AIHawk folder. A site that needs an account you do not have cannot be applied to.
-- **Questions only you can answer.** What the CV and your answers do not say comes back as a question. AIHawk puts it to you and remembers your answer.
+- **A form can be sent.** The model is told not to send and to leave that to AIHawk, after your yes. Nothing checks its calls, so it could send early or half filled.
+- **Captchas.** The model clicks a box to tick. A puzzle ends the form as blocked, and that form is left for you.
+- **Accounts.** A login wall on a site where you have not signed in is blocked. Press `e`, choose Sign in, sign in in the browser that opens, and then press Enter in the terminal when done; the browser profile is kept in your AIHawk folder. A site that needs an account you do not have cannot be applied to.
+- **What your CV does not say.** A form does not stop to ask. The model works out what your CV implies, and where it has nothing it writes "Please see my attached CV", picks the closest option and ticks the required boxes, statements such as the right to work included. It goes out in your name, and you answer for it.
 - **Sites with no plugin.** AIHawk lists them with their link. Apply to those by hand.
 
 ## Postings with little to read
