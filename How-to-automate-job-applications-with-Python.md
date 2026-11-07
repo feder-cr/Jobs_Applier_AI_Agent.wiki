@@ -15,7 +15,7 @@ The dependencies in `pyproject.toml` on 2026-11-06, with what each one does in A
 | `invisible-playwright-mcp` and `mcp` | The browser. A Firefox built to look like a person's, driven through the Model Context Protocol. |
 | `click` and `pyyaml` | The command line and `aihawk.yaml`. |
 
-There is no scraper for job sites in the package. The postings come from a database that a daily GitHub Actions workflow builds from 24 public sources; `docs/data-sources.md` names each source with its licence. What AIHawk automates is the reading of your CV, the ranking, and the form.
+There is no scraper for job sites in the package. The postings come from a database that a GitHub Actions workflow builds every five hours from 24 public sources; `docs/data-sources.md` names each source with its licence. What AIHawk automates is the reading of your CV, the ranking, and the form.
 
 Python 3.11 or newer is required.
 

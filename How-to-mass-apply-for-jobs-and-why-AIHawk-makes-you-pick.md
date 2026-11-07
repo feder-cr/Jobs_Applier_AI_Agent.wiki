@@ -4,7 +4,7 @@ In October 2024 a reporter used the first AIHawk to apply to 2,843 jobs, and wro
 
 ## What AIHawk does with 10 million postings
 
-The database holds about 10 million postings from 24 public sources, rebuilt every day. Applying to all of them is not the goal; finding the 25 worth your time is. The narrowing is in four steps, and each one is on your machine or one model call away:
+The database holds about 10 million postings from 24 public sources, rebuilt every five hours. Applying to all of them is not the goal; finding the 25 worth your time is. The narrowing is in four steps, and each one is on your machine or one model call away:
 
 1. **Your CV becomes a search plan.** Titles, skills and places, as a small graph that AIHawk writes and you can edit.
 2. **The plan finds the titles.** A title search over the database, scored by how telling each word is.
@@ -29,7 +29,7 @@ If what you want is a steady stream rather than one batch, this is the way that 
 
 - Run a search, read the top 25, select what fits, send. Each form keeps the page it ended on and a screenshot; `s` lists them.
 - Press `m` for the next 100 titles when the top of the list is done.
-- Run it again in a few days. The database is rebuilt daily, and postings older than 60 days are left out, so the list turns over.
+- Run it again in a few days. The database is rebuilt every five hours, and postings older than 60 days are left out, so the list turns over.
 - Fix the plan when the titles are wrong. An arc in `filters.plan` can demote a neighbouring trade that shares words with yours.
 
 The cost is small: 0.4 to 3.3 cents of model calls per form, measured, which [AI job application bot free, and what it costs](AI-job-application-bot-free-and-what-it-costs) adds up. The time is the real limit, and it is the form's time, not yours. The hub page, [Automated job application bot](Automated-job-application-bot), has the full picture.

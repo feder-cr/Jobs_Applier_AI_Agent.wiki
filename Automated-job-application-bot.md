@@ -1,6 +1,6 @@
 # Automated job application bot
 
-AIHawk is an automated job application bot that runs on your computer. You give it your resume. It searches a database of about 10 million postings from 24 public sources, rebuilt every day, reads the best matches against your CV, scores them from 1 to 5, and then waits. You select the jobs you want and say yes once. A real Firefox window opens each company's own application form, fills every required field, attaches your CV and sends it. What the page said afterwards is kept, with a screenshot, for every application.
+AIHawk is an automated job application bot that runs on your computer. You give it your resume. It searches a database of about 10 million postings from 24 public sources, rebuilt every five hours, reads the best matches against your CV, scores them from 1 to 5, and then waits. You select the jobs you want and say yes once. A real Firefox window opens each company's own application form, fills every required field, attaches your CV and sends it. What the page said afterwards is kept, with a screenshot, for every application.
 
 That is the whole product. This page says what it does, what it does not do, and what has been measured, so that you can decide whether it is the bot you were looking for.
 

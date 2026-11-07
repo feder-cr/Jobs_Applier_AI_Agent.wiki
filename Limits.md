@@ -8,7 +8,7 @@ What AIHawk does not do, what nobody has checked, and where you have to step in.
 - **Each site, as it is today.** A plugin is a prompt written against one site's form. Sites change their forms. [Sites and plugins](Sites-and-plugins) records what happened on each site on real forms, and a confirmed send rests on one send per site, so whether a given plugin still fills its form today is not verified. A form that no longer matches its plugin can leave the model stuck or filling the wrong field; check the form before you say yes.
 - **Field contents.** AIHawk does not compare each field with your CV in code. The model is told to write only what the CV and your answers say, and to ask you for anything else.
 - **Whether a send went through.** After a send, the model reads the page and says whether it was submitted, rejected or unknown. "Unknown" is what it says when the page does not show either. What the page said after a send is kept in `applied.csv` and `data/proofs/`; `s` lists them.
-- **The job database.** It merges public job sources, and each posting belongs to its employer; the sources and licences are in NOTICE. The daily refresh starts once its workflow is on main. Postings older than 60 days are left out by default.
+- **The job database.** It merges public job sources, and each posting belongs to its employer; the sources and licences are in NOTICE. It is rebuilt every five hours by a workflow in the repository, and each search says when the database it used was built. Postings older than 60 days are left out by default.
 
 ## What the script cannot stop
 

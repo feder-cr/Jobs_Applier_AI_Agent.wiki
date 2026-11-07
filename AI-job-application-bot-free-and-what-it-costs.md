@@ -5,7 +5,7 @@ AIHawk is free in the sense that matters for the code: MIT licence, no account w
 ## What costs nothing
 
 - **The program.** MIT licensed, on GitHub, installed and run on your own computer with one command. There is no hosted version and no subscription.
-- **The job database.** About 10 million postings from 24 public sources, rebuilt every day by a workflow in the repository and published as a release. AIHawk downloads it and searches it locally. Which sources, and under which licences, is in `docs/data-sources.md`.
+- **The job database.** About 10 million postings from 24 public sources, rebuilt every five hours by a workflow in the repository and published as a release. AIHawk downloads it and searches it locally. Which sources, and under which licences, is in `docs/data-sources.md`.
 - **The search itself.** The title search runs in DuckDB on your machine, with no call to anyone.
 - **The browser.** A Firefox that comes with the package.
 
