@@ -46,7 +46,7 @@ OrcaRouter's FAQ states that it adds no markup to the providers' rates. AIHawk's
 
 A stronger model helps where the form asks something the CV does not answer in so many words: a question a company added, a menu with the wrong options, a field that wants a number. The default model fills every required field from what the CV says and implies, and writes "see the attached CV" where it has nothing, so what you buy with Claude is better judgement on those fields, not more fields filled.
 
-It does not help with the things that actually stop forms on the sites measured so far. A captcha puzzle stops the form whatever the model; a sign-in page on Workday or iCIMS stops it whatever the model; a posting that closed stops it. [Sites and plugins](Sites-and-plugins) lists what stopped each site on real forms, and none of the reasons was the model.
+It does not help with the things that actually stop forms on the sites measured so far. A captcha puzzle stops the form whatever the model; a sign-in page on a site with no plugin, such as iCIMS, stops it whatever the model (on Workday the plugin makes the account itself); a posting that closed stops it. [Sites and plugins](Sites-and-plugins) lists what stopped each site on real forms, and none of the reasons was the model.
 
 Whatever model fills the form, it goes out in your name. [Limits](Limits) says what nobody checks, and the hub page, [Automated job application bot](Automated-job-application-bot), says how the whole thing fits together.
 

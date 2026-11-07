@@ -18,7 +18,7 @@ The gap is you. Nothing is sent until you have looked at the list and pressed th
 
 - It does not use LinkedIn, Indeed or any job board's "easy apply". It applies where the company takes applications: Greenhouse, Lever, Ashby, Workable and the other sites in the table.
 - It does not solve captchas. A box to tick is clicked, as a person would. A puzzle stops the form, and that one is left for you.
-- It does not sign in for you. A site that needs an account, such as Workday or iCIMS, stops at the sign-in page unless you have signed in yourself in the browser AIHawk keeps.
+- It signs in to your mail only once, with you at the keyboard, and reads it only for the codes job sites send. On Workday it makes the candidate account itself, with your email and a password it keeps for you, and types the code the site mails; it never signs in through Google, LinkedIn or another service. A site with no plugin that needs an account, such as iCIMS, stops at the sign-in page unless you have signed in yourself in the browser AIHawk keeps.
 - It does not write a new resume per job. Your own CV goes with every form.
 - It does not check the model's work in code. The model is told what to write and told not to send; nothing holds it to that, and the form goes out in your name. [Limits](Limits) is the page to read before the first send.
 

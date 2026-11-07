@@ -20,7 +20,7 @@ From `docs/sites.md` in the repository on 2026-11-06. Postings are counted by ho
 | JazzHR | ~154k | Stops at a captcha most of the time | reCAPTCHA turned into an image puzzle on 5 postings. |
 | BambooHR | ~87k | Stops at a captcha most of the time | reCAPTCHA puzzle on 5 postings; one later run reached the button with no captcha shown. |
 | Personio | ~64k | Stops at a captcha about half the time | Turnstile passed on 2 of 4 postings. |
-| Workday | ~1,481k | No plugin | Needs an account on each company's site. |
+| Workday | ~1,481k | Plugin written, not yet run on a real Workday site | Needs an account on each company's site: the plugin makes it with your email and the account password, and reads the verification code from your mail. Run end to end on a local copy of the flow on 2026-11-07 (82 steps, 7 minutes, 2.67 cents): account, code from Gmail, six steps, CV, submitted. |
 | iCIMS | ~622k | No plugin | Needs an account. |
 
 "Sent and confirmed" rests on one send per site. Read it as "it can send", not "it sends reliably". A captcha shown as a box is clicked, as a person would; a puzzle stops the form as blocked, for you to finish by hand. A form no longer stops at what the CV does not say: the model fills every required field from what the CV says and implies.
@@ -40,7 +40,7 @@ The bundled plugins are in `src/aihawk/plugins/` in the repository. A file in `p
 
 ## Mail
 
-Two plugins, for Gmail and Outlook, apply to every form rather than to one site. They tell the model to use the mailbox only when a form, or the site it belongs to, asks for a code or a confirmation link that was sent by email, and to take that code or link only from a message sent by the site it is applying to and received in the last few minutes. It may not send, delete, archive, move or reply to anything else. A mailbox that shows a sign-in page stops the form; press `l`, sign in, and then press Enter in the terminal when done. The Gmail and Outlook plugins have not been tried on a real mailbox.
+Two plugins, for Gmail and Outlook, apply to every form rather than to one site. They tell the model to use the mailbox only when a form, or the site it belongs to, asks for a code or a confirmation link that was sent by email, and to take that code or link only from a message sent by the site it is applying to and received in the last few minutes. It may not send, delete, archive, move or reply to anything else. The model may open the mailbox twice in one form; a code that is not there by then ends the form as blocked. A mailbox that shows a sign-in page stops the form, and AIHawk then asks you to sign in, in the browser it opens on your mailbox, and runs that application again. The Gmail plugin read a real code from a real Gmail inbox on 2026-11-07; Outlook has not been tried.
 
 ## Writing a plugin
 
